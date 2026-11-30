@@ -54,11 +54,13 @@ def _default_seed_ingredients() -> dict[str, dict[str, Any]]:
         ("ING-ESBATU", "Es Batu (1 bal = 10kg)", "bal", 1, True, False),
         ("ING-SKM", "Susu Kental Manis (SKM)", "kaleng", 2, False, False),
         ("ING-CHEESE", "Cheese Foam", "pack", 3, False, False),
-        ("ING-CUP", "Cup Minuman (1 pack = 50 pcs)", "pack", 2, False, False),
+        ("ING-CUP-14", "Cup 14oz - Small (1 pack = 50 pcs)", "pack", 2, False, False),
+        ("ING-CUP-22", "Cup 22oz - Large (1 pack = 50 pcs)", "pack", 2, False, False),
         ("ING-LID-DOME", "Lid Dome (Tutup Moo Float)", "pack", 2, False, False),
-        ("ING-SEDOTAN", "Sedotan (Biasa & Sendok)", "pack", 2, False, False),
+        ("ING-SEDOTAN-BIASA", "Sedotan Biasa", "pack", 2, False, False),
+        ("ING-SEDOTAN-SENDOK", "Sedotan Sendok", "pack", 2, False, False),
         ("ING-PLASTIK", "Plastik T", "pack", 2, False, False),
-        ("ING-SEALER", "Lid Sealer", "roll", 3, False, False),
+        ("ING-SEALER", "Lid Sealer (0 = roll terakhir dipakai)", "roll", 3, False, False),
     ]
     return {
         code: {
@@ -100,9 +102,11 @@ class MemoryStore:
             ("ING-ESBATU", 1.0),
             ("ING-SKM", 12.0),
             ("ING-CHEESE", 8.0),
-            ("ING-CUP", 10.0),
+            ("ING-CUP-14", 10.0),
+            ("ING-CUP-22", 10.0),
             ("ING-LID-DOME", 12.0),
-            ("ING-SEDOTAN", 3.0),
+            ("ING-SEDOTAN-BIASA", 3.0),
+            ("ING-SEDOTAN-SENDOK", 3.0),
             ("ING-PLASTIK", 6.0),
             ("ING-SEALER", 2.0),
         ]

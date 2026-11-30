@@ -29,9 +29,12 @@ npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 
-# Data sensitif / file lokal kerja
+# Data sensitif / file lokal kerja / rekaman video
 *.xlsx
 *.xls
+*.mp4
+*.mov
+*.mkv
 ds/data/actual/
 ds/data/*asli*
 ds/data/*real*

@@ -82,7 +82,9 @@ def test_list_ingredients_returns_moolagi_whole_units():
     resp = client.get("/api/v1/ingredients", headers=headers)
     assert resp.status_code == 200
     body = resp.json()
-    assert body["total"] == 15
+    assert body["total"] == 17
+    ids = {i["id"] for i in body["items"]}
+    assert {"ING-CUP-14", "ING-CUP-22", "ING-SEDOTAN-BIASA", "ING-SEDOTAN-SENDOK"}.issubset(ids)
     eskrim = next(i for i in body["items"] if i["id"] == "ING-ESKRIM")
     assert eskrim["unit"] == "ember"
 
@@ -177,7 +179,7 @@ def test_rop_alerts_fallback_and_filter():
     resp = client.get("/api/v1/rop/alerts", headers=headers)
     assert resp.status_code == 200
     body = resp.json()
-    assert body["summary"]["total_ingredients"] == 15
+    assert body["summary"]["total_ingredients"] == 17
     assert body["summary"]["critical_count"] >= 1
     # Es krim stok awal 1 ember <= ROP harus masuk daftar perlu pesan
     eskrim = next(i for i in body["items"] if i["ingredient_id"] == "ING-ESKRIM")
@@ -193,7 +195,7 @@ def test_stock_variance_returns_expected_and_diff():
     resp = client.get("/api/v1/stocks/variance", headers=headers)
     assert resp.status_code == 200
     body = resp.json()
-    assert body["total"] == 15
+    assert body["total"] == 17
     assert all("variance" in item and "expected_stock" in item for item in body["items"])
 
 
@@ -216,8 +218,8 @@ def test_analytics_dashboard_kpi_and_filter():
     resp = client.get("/api/v1/analytics/dashboard", headers=headers)
     assert resp.status_code == 200
     body = resp.json()
-    assert body["kpi"]["total_ingredients"] == 15
-    assert len(body["stock_vs_rop"]) == 15
+    assert body["kpi"]["total_ingredients"] == 17
+    assert len(body["stock_vs_rop"]) == 17
 
     filtered = client.get("/api/v1/analytics/dashboard?ingredient_id=ING-ESKRIM", headers=headers).json()
     assert len(filtered["stock_vs_rop"]) == 1

@@ -22,11 +22,13 @@ INGREDIENT_DEMAND_DEFAULTS: dict[str, dict[str, float]] = {
     "ING-ESBATU": {"avg_daily": 2.0, "std_daily": 0.4, "min_safety": 1.0},
     "ING-SKM": {"avg_daily": 2.0, "std_daily": 0.5, "min_safety": 4.0},
     "ING-CHEESE": {"avg_daily": 1.0, "std_daily": 0.3, "min_safety": 2.0},
-    "ING-CUP": {"avg_daily": 2.0, "std_daily": 0.5, "min_safety": 5.0},
+    "ING-CUP-14": {"avg_daily": 2.0, "std_daily": 0.5, "min_safety": 5.0},
+    "ING-CUP-22": {"avg_daily": 2.0, "std_daily": 0.5, "min_safety": 5.0},
     "ING-LID-DOME": {"avg_daily": 1.0, "std_daily": 0.3, "min_safety": 5.0},
-    "ING-SEDOTAN": {"avg_daily": 0.5, "std_daily": 0.15, "min_safety": 1.0},
+    "ING-SEDOTAN-BIASA": {"avg_daily": 0.3, "std_daily": 0.1, "min_safety": 0.5},
+    "ING-SEDOTAN-SENDOK": {"avg_daily": 0.3, "std_daily": 0.1, "min_safety": 0.5},
     "ING-PLASTIK": {"avg_daily": 1.0, "std_daily": 0.25, "min_safety": 2.0},
-    "ING-SEALER": {"avg_daily": 0.1, "std_daily": 0.05, "min_safety": 1.0},
+    "ING-SEALER": {"avg_daily": 0.1, "std_daily": 0.05, "min_safety": 0.0},
 }
 
 
