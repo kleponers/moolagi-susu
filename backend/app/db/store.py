@@ -42,58 +42,36 @@ def _default_seed_users() -> dict[str, dict[str, Any]]:
 
 
 def _default_seed_ingredients() -> dict[str, dict[str, Any]]:
-    # Catatan: satuan & lead_time_days ditandai is_assumption=True sampai dikonfirmasi PIC Moolagi
+    # Daftar bahan & satuan bulat berdasarkan hasil diskusi Kak Fahmi & Kak Dida (27 Nov 2026)
+    items = [
+        ("ING-ESKRIM", "Es Krim Vanila (1 ember = 8L)", "ember", 1, True, False),
+        ("ING-SUSU", "Susu Pasteurisasi", "liter", 1, True, False),
+        ("ING-POWDER", "Powder Minuman (All Varian)", "kg", 2, True, False),
+        ("ING-CRUMBLE-CNC", "Crumble Cookies & Cream", "kg", 1, True, False),
+        ("ING-CRUMBLE-MATCHA", "Crumble Matcha", "kg", 1, True, False),
+        ("ING-CRUMBLE-RV", "Crumble Red Velvet", "kg", 1, False, False),
+        ("ING-CRUMBLE-TIRA", "Crumble Tiramisu", "kg", 1, False, False),
+        ("ING-ESBATU", "Es Batu (1 bal = 10kg)", "bal", 1, True, False),
+        ("ING-SKM", "Susu Kental Manis (SKM)", "kaleng", 2, False, False),
+        ("ING-CHEESE", "Cheese Foam", "pack", 3, False, False),
+        ("ING-CUP", "Cup Minuman (1 pack = 50 pcs)", "pack", 2, False, False),
+        ("ING-LID-DOME", "Lid Dome (Tutup Moo Float)", "pack", 2, False, False),
+        ("ING-SEDOTAN", "Sedotan (Biasa & Sendok)", "pack", 2, False, False),
+        ("ING-PLASTIK", "Plastik T", "pack", 2, False, False),
+        ("ING-SEALER", "Lid Sealer", "roll", 3, False, False),
+    ]
     return {
-        "ING-ESKRIM": {
-            "id": "ING-ESKRIM",
-            "code": "ING-ESKRIM",
-            "name": "Es Krim Vanila",
-            "unit": "scoop",
-            "lead_time_days": 1,
-            "is_critical": True,
-            "is_assumption": True,
+        code: {
+            "id": code,
+            "code": code,
+            "name": name,
+            "unit": unit,
+            "lead_time_days": lead_time,
+            "is_critical": critical,
+            "is_assumption": assumption,
             "is_active": True,
-        },
-        "ING-SUSU": {
-            "id": "ING-SUSU",
-            "code": "ING-SUSU",
-            "name": "Susu Pasteurisasi",
-            "unit": "liter",
-            "lead_time_days": 1,
-            "is_critical": True,
-            "is_assumption": True,
-            "is_active": True,
-        },
-        "ING-GULA": {
-            "id": "ING-GULA",
-            "code": "ING-GULA",
-            "name": "Gula Cair",
-            "unit": "ml",
-            "lead_time_days": 2,
-            "is_critical": False,
-            "is_assumption": True,
-            "is_active": True,
-        },
-        "ING-PERISA": {
-            "id": "ING-PERISA",
-            "code": "ING-PERISA",
-            "name": "Sirup / Perisa Varian",
-            "unit": "ml",
-            "lead_time_days": 2,
-            "is_critical": False,
-            "is_assumption": True,
-            "is_active": True,
-        },
-        "ING-CUP": {
-            "id": "ING-CUP",
-            "code": "ING-CUP",
-            "name": "Cup + Tutup + Sedotan",
-            "unit": "pcs",
-            "lead_time_days": 3,
-            "is_critical": False,
-            "is_assumption": True,
-            "is_active": True,
-        },
+        }
+        for code, name, unit, lead_time, critical, assumption in items
     }
 
 
@@ -106,74 +84,46 @@ class MemoryStore:
     def reset(self) -> None:
         self._users = _default_seed_users()
         self._ingredients = _default_seed_ingredients()
-        base_ts = datetime(2026, 11, 20, 10, 0, 0, tzinfo=timezone.utc)
-        self._stock_logs: list[dict[str, Any]] = [
-            {
-                "id": "log-seed-01",
-                "log_date": date(2026, 11, 20),
-                "ingredient_id": "ING-ESKRIM",
-                "ingredient_name": "Es Krim Vanila",
-                "unit": "scoop",
-                "closing_stock": 25.0,
-                "restock_qty": 0.0,
-                "is_stockout_day": False,
-                "notes": "Seed data awal (asumsi)",
-                "recorded_by": "karyawan",
-                "created_at": base_ts,
-            },
-            {
-                "id": "log-seed-02",
-                "log_date": date(2026, 11, 20),
-                "ingredient_id": "ING-SUSU",
-                "ingredient_name": "Susu Pasteurisasi",
-                "unit": "liter",
-                "closing_stock": 14.5,
-                "restock_qty": 0.0,
-                "is_stockout_day": False,
-                "notes": "Seed data awal (asumsi)",
-                "recorded_by": "karyawan",
-                "created_at": base_ts,
-            },
-            {
-                "id": "log-seed-03",
-                "log_date": date(2026, 11, 20),
-                "ingredient_id": "ING-GULA",
-                "ingredient_name": "Gula Cair",
-                "unit": "ml",
-                "closing_stock": 1800.0,
-                "restock_qty": 0.0,
-                "is_stockout_day": False,
-                "notes": "Seed data awal (asumsi)",
-                "recorded_by": "karyawan",
-                "created_at": base_ts,
-            },
-            {
-                "id": "log-seed-04",
-                "log_date": date(2026, 11, 20),
-                "ingredient_id": "ING-PERISA",
-                "ingredient_name": "Sirup / Perisa Varian",
-                "unit": "ml",
-                "closing_stock": 1200.0,
-                "restock_qty": 0.0,
-                "is_stockout_day": False,
-                "notes": "Seed data awal (asumsi)",
-                "recorded_by": "karyawan",
-                "created_at": base_ts,
-            },
-            {
-                "id": "log-seed-05",
-                "log_date": date(2026, 11, 20),
-                "ingredient_id": "ING-CUP",
-                "ingredient_name": "Cup + Tutup + Sedotan",
-                "unit": "pcs",
-                "closing_stock": 160.0,
-                "restock_qty": 0.0,
-                "is_stockout_day": False,
-                "notes": "Seed data awal (asumsi)",
-                "recorded_by": "karyawan",
-                "created_at": base_ts,
-            },
+        self._rop_results: list[dict[str, Any]] = []
+        self._daily_summaries: dict[date, dict[str, Any]] = {}
+        base_ts = datetime(2026, 11, 27, 10, 0, 0, tzinfo=timezone.utc)
+
+        # Stok awal contoh (menampilkan campuran kondisi KRITIS, PERLU_PESAN, dan AMAN)
+        seed_stocks = [
+            ("ING-ESKRIM", 1.0),
+            ("ING-SUSU", 35.0),
+            ("ING-POWDER", 2.0),
+            ("ING-CRUMBLE-CNC", 1.0),
+            ("ING-CRUMBLE-MATCHA", 1.5),
+            ("ING-CRUMBLE-RV", 3.0),
+            ("ING-CRUMBLE-TIRA", 3.0),
+            ("ING-ESBATU", 1.0),
+            ("ING-SKM", 12.0),
+            ("ING-CHEESE", 8.0),
+            ("ING-CUP", 10.0),
+            ("ING-LID-DOME", 12.0),
+            ("ING-SEDOTAN", 3.0),
+            ("ING-PLASTIK", 6.0),
+            ("ING-SEALER", 2.0),
         ]
+        self._stock_logs: list[dict[str, Any]] = []
+        for idx, (ing_id, qty) in enumerate(seed_stocks, start=1):
+            ing = self._ingredients[ing_id]
+            self._stock_logs.append(
+                {
+                    "id": f"log-seed-{idx:02d}",
+                    "log_date": date(2026, 11, 27),
+                    "ingredient_id": ing_id,
+                    "ingredient_name": ing["name"],
+                    "unit": ing["unit"],
+                    "closing_stock": qty,
+                    "restock_qty": 0.0,
+                    "is_stockout_day": False,
+                    "notes": "Seed data awal (satuan bulat Kak Dida)",
+                    "recorded_by": "karyawan",
+                    "created_at": base_ts,
+                }
+            )
 
     def get_user_by_username(self, username: str) -> dict[str, Any] | None:
         user = self._users.get(username)
@@ -222,7 +172,6 @@ class MemoryStore:
         items: list[dict[str, Any]],
         user: dict[str, Any],
     ) -> list[dict[str, Any]]:
-        # Validasi semua ID bahan terlebih dahulu agar penulisan bersifat atomik
         for item in items:
             if item["ingredient_id"] not in self._ingredients:
                 raise HTTPException(
@@ -279,6 +228,42 @@ class MemoryStore:
                 ordered.append(latest_map[ing_id])
         return ordered
 
+    def save_rop_results(self, calc_date: date, items: list[dict[str, Any]]) -> None:
+        self._rop_results = [
+            {**item, "calc_date": calc_date} for item in items
+        ]
+
+    def get_daily_summary(self, summary_date: date) -> dict[str, Any] | None:
+        return self._daily_summaries.get(summary_date)
+
+    def save_daily_summary(
+        self,
+        summary_date: date,
+        summary_text: str,
+        source: str,
+        alert_count: int,
+        fallback_reason: str | None = None,
+    ) -> dict[str, Any]:
+        record = {
+            "id": f"sum-{uuid4().hex[:12]}",
+            "summary_date": summary_date,
+            "summary_text": summary_text,
+            "source": source,
+            "alert_count": alert_count,
+            "fallback_reason": fallback_reason,
+            "created_at": datetime.now(timezone.utc),
+        }
+        self._daily_summaries[summary_date] = record
+        return record
+
+    def list_daily_summaries(self, limit: int = 14) -> list[dict[str, Any]]:
+        rows = sorted(
+            self._daily_summaries.values(),
+            key=lambda x: (x["summary_date"], x["created_at"]),
+            reverse=True,
+        )
+        return rows[:limit]
+
 
 class PostgresStore:
     """Penyimpanan PostgreSQL (Supabase) menggunakan psycopg v3."""
@@ -290,7 +275,11 @@ class PostgresStore:
         import psycopg
         from psycopg.rows import dict_row
 
-        return psycopg.connect(self._database_url, row_factory=dict_row)
+        return psycopg.connect(
+            self._database_url,
+            row_factory=dict_row,
+            prepare_threshold=None,
+        )
 
     def get_user_by_username(self, username: str) -> dict[str, Any] | None:
         query = """
@@ -476,6 +465,7 @@ class PostgresStore:
             FROM stock_logs sl
             JOIN ingredients i ON i.id = sl.ingredient_id
             JOIN users u ON u.id = sl.recorded_by
+            WHERE i.is_active = TRUE
             ORDER BY sl.ingredient_id, sl.log_date DESC, sl.created_at DESC
         """
         with self._connect() as conn, conn.cursor() as cur:
@@ -489,6 +479,86 @@ class PostgresStore:
                 }
                 for r in rows
             ]
+
+    def save_rop_results(self, calc_date: date, items: list[dict[str, Any]]) -> None:
+        upsert_sql = """
+            INSERT INTO rop_results (
+                calc_date, ingredient_id, predicted_daily_demand, safety_stock,
+                reorder_point, closing_stock, needs_reorder, method_used, formula_explanation
+            )
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (calc_date, ingredient_id) DO UPDATE SET
+                predicted_daily_demand = EXCLUDED.predicted_daily_demand,
+                safety_stock = EXCLUDED.safety_stock,
+                reorder_point = EXCLUDED.reorder_point,
+                closing_stock = EXCLUDED.closing_stock,
+                needs_reorder = EXCLUDED.needs_reorder,
+                method_used = EXCLUDED.method_used,
+                formula_explanation = EXCLUDED.formula_explanation,
+                created_at = NOW()
+        """
+        with self._connect() as conn, conn.transaction(), conn.cursor() as cur:
+            for item in items:
+                cur.execute(
+                    upsert_sql,
+                    (
+                        calc_date,
+                        item["ingredient_id"],
+                        item["avg_daily_demand"],
+                        item["safety_stock"],
+                        item["reorder_point"],
+                        item["closing_stock"],
+                        item["needs_reorder"],
+                        item["method_used"],
+                        item["formula_explanation"],
+                    ),
+                )
+
+    def get_daily_summary(self, summary_date: date) -> dict[str, Any] | None:
+        query = """
+            SELECT id::text AS id, summary_date, summary_text, source, alert_count, created_at
+            FROM daily_summaries
+            WHERE summary_date = %s
+            LIMIT 1
+        """
+        with self._connect() as conn, conn.cursor() as cur:
+            cur.execute(query, (summary_date,))
+            row = cur.fetchone()
+            return {**dict(row), "fallback_reason": None} if row else None
+
+    def save_daily_summary(
+        self,
+        summary_date: date,
+        summary_text: str,
+        source: str,
+        alert_count: int,
+        fallback_reason: str | None = None,
+    ) -> dict[str, Any]:
+        upsert_sql = """
+            INSERT INTO daily_summaries (summary_date, summary_text, source, alert_count)
+            VALUES (%s, %s, %s, %s)
+            ON CONFLICT (summary_date) DO UPDATE SET
+                summary_text = EXCLUDED.summary_text,
+                source = EXCLUDED.source,
+                alert_count = EXCLUDED.alert_count,
+                created_at = NOW()
+            RETURNING id::text AS id, summary_date, summary_text, source, alert_count, created_at
+        """
+        with self._connect() as conn, conn.transaction(), conn.cursor() as cur:
+            cur.execute(upsert_sql, (summary_date, summary_text, source, alert_count))
+            row = dict(cur.fetchone())
+            return {**row, "fallback_reason": fallback_reason}
+
+    def list_daily_summaries(self, limit: int = 14) -> list[dict[str, Any]]:
+        query = """
+            SELECT id::text AS id, summary_date, summary_text, source, alert_count, created_at
+            FROM daily_summaries
+            ORDER BY summary_date DESC, created_at DESC
+            LIMIT %s
+        """
+        with self._connect() as conn, conn.cursor() as cur:
+            cur.execute(query, (limit,))
+            return [{**dict(r), "fallback_reason": None} for r in cur.fetchall()]
 
 
 @lru_cache
