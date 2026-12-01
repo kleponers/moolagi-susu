@@ -204,8 +204,8 @@ export default function StokPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#FAFBFD] text-[#0A2656] pb-24 sm:py-8">
-      <div className="mx-auto max-w-2xl bg-white sm:border sm:border-[#E2E8F0]">
+    <main className="min-h-screen bg-[#FAFBFD] text-[#0A2656] pb-24 sm:px-4 sm:py-6 md:px-6 md:py-8">
+      <div className="mx-auto max-w-5xl bg-white sm:border sm:border-[#E2E8F0]">
         {/* Compact Cobalt Header */}
         <header className="bg-[#0155D0] px-5 py-4 text-white">
           <div className="flex items-center justify-between gap-3">
@@ -306,18 +306,19 @@ export default function StokPage() {
               Belum ada data bahan pada kategori ini.
             </div>
           ) : (
-            <div className="divide-y divide-[#E2E8F0]">
-              {visibleIngredients.map((ingredient) => {
+            <div className="grid grid-cols-1 md:grid-cols-2">
+              {visibleIngredients.map((ingredient, idx) => {
                 const val = stockInputs[ingredient.id] ?? "";
                 const isFilled = val.trim() !== "";
                 const step = getStepForUnit(ingredient.unit);
+                const isLeftCol = idx % 2 === 0;
 
                 return (
                   <div
                     key={ingredient.id}
-                    className={`flex items-center justify-between gap-3 px-5 py-3.5 transition ${
-                      isFilled ? "bg-white" : "bg-[#FAFBFD]/60"
-                    }`}
+                    className={`flex items-center justify-between gap-3 border-b border-[#E2E8F0] px-5 py-3.5 transition ${
+                      isLeftCol ? "md:border-r md:border-r-[#E2E8F0]" : ""
+                    } ${isFilled ? "bg-white" : "bg-[#FAFBFD]/60"}`}
                   >
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-2">
@@ -394,7 +395,7 @@ export default function StokPage() {
 
           {/* Sticky Bottom Action Bar */}
           <div className="fixed right-0 bottom-0 left-0 border-t border-[#E2E8F0] bg-[#FAFBFD] px-5 py-3.5 sm:static">
-            <div className="mx-auto flex max-w-2xl items-center justify-between gap-3">
+            <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">
               <span className="hidden font-mono text-xs text-[#64748B] tabular-nums sm:inline">
                 {filledCount} dari {ingredients.length} bahan siap disimpan
               </span>
