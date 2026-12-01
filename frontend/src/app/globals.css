@@ -2,25 +2,40 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0a2656;
+  --cobalt: #0155d0;
+  --navy: #0a2656;
+  --butter: #f6d620;
+  --milk: #fafbfd;
+  --soft-blue: #eef4ff;
+  --hairline: #e2e8f0;
+  --input-border: #cbd5e1;
+  --muted: #64748b;
+  --subtle: #94a3b8;
+  --kritis: #dc2626;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-cobalt: var(--cobalt);
+  --color-navy: var(--navy);
+  --color-butter: var(--butter);
+  --color-milk: var(--milk);
+  --color-soft-blue: var(--soft-blue);
+  --color-hairline: var(--hairline);
+  --color-kritis: var(--kritis);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }

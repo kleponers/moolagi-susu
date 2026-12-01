@@ -1,76 +1,137 @@
-
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 
-import { getAuth } from "@/lib/auth-storage";
+import { clearAuth, getAuth } from "@/lib/auth-storage";
 import { getIngredients } from "@/lib/api/ingredients";
 import { saveClosingStock } from "@/lib/api/stocks";
 import { ApiError } from "@/lib/api/client";
 
 import type { Ingredient } from "@/types/api";
 
+type FilterTab = "all" | "utama" | "kemasan";
+
+const PACKAGING_UNITS = new Set(["pack", "roll"]);
+
+function getStepForUnit(unit: string): number {
+  const normalized = unit.toLowerCase();
+  if (normalized === "kg" || normalized === "ember") return 0.5;
+  return 1;
+}
+
+function formatDateHeader(isoDate: string): string {
+  if (!isoDate) return "Closing Hari Ini";
+  const [y, m, d] = isoDate.split("-").map(Number);
+  if (!y || !m || !d) return `Closing ${isoDate}`;
+  const dt = new Date(y, m - 1, d);
+  return (
+    "Closing " +
+    dt.toLocaleDateString("id-ID", {
+      weekday: "short",
+      day: "numeric",
+      month: "short",
+    })
+  );
+}
+
 export default function StokPage() {
   const router = useRouter();
 
   const [token, setToken] = useState("");
+  const [userName, setUserName] = useState("Dairysta");
   const [ingredients, setIngredients] = useState<Ingredient[]>([]);
   const [stockInputs, setStockInputs] = useState<Record<string, string>>({});
   const [logDate, setLogDate] = useState("");
+  const [activeTab, setActiveTab] = useState<FilterTab>("all");
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
 
-  // Ambil tanggal lokal dan data bahan setelah komponen dimuat.
   useEffect(() => {
-  const auth = getAuth();
+    const auth = getAuth();
 
-  if (!auth?.token) {
-    router.replace("/login");
-    return;
-  }
-
-  const accessToken = auth.token;
-  setToken(accessToken);
-
-  const today = new Date();
-  const localDate = [
-    today.getFullYear(),
-    String(today.getMonth() + 1).padStart(2, "0"),
-    String(today.getDate()).padStart(2, "0"),
-  ].join("-");
-
-  setLogDate(localDate);
-
-  async function loadIngredients() {
-    try {
-      const response = await getIngredients(accessToken);
-      setIngredients(response.items);
-    } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Gagal mengambil daftar bahan."
-      );
-    } finally {
-      setLoading(false);
+    if (!auth?.token) {
+      router.replace("/login");
+      return;
     }
-  }
 
-  loadIngredients();
-}, [router]);
+    const accessToken = auth.token;
+    setToken(accessToken);
+    if (auth.user?.full_name) {
+      setUserName(auth.user.full_name);
+    }
+
+    const today = new Date();
+    const localDate = [
+      today.getFullYear(),
+      String(today.getMonth() + 1).padStart(2, "0"),
+      String(today.getDate()).padStart(2, "0"),
+    ].join("-");
+
+    setLogDate(localDate);
+
+    async function loadIngredients() {
+      try {
+        const response = await getIngredients(accessToken);
+        setIngredients(response.items);
+      } catch (err) {
+        setError(
+          err instanceof Error
+            ? err.message
+            : "Gagal mengambil daftar bahan."
+        );
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    loadIngredients();
+  }, [router]);
+
+  const filledCount = useMemo(() => {
+    return ingredients.filter((ing) => {
+      const val = stockInputs[ing.id];
+      return val !== undefined && val.trim() !== "" && Number.isFinite(Number(val));
+    }).length;
+  }, [ingredients, stockInputs]);
+
+  const visibleIngredients = useMemo(() => {
+    if (activeTab === "all") return ingredients;
+    if (activeTab === "kemasan") {
+      return ingredients.filter((i) =>
+        PACKAGING_UNITS.has(i.unit.toLowerCase())
+      );
+    }
+    return ingredients.filter(
+      (i) => !PACKAGING_UNITS.has(i.unit.toLowerCase())
+    );
+  }, [ingredients, activeTab]);
 
   function handleStockChange(id: string, value: string) {
     setStockInputs((previous) => ({
       ...previous,
       [id]: value,
     }));
-
     setError("");
     setSuccess("");
+  }
+
+  function adjustStock(ingredient: Ingredient, delta: number) {
+    const raw = stockInputs[ingredient.id];
+    const base =
+      raw !== undefined && raw.trim() !== "" && Number.isFinite(Number(raw))
+        ? Number(raw)
+        : ingredient.latest_closing_stock ?? 0;
+    const next = Math.max(0, Math.round((base + delta) * 100) / 100);
+    handleStockChange(ingredient.id, String(next));
+  }
+
+  function handleLogout() {
+    clearAuth();
+    router.replace("/login");
   }
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -89,7 +150,6 @@ export default function StokPage() {
       return;
     }
 
-    // Validasi semua input sebelum dikirim.
     for (const ingredient of ingredients) {
       const value = stockInputs[ingredient.id];
 
@@ -118,9 +178,7 @@ export default function StokPage() {
 
     try {
       setSaving(true);
-
       const response = await saveClosingStock(payload, token);
-
       setSuccess(
         `${response.message} Total ${response.saved_count} bahan berhasil dicatat.`
       );
@@ -137,134 +195,97 @@ export default function StokPage() {
 
   if (loading) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-slate-50">
-        <p className="text-sm text-slate-500">Memuat daftar bahan...</p>
+      <main className="flex min-h-screen items-center justify-center bg-white">
+        <p className="font-mono text-xs text-[#64748B]">
+          Memuat daftar bahan...
+        </p>
       </main>
     );
   }
 
   return (
-    <main className="min-h-screen bg-slate-50 px-4 py-6 sm:px-6 lg:px-10">
-      <div className="mx-auto max-w-5xl">
-        <header className="mb-8">
-          <p className="mb-2 text-sm font-medium text-emerald-700">
-            MOOLAGI SUSU · OPERASIONAL OUTLET
-          </p>
+    <main className="min-h-screen bg-[#FAFBFD] text-[#0A2656] pb-24 sm:py-8">
+      <div className="mx-auto max-w-2xl bg-white sm:border sm:border-[#E2E8F0]">
+        {/* Compact Cobalt Header */}
+        <header className="bg-[#0155D0] px-5 py-4 text-white">
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <h1 className="font-display text-lg font-extrabold leading-tight tracking-tight">
+                {formatDateHeader(logDate)}
+              </h1>
+              <p className="mt-0.5 text-[11px] text-[#EEF4FF]">
+                {userName} · Purple Corner
+              </p>
+            </div>
 
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Input Stok Closing
-          </h1>
+            <div className="flex items-center gap-4">
+              <div className="text-right tabular-nums">
+                <div className="font-mono text-base font-bold text-[#F6D620] leading-none">
+                  {filledCount} / {ingredients.length}
+                </div>
+                <div className="mt-0.5 text-[10px] text-[#EEF4FF]">terisi</div>
+              </div>
 
-          <p className="mt-2 text-sm text-slate-500">
-            Catat jumlah persediaan bahan setelah operasional outlet selesai.
-          </p>
+              <button
+                type="button"
+                onClick={handleLogout}
+                className="rounded-[4px] border border-white/25 px-2.5 py-1.5 text-[11px] font-semibold text-white transition hover:bg-white/10"
+              >
+                Keluar
+              </button>
+            </div>
+          </div>
         </header>
 
         <form onSubmit={handleSubmit}>
-          <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <label
-              htmlFor="logDate"
-              className="mb-2 block text-sm font-semibold text-slate-700"
-            >
-              Tanggal pencatatan
-            </label>
-
-            <input
-              id="logDate"
-              type="date"
-              value={logDate}
-              onChange={(e) => setLogDate(e.target.value)}
-              className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 sm:w-64"
-              required
-            />
-          </section>
-
-          <section className="mb-6">
-            <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
-              <div>
-                <h2 className="text-lg font-bold text-slate-900">
-                  Daftar Bahan
-                </h2>
-                <p className="mt-1 text-sm text-slate-500">
-                  Masukkan stok akhir untuk setiap bahan.
-                </p>
-              </div>
-
-              <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
-                {ingredients.length} bahan
-              </span>
+          {/* Date + Underline Filter Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#E2E8F0] bg-[#FAFBFD] px-5">
+            <div className="flex items-center gap-5 text-xs font-bold">
+              {(
+                [
+                  ["all", `Semua (${ingredients.length})`],
+                  ["utama", "Bahan Utama"],
+                  ["kemasan", "Kemasan"],
+                ] as const
+              ).map(([key, label]) => {
+                const isActive = activeTab === key;
+                return (
+                  <button
+                    key={key}
+                    type="button"
+                    onClick={() => setActiveTab(key)}
+                    className={`border-b-2 py-3 transition ${
+                      isActive
+                        ? "border-[#0155D0] text-[#0155D0]"
+                        : "border-transparent text-[#64748B] hover:text-[#0A2656]"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
             </div>
 
-            {ingredients.length === 0 ? (
-              <div className="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
-                Belum ada data bahan.
-              </div>
-            ) : (
-              <div className="space-y-3">
-                {ingredients.map((ingredient) => (
-                  <div
-                    key={ingredient.id}
-                    className="grid grid-cols-1 gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:grid-cols-[1fr_180px] sm:items-center"
-                  >
-                    <div>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="font-semibold text-slate-900">
-                          {ingredient.name}
-                        </h3>
+            <div className="py-2">
+              <label htmlFor="logDate" className="sr-only">
+                Tanggal pencatatan
+              </label>
+              <input
+                id="logDate"
+                type="date"
+                value={logDate}
+                onChange={(e) => setLogDate(e.target.value)}
+                className="h-8 rounded-[4px] border border-[#CBD5E1] bg-white px-2 font-mono text-xs text-[#0A2656] outline-none focus:border-[#0155D0]"
+                required
+              />
+            </div>
+          </div>
 
-                        {ingredient.is_critical && (
-                          <span className="rounded-full bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-700">
-                            Kritis
-                          </span>
-                        )}
-                      </div>
-
-                      <p className="mt-1 text-xs text-slate-500">
-                        Kode: {ingredient.code}
-                      </p>
-
-                      <p className="mt-2 text-sm text-slate-600">
-                        Stok terakhir:{" "}
-                        <span className="font-semibold">
-                          {ingredient.latest_closing_stock ?? "-"}{" "}
-                          {ingredient.unit}
-                        </span>
-                      </p>
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor={`stock-${ingredient.id}`}
-                        className="mb-2 block text-sm font-medium text-slate-700"
-                      >
-                        Stok closing ({ingredient.unit})
-                      </label>
-
-                      <input
-                        id={`stock-${ingredient.id}`}
-                        type="number"
-                        min="0"
-                        step="any"
-                        inputMode="decimal"
-                        placeholder="Masukkan jumlah"
-                        value={stockInputs[ingredient.id] ?? ""}
-                        onChange={(e) =>
-                          handleStockChange(ingredient.id, e.target.value)
-                        }
-                        className="w-full rounded-xl border border-slate-300 px-3 py-3 text-sm outline-none transition placeholder:text-slate-400 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
-                        required
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-          </section>
-
+          {/* Feedback Banners */}
           {error && (
             <div
               role="alert"
-              className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+              className="border-b border-[#DC2626] bg-[#FEF2F2] px-5 py-3 text-xs font-semibold text-[#DC2626]"
             >
               {error}
             </div>
@@ -273,28 +294,118 @@ export default function StokPage() {
           {success && (
             <div
               role="status"
-              className="mb-4 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700"
+              className="border-b border-[#0155D0] bg-[#EEF4FF] px-5 py-3 text-xs font-semibold text-[#0155D0]"
             >
               {success}
             </div>
           )}
 
-          <div className="flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
-            <button
-              type="button"
-              onClick={() => router.refresh()}
-              className="rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100"
-            >
-              Refresh
-            </button>
+          {/* Flat Closing Ledger */}
+          {visibleIngredients.length === 0 ? (
+            <div className="px-5 py-12 text-center text-xs text-[#64748B]">
+              Belum ada data bahan pada kategori ini.
+            </div>
+          ) : (
+            <div className="divide-y divide-[#E2E8F0]">
+              {visibleIngredients.map((ingredient) => {
+                const val = stockInputs[ingredient.id] ?? "";
+                const isFilled = val.trim() !== "";
+                const step = getStepForUnit(ingredient.unit);
 
-            <button
-              type="submit"
-              disabled={saving || ingredients.length === 0}
-              className="rounded-xl bg-emerald-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              {saving ? "Menyimpan..." : "Simpan Stok Closing"}
-            </button>
+                return (
+                  <div
+                    key={ingredient.id}
+                    className={`flex items-center justify-between gap-3 px-5 py-3.5 transition ${
+                      isFilled ? "bg-white" : "bg-[#FAFBFD]/60"
+                    }`}
+                  >
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center gap-2">
+                        <label
+                          htmlFor={`stock-${ingredient.id}`}
+                          className="truncate text-sm font-bold text-[#0A2656]"
+                        >
+                          {ingredient.name}
+                        </label>
+                        {ingredient.is_critical && (
+                          <span className="shrink-0 rounded-[3px] bg-[#DC2626] px-1.5 py-0.5 text-[9px] font-bold tracking-wider text-white uppercase">
+                            Kritis
+                          </span>
+                        )}
+                      </div>
+                      <p className="mt-0.5 truncate font-mono text-[11px] text-[#64748B] tabular-nums">
+                        Kemarin:{" "}
+                        {ingredient.latest_closing_stock !== null
+                          ? `${ingredient.latest_closing_stock} ${ingredient.unit}`
+                          : "-"}{" "}
+                        · {ingredient.code}
+                      </p>
+                    </div>
+
+                    {/* Tactile Stepper: [ - | input + unit | + ] */}
+                    <div className="flex shrink-0 items-center overflow-hidden rounded-[6px] border border-[#CBD5E1] bg-white">
+                      <button
+                        type="button"
+                        aria-label={`Kurangi ${ingredient.name}`}
+                        onClick={() => adjustStock(ingredient, -step)}
+                        className="flex h-11 w-10 items-center justify-center text-base font-bold text-[#0A2656] transition hover:bg-[#FAFBFD] active:bg-[#E2E8F0]"
+                      >
+                        −
+                      </button>
+
+                      <div className="flex h-11 w-20 flex-col items-center justify-center border-x border-[#E2E8F0] px-1">
+                        <input
+                          id={`stock-${ingredient.id}`}
+                          type="number"
+                          min="0"
+                          step="any"
+                          inputMode="decimal"
+                          placeholder={
+                            ingredient.latest_closing_stock !== null
+                              ? String(ingredient.latest_closing_stock)
+                              : "0"
+                          }
+                          value={val}
+                          onChange={(e) =>
+                            handleStockChange(ingredient.id, e.target.value)
+                          }
+                          className="w-full bg-transparent text-center font-mono text-sm font-bold text-[#0A2656] outline-none placeholder:text-[#94A3B8] tabular-nums"
+                          required
+                        />
+                        <span className="text-[9px] leading-none text-[#64748B]">
+                          {ingredient.unit}
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        aria-label={`Tambah ${ingredient.name}`}
+                        onClick={() => adjustStock(ingredient, step)}
+                        className="flex h-11 w-10 items-center justify-center bg-[#EEF4FF] text-base font-bold text-[#0155D0] transition hover:bg-[#DCE9FF]"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+
+          {/* Sticky Bottom Action Bar */}
+          <div className="fixed right-0 bottom-0 left-0 border-t border-[#E2E8F0] bg-[#FAFBFD] px-5 py-3.5 sm:static">
+            <div className="mx-auto flex max-w-2xl items-center justify-between gap-3">
+              <span className="hidden font-mono text-xs text-[#64748B] tabular-nums sm:inline">
+                {filledCount} dari {ingredients.length} bahan siap disimpan
+              </span>
+              <button
+                type="submit"
+                disabled={saving || ingredients.length === 0}
+                className="h-11 w-full rounded-[6px] bg-[#0155D0] px-6 text-sm font-bold text-white transition hover:bg-[#0A2656] disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"
+              >
+                {saving ? "Menyimpan..." : "Simpan Stok Closing"}
+              </button>
+            </div>
           </div>
         </form>
       </div>
