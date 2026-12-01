@@ -6,6 +6,8 @@ from fastapi.testclient import TestClient
 os.environ["DATABASE_URL"] = ""
 os.environ["ML_SERVICE_URL"] = ""
 os.environ["GEMINI_API_KEY"] = ""
+os.environ["FONNTE_TOKEN"] = ""
+os.environ["WHATSAPP_TARGET"] = ""
 
 from app.core.config import get_settings  # noqa: E402
 from app.db.store import MemoryStore, get_store  # noqa: E402
@@ -224,3 +226,28 @@ def test_analytics_dashboard_kpi_and_filter():
     filtered = client.get("/api/v1/analytics/dashboard?ingredient_id=ING-ESKRIM", headers=headers).json()
     assert len(filtered["stock_vs_rop"]) == 1
     assert filtered["stock_vs_rop"][0]["ingredient_id"] == "ING-ESKRIM"
+
+
+def test_whatsapp_notification_preview_and_fallback():
+    karyawan_headers = _login_headers("karyawan")
+    assert client.get("/api/v1/notifications/whatsapp/preview", headers=karyawan_headers).status_code == 403
+
+    cfo_headers = _login_headers("cfo")
+    preview = client.get("/api/v1/notifications/whatsapp/preview", headers=cfo_headers)
+    assert preview.status_code == 200
+    p_body = preview.json()
+    assert p_body["fonnte_configured"] is False
+    assert p_body["critical_count"] >= 1
+    assert "Moolagi Susu" in p_body["message"]
+    assert p_body["wa_me_url"].startswith("https://wa.me/")
+
+    sent = client.post(
+        "/api/v1/notifications/whatsapp/send",
+        json={"target": "081234567890"},
+        headers=cfo_headers,
+    )
+    assert sent.status_code == 200
+    s_body = sent.json()
+    assert s_body["sent"] is False
+    assert s_body["provider"] == "wa_me_fallback"
+    assert s_body["wa_me_url"].startswith("https://wa.me/6281234567890?text=")

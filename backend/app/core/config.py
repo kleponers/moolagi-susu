@@ -12,6 +12,9 @@ class Settings(BaseSettings):
     database_url: str = ""
     ml_service_url: str = "http://localhost:8001"
     gemini_api_key: str = ""
+    fonnte_token: str = ""
+    whatsapp_target: str = ""
+    frontend_url: str = "https://moolagi-susu.vercel.app"
 
     model_config = SettingsConfigDict(
         env_file=".env",
