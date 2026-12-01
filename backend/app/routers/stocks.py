@@ -1,7 +1,7 @@
 from datetime import date
 from typing import Any
 
-from fastapi import APIRouter, Depends, Query, status
+from fastapi import APIRouter, BackgroundTasks, Depends, Query, status
 
 from app.core.security import get_current_user
 from app.db.store import get_store
@@ -11,6 +11,7 @@ from app.schemas.stock import (
     StockHistoryResponse,
     StockLogOut,
 )
+from app.services.notification_service import trigger_closing_alert_notification
 
 router = APIRouter(prefix="/api/v1/stocks", tags=["Stocks"])
 
@@ -22,6 +23,7 @@ router = APIRouter(prefix="/api/v1/stocks", tags=["Stocks"])
 )
 def record_closing_stock(
     payload: StockClosingRequest,
+    background_tasks: BackgroundTasks,
     current_user: dict[str, Any] = Depends(get_current_user),
 ) -> StockClosingResponse:
     store = get_store()
@@ -30,6 +32,7 @@ def record_closing_stock(
         items=[item.model_dump() for item in payload.items],
         user=current_user,
     )
+    background_tasks.add_task(trigger_closing_alert_notification, payload.log_date)
     records = [StockLogOut(**row) for row in created]
     return StockClosingResponse(
         message="Pencatatan stok closing berhasil disimpan.",

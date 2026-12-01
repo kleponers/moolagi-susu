@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.core.config import get_settings
-from app.routers import analytics, auth, health, ingredients, stocks
+from app.routers import analytics, auth, health, ingredients, notifications, stocks
 
 settings = get_settings()
 
@@ -67,3 +67,4 @@ app.include_router(auth.router)
 app.include_router(ingredients.router)
 app.include_router(stocks.router)
 app.include_router(analytics.router)
+app.include_router(notifications.router)
