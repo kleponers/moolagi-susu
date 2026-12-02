@@ -125,7 +125,7 @@ export default function SummaryPage() {
         {/* Ringkasan terpilih */}
         {summary && (
           <section className="border-y border-[#E2E8F0] py-8">
-            <p className="max-w-3xl text-base leading-relaxed whitespace-pre-line text-[#0A2656] sm:text-lg">
+            <p className="w-full text-base leading-relaxed whitespace-pre-line text-[#0A2656] sm:text-lg">
               {summary.summary_text}
             </p>
 
