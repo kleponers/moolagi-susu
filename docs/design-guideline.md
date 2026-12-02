@@ -44,8 +44,12 @@ Sudah terpasang di `frontend/src/app/layout.tsx`:
   - `PESAN` → `bg-[#F6D620] text-[#0A2656] text-[10px] font-bold tracking-wider uppercase px-1.5 py-0.5 rounded-[3px]`
   - `Aman` → teks polos `text-[11px] font-semibold text-[#64748B]` (tanpa kotak latar).
 - **Tombol Utama:** `rounded-[6px] bg-[#0155D0] hover:bg-[#0A2656] text-white font-bold`.
-- **Navigasi Desktop:** Top bar horizontal tipis `h-14` (`56px`) dengan border bawah `1px #E2E8F0` — bukan sidebar lebar 240px.
-- **Navigasi & Tab Filter:** Underline tab (`border-b-2 border-[#0155D0] text-[#0155D0]`), bukan pil bulat.
+- **Navigasi Desktop (4 menu utama):** Top bar horizontal tipis `h-14` (`56px`) dengan border bawah `1px #E2E8F0` — bukan sidebar lebar 240px:
+  1. `Input Stok` → `/stok` (semua role; Dairysta mobile/tablet ledger)
+  2. `Pesan Ulang` → `/alerts` (CFO & Owner; daftar ROP + saran pesan + salin WA)
+  3. `Ringkasan` → `/summary` (CFO & Owner; `GET /api/v1/summary/daily` lengkap + `GET /api/v1/summary/history`)
+  4. `Dashboard` → `/dashboard` (CFO & Owner; KPI strip + grafik Stok vs ROP + preview *Catatan Belanja Besok* yang memakai endpoint `GET /api/v1/summary/daily` yang sama dengan tautan ke `/summary`)
+- **Tab Filter:** Underline tab (`border-b-2 border-[#0155D0] text-[#0155D0]`), bukan pil bulat.
 
 ---
 
