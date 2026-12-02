@@ -1,43 +1,73 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 
+import Topbar from "@/components/topbar";
 import { getAuth } from "@/lib/auth-storage";
 import { getRopAlerts } from "@/lib/api/rop";
 
-import type { RopAlertsResponse, RopStatus } from "@/types/api";
+import type { RopAlertItem, RopAlertsResponse, User } from "@/types/api";
 
-const STATUS_STYLE: Record<
-  RopStatus,
-  { label: string; badge: string; card: string }
-> = {
-  KRITIS: {
-    label: "Kritis",
-    badge: "bg-red-50 text-red-700",
-    card: "border-red-200",
-  },
-  PERLU_PESAN: {
-    label: "Perlu Dipesan",
-    badge: "bg-amber-50 text-amber-700",
-    card: "border-amber-200",
-  },
-  AMAN: {
-    label: "Aman",
-    badge: "bg-emerald-50 text-emerald-700",
-    card: "border-slate-200",
-  },
-};
+type FilterTab = "needs" | "kritis" | "all";
+
+const ROW_GRID =
+  "grid grid-cols-[minmax(220px,1fr)_96px_72px_72px_140px_84px] items-center gap-x-4";
 
 const formatNumber = (n: number) =>
   n.toLocaleString("id-ID", { maximumFractionDigits: 2 });
 
+function subLine(item: RopAlertItem): string {
+  if (!item.needs_reorder) return `lead time ${item.lead_time_days} hari`;
+  const method = item.method_used === "ml_prediction" ? "ML" : "MA";
+  return `${item.avg_daily_demand.toFixed(2)}/hari × ${item.lead_time_days}h + ${item.safety_stock.toFixed(2)} [${method}]`;
+}
+
+function buildShoppingList(data: RopAlertsResponse): string {
+  const line = (i: RopAlertItem) =>
+    `- ${i.ingredient_name}: +${formatNumber(i.recommended_order_qty)} ${i.unit} (sisa ${formatNumber(i.closing_stock)})`;
+
+  const kritis = data.items.filter((i) => i.status === "KRITIS");
+  const perlu = data.items.filter((i) => i.status === "PERLU_PESAN");
+
+  const parts = [`*[Moolagi Susu] Daftar Belanja (${data.calc_date})*`];
+  if (kritis.length > 0) {
+    parts.push("", "*KRITIS (pesan hari ini):*", ...kritis.map(line));
+  }
+  if (perlu.length > 0) {
+    parts.push("", "*PERLU DIPESAN:*", ...perlu.map(line));
+  }
+  return parts.join("\n");
+}
+
+function StatusTag({ status }: { status: RopAlertItem["status"] }) {
+  if (status === "KRITIS") {
+    return (
+      <span className="rounded-[3px] bg-[#DC2626] px-1.5 py-0.5 text-[10px] font-bold tracking-wider text-white uppercase">
+        Kritis
+      </span>
+    );
+  }
+  if (status === "PERLU_PESAN") {
+    return (
+      <span className="rounded-[3px] bg-[#F6D620] px-1.5 py-0.5 text-[10px] font-bold tracking-wider text-[#0A2656] uppercase">
+        Pesan
+      </span>
+    );
+  }
+  return <span className="text-[11px] font-semibold text-[#64748B]">Aman</span>;
+}
+
 export default function AlertsPage() {
   const router = useRouter();
 
+  const [user, setUser] = useState<User | null>(null);
   const [data, setData] = useState<RopAlertsResponse | null>(null);
+  const [activeTab, setActiveTab] = useState<FilterTab>("needs");
+
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     const auth = getAuth();
@@ -48,6 +78,7 @@ export default function AlertsPage() {
     }
 
     const accessToken = auth.token;
+    const currentUser = auth.user;
 
     async function loadAlerts() {
       try {
@@ -60,6 +91,7 @@ export default function AlertsPage() {
             : "Gagal mengambil daftar bahan perlu dipesan.",
         );
       } finally {
+        setUser(currentUser);
         setLoading(false);
       }
     }
@@ -67,125 +99,188 @@ export default function AlertsPage() {
     loadAlerts();
   }, [router]);
 
+  const items = useMemo(() => data?.items ?? [], [data]);
+  const needsItems = useMemo(
+    () => items.filter((i) => i.needs_reorder),
+    [items],
+  );
+  const kritisItems = useMemo(
+    () => items.filter((i) => i.status === "KRITIS"),
+    [items],
+  );
+
+  const visibleItems =
+    activeTab === "needs"
+      ? needsItems
+      : activeTab === "kritis"
+        ? kritisItems
+        : items;
+
+  async function handleCopy() {
+    if (!data || needsItems.length === 0) return;
+    try {
+      await navigator.clipboard.writeText(buildShoppingList(data));
+      setError("");
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setError("Gagal menyalin daftar belanja. Coba lagi.");
+    }
+  }
+
   if (loading) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-slate-50">
-        <p className="text-sm text-slate-500">Memuat daftar bahan...</p>
+      <main className="flex min-h-screen items-center justify-center bg-white">
+        <p className="font-mono text-xs text-[#64748B]">
+          Memuat daftar bahan...
+        </p>
       </main>
     );
   }
 
-  const items = data?.items ?? [];
+  const criticalCount = data?.summary.critical_count ?? 0;
+  const reorderCount = data?.summary.reorder_count ?? 0;
 
   return (
-    <main className="min-h-screen bg-slate-50 px-4 py-6 sm:px-6 lg:px-10">
-      <div className="mx-auto max-w-5xl">
-        <header className="mb-8">
-          <p className="mb-2 text-sm font-medium text-emerald-700">
-            MOOLAGI SUSU · PEMBELIAN
-          </p>
+    <main className="min-h-screen bg-white text-[#0A2656]">
+      <Topbar user={user} active="/alerts" />
 
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Daftar Bahan Perlu Dipesan
-          </h1>
+      <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
+        {/* Heading */}
+        <section className="flex flex-wrap items-end justify-between gap-4 pt-10 pb-8">
+          <div>
+            <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
+              {criticalCount > 0 && (
+                <span className="bg-[#F6D620] px-2.5">
+                  {criticalCount} bahan kritis
+                </span>
+              )}
+              {criticalCount > 0 && reorderCount > 0 && (
+                <span className="mx-2">·</span>
+              )}
+              {reorderCount > 0 && <span>{reorderCount} perlu dipesan</span>}
+              {criticalCount === 0 && reorderCount === 0 && (
+                <span>Semua stok aman</span>
+              )}
+            </h1>
 
-          <p className="mt-2 text-sm text-slate-500">
-            Bahan dengan stok di bawah atau sama dengan titik pemesanan (ROP)
-            ditandai agar segera dipesan.
-          </p>
-        </header>
+            {data && (
+              <p className="mt-3 text-sm text-[#64748B]">
+                Dihitung otomatis dari stok closing terakhir &{" "}
+                {data.summary.ml_service_used
+                  ? "prediksi ML 7 hari"
+                  : "rata-rata pemakaian 7 hari"}{" "}
+                ({data.summary.safe_count} bahan lain aman).
+              </p>
+            )}
+          </div>
+
+          <button
+            type="button"
+            onClick={handleCopy}
+            disabled={needsItems.length === 0}
+            className="h-11 rounded-[6px] bg-[#0155D0] px-6 text-sm font-bold text-white transition hover:bg-[#0A2656] disabled:cursor-not-allowed disabled:opacity-50"
+          >
+            {copied ? "Tersalin" : "Salin daftar belanja WA"}
+          </button>
+        </section>
 
         {error && (
           <div
             role="alert"
-            className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+            className="mb-4 rounded-[6px] border border-[#DC2626] bg-[#FEF2F2] px-4 py-3 text-xs font-semibold text-[#DC2626]"
           >
             {error}
           </div>
         )}
 
-        {data && (
-          <section className="mb-6 flex flex-wrap gap-2">
-            <span className="rounded-full bg-red-50 px-3 py-1 text-xs font-semibold text-red-700">
-              {data.summary.critical_count} kritis
-            </span>
-            <span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
-              {data.summary.reorder_count} perlu dipesan
-            </span>
-            <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
-              {data.summary.safe_count} aman
-            </span>
-          </section>
-        )}
+        {/* Underline Tabs */}
+        <div className="flex items-center gap-6 border-b border-[#E2E8F0] text-sm font-bold sm:gap-8">
+          {(
+            [
+              ["needs", `Perlu tindakan (${needsItems.length})`],
+              ["kritis", `Kritis (${kritisItems.length})`],
+              ["all", `Semua bahan (${items.length})`],
+            ] as const
+          ).map(([key, label]) => {
+            const isActive = activeTab === key;
+            return (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setActiveTab(key)}
+                className={`border-b-2 py-3.5 transition ${
+                  isActive
+                    ? "border-[#0155D0] text-[#0155D0]"
+                    : "border-transparent text-[#64748B] hover:text-[#0A2656]"
+                }`}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </div>
 
-        <section>
-          {items.length === 0 ? (
-            <div className="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
-              Belum ada data bahan.
+        {/* Flat Ledger */}
+        <div className="overflow-x-auto">
+          <div className="min-w-[760px]">
+            <div
+              className={`${ROW_GRID} mt-8 border-b border-[#0A2656] pb-3 text-xs font-medium text-[#64748B]`}
+            >
+              <span>Bahan Baku</span>
+              <span className="text-right">Sisa</span>
+              <span className="text-right">Safety</span>
+              <span className="text-right">ROP</span>
+              <span className="text-right">Saran Pesan</span>
+              <span className="text-right">Status</span>
             </div>
-          ) : (
-            <div className="space-y-3">
-              {items.map((item) => {
-                const style = STATUS_STYLE[item.status] ?? STATUS_STYLE.AMAN;
 
-                return (
-                  <div
-                    key={item.ingredient_id}
-                    className={`rounded-2xl border bg-white p-4 shadow-sm ${style.card}`}
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="font-semibold text-slate-900">
-                          {item.ingredient_name}
-                        </h3>
-
-                      </div>
-
-                      <span
-                        className={`rounded-full px-3 py-1 text-xs font-semibold ${style.badge}`}
-                      >
-                        {style.label}
-                      </span>
-                    </div>
-
-                    <div className="mt-3 grid grid-cols-2 gap-3 text-sm text-slate-600 sm:grid-cols-4">
-                      <p>
-                        Stok terakhir:{" "}
-                        <span className="font-semibold text-slate-900">
-                          {formatNumber(item.closing_stock)} {item.unit}
-                        </span>
+            {visibleItems.length === 0 ? (
+              <div className="border-b border-[#E2E8F0] py-12 text-center text-xs text-[#64748B]">
+                {activeTab === "all"
+                  ? "Belum ada data bahan."
+                  : "Tidak ada bahan pada kategori ini."}
+              </div>
+            ) : (
+              <div className="divide-y divide-[#E2E8F0] border-b border-[#E2E8F0]">
+                {visibleItems.map((item) => (
+                  <div key={item.ingredient_id} className={`${ROW_GRID} py-4`}>
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-bold text-[#0A2656]">
+                        {item.ingredient_name}
                       </p>
-                      <p>
-                        Safety Stock:{" "}
-                        <span className="font-semibold text-slate-900">
-                          {formatNumber(item.safety_stock)} {item.unit}
-                        </span>
-                      </p>
-                      <p>
-                        ROP:{" "}
-                        <span className="font-semibold text-slate-900">
-                          {formatNumber(item.reorder_point)} {item.unit}
-                        </span>
-                      </p>
-                      <p>
-                        Saran pesan:{" "}
-                        <span className="font-semibold text-slate-900">
-                          {item.needs_reorder
-                            ? `${formatNumber(item.recommended_order_qty)} ${item.unit}`
-                            : "-"}
-                        </span>
+                      <p className="mt-0.5 truncate font-mono text-[11px] text-[#94A3B8] tabular-nums">
+                        {subLine(item)}
                       </p>
                     </div>
 
-                    <p className="mt-3 text-xs text-slate-500">
-                      {item.formula_explanation}
-                    </p>
+                    <span className="text-right font-mono text-sm font-medium text-[#0A2656] tabular-nums">
+                      {formatNumber(item.closing_stock)} {item.unit}
+                    </span>
+
+                    <span className="text-right font-mono text-sm text-[#94A3B8] tabular-nums">
+                      {formatNumber(item.safety_stock)}
+                    </span>
+
+                    <span className="text-right font-mono text-sm text-[#0A2656] tabular-nums">
+                      {formatNumber(item.reorder_point)}
+                    </span>
+
+                    <span className="text-right font-mono text-sm font-bold text-[#0155D0] tabular-nums">
+                      {item.needs_reorder
+                        ? `+${formatNumber(item.recommended_order_qty)} ${item.unit}`
+                        : "—"}
+                    </span>
+
+                    <span className="text-right">
+                      <StatusTag status={item.status} />
+                    </span>
                   </div>
-                );
-              })}
-            </div>
-          )}
-        </section>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
       </div>
     </main>
   );

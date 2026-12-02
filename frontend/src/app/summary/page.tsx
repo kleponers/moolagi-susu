@@ -3,10 +3,11 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
+import Topbar from "@/components/topbar";
 import { getAuth } from "@/lib/auth-storage";
 import { getDailySummary, getSummaryHistory } from "@/lib/api/summary";
 
-import type { DailySummary } from "@/types/api";
+import type { DailySummary, User } from "@/types/api";
 
 function formatDate(iso: string) {
   return new Date(iso + "T00:00:00").toLocaleDateString("id-ID", {
@@ -17,6 +18,13 @@ function formatDate(iso: string) {
   });
 }
 
+function formatTime(iso: string) {
+  return new Date(iso).toLocaleTimeString("id-ID", {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
 function sourceLabel(source: string) {
   return source === "gemini" ? "Gemini AI" : "Template otomatis";
 }
@@ -24,6 +32,7 @@ function sourceLabel(source: string) {
 export default function SummaryPage() {
   const router = useRouter();
 
+  const [user, setUser] = useState<User | null>(null);
   const [summary, setSummary] = useState<DailySummary | null>(null);
   const [history, setHistory] = useState<DailySummary[]>([]);
 
@@ -39,6 +48,7 @@ export default function SummaryPage() {
     }
 
     const accessToken = auth.token;
+    const currentUser = auth.user;
 
     async function loadSummary() {
       try {
@@ -55,6 +65,7 @@ export default function SummaryPage() {
             : "Gagal mengambil ringkasan harian.",
         );
       } finally {
+        setUser(currentUser);
         setLoading(false);
       }
     }
@@ -62,102 +73,119 @@ export default function SummaryPage() {
     loadSummary();
   }, [router]);
 
+  function handleSelect(item: DailySummary) {
+    setSummary(item);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   if (loading) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-slate-50">
-        <p className="text-sm text-slate-500">Memuat ringkasan...</p>
+      <main className="flex min-h-screen items-center justify-center bg-white">
+        <p className="font-mono text-xs text-[#64748B]">Memuat ringkasan...</p>
       </main>
     );
   }
 
   return (
-    <main className="min-h-screen bg-slate-50 px-4 py-6 sm:px-6 lg:px-10">
-      <div className="mx-auto max-w-5xl">
-        <header className="mb-8">
-          <p className="mb-2 text-sm font-medium text-emerald-700">
-            MOOLAGI SUSU · PEMILIK
-          </p>
+    <main className="min-h-screen bg-white text-[#0A2656]">
+      <Topbar user={user} active="/summary" />
 
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Ringkasan Harian
+      <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
+        {/* Heading */}
+        <section className="pt-10 pb-8">
+          <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
+            {!summary ? (
+              <span>Ringkasan Harian</span>
+            ) : summary.alert_count > 0 ? (
+              <span className="bg-[#F6D620] px-2.5">
+                {summary.alert_count} bahan perlu dipesan
+              </span>
+            ) : (
+              <span>Semua stok aman</span>
+            )}
           </h1>
 
-          <p className="mt-2 text-sm text-slate-500">
-            Ringkasan kondisi stok bahan baku hari ini.
-          </p>
-        </header>
+          {summary && (
+            <p className="mt-3 text-sm text-[#64748B]">
+              {formatDate(summary.summary_date)} · Disusun oleh{" "}
+              {sourceLabel(summary.source)}
+            </p>
+          )}
+        </section>
 
         {error && (
           <div
             role="alert"
-            className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+            className="mb-4 rounded-[6px] border border-[#DC2626] bg-[#FEF2F2] px-4 py-3 text-xs font-semibold text-[#DC2626]"
           >
             {error}
           </div>
         )}
 
+        {/* Ringkasan terpilih */}
         {summary && (
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-              <h2 className="text-lg font-bold text-slate-900">
-                {formatDate(summary.summary_date)}
-              </h2>
-
-              <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
-                {sourceLabel(summary.source)}
-              </span>
-            </div>
-
-            <p className="whitespace-pre-line text-sm leading-relaxed text-slate-700">
+          <section className="border-y border-[#E2E8F0] py-8">
+            <p className="max-w-3xl text-base leading-relaxed whitespace-pre-line text-[#0A2656] sm:text-lg">
               {summary.summary_text}
             </p>
 
-            <p className="mt-3 text-xs text-slate-500">
-              {summary.alert_count} bahan perlu dipesan
+            <p className="mt-5 font-mono text-[11px] text-[#64748B] tabular-nums">
+              Dibuat pukul {formatTime(summary.created_at)}
             </p>
+
+            {summary.source !== "gemini" && summary.fallback_reason && (
+              <p className="mt-1 font-mono text-[11px] text-[#94A3B8]">
+                {summary.fallback_reason}
+              </p>
+            )}
           </section>
         )}
 
-        <section>
-          <div className="mb-4">
-            <h2 className="text-lg font-bold text-slate-900">
-              Riwayat Ringkasan
-            </h2>
-            <p className="mt-1 text-sm text-slate-500">
-              Ringkasan hari-hari sebelumnya.
-            </p>
-          </div>
+        {/* Riwayat */}
+        <section className="mt-12">
+          <h2 className="font-display text-xl font-extrabold tracking-tight">
+            Riwayat ringkasan
+          </h2>
+          <p className="mt-1 text-sm text-[#64748B]">
+            Ketuk salah satu untuk membukanya di atas.
+          </p>
 
           {history.length === 0 ? (
-            <div className="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
+            <div className="mt-6 border-y border-[#E2E8F0] py-12 text-center text-xs text-[#64748B]">
               Belum ada riwayat ringkasan.
             </div>
           ) : (
-            <div className="space-y-3">
-              {history.map((item) => (
-                <div
-                  key={item.id}
-                  className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h3 className="font-semibold text-slate-900">
-                      {formatDate(item.summary_date)}
-                    </h3>
-
-                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
-                      {sourceLabel(item.source)}
-                    </span>
-                  </div>
-
-                  <p className="mt-2 text-sm text-slate-600">
-                    {item.summary_text}
-                  </p>
-
-                  <p className="mt-2 text-xs text-slate-500">
-                    {item.alert_count} bahan perlu dipesan
-                  </p>
-                </div>
-              ))}
+            <div className="mt-6 divide-y divide-[#E2E8F0] border-y border-[#E2E8F0]">
+              {history.map((item) => {
+                const isActive = item.id === summary?.id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => handleSelect(item)}
+                    className={`block min-h-11 w-full px-2 py-4 text-left transition hover:bg-[#FAFBFD] ${
+                      isActive ? "bg-[#FAFBFD]" : ""
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <span
+                        className={`text-sm font-bold ${
+                          isActive ? "text-[#0155D0]" : "text-[#0A2656]"
+                        }`}
+                      >
+                        {formatDate(item.summary_date)}
+                      </span>
+                      <span className="font-mono text-[11px] text-[#64748B] tabular-nums">
+                        {item.alert_count} perlu dipesan ·{" "}
+                        {sourceLabel(item.source)}
+                      </span>
+                    </div>
+                    <p className="mt-1 line-clamp-2 text-sm text-[#64748B]">
+                      {item.summary_text}
+                    </p>
+                  </button>
+                );
+              })}
             </div>
           )}
         </section>
