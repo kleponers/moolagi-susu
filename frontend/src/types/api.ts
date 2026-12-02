@@ -75,3 +75,51 @@ export interface ClosingStockResponse {
   saved_count: number;
   records: ClosingStockRecord[];
 }
+
+export type RopStatus = "KRITIS" | "PERLU_PESAN" | "AMAN";
+
+export interface RopAlertItem {
+  ingredient_id: string;
+  ingredient_name: string;
+  unit: string;
+  lead_time_days: number;
+  is_critical: boolean;
+  closing_stock: number;
+  avg_daily_demand: number;
+  safety_stock: number;
+  reorder_point: number;
+  recommended_order_qty: number;
+  needs_reorder: boolean;
+  status: RopStatus;
+  method_used: "ml_prediction" | "moving_average_fallback" | string;
+  formula_explanation: string;
+}
+
+export interface RopAlertsSummary {
+  total_ingredients: number;
+  critical_count: number;
+  reorder_count: number;
+  safe_count: number;
+  ml_service_used: boolean;
+}
+
+export interface RopAlertsResponse {
+  calc_date: string;
+  summary: RopAlertsSummary;
+  items: RopAlertItem[];
+}
+
+export interface DailySummary {
+  id: string;
+  summary_date: string;
+  summary_text: string;
+  source: "gemini" | "template_fallback" | string;
+  alert_count: number;
+  fallback_reason: string | null;
+  created_at: string;
+}
+
+export interface DailySummaryHistoryResponse {
+  items: DailySummary[];
+  total: number;
+}
