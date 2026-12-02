@@ -1,11 +1,25 @@
 from __future__ import annotations
 
+import re
 from datetime import date
 from typing import Any
 
 import httpx
 
 from app.core.config import get_settings
+
+
+def _fmt_num(val: float) -> str:
+    if float(val).is_integer():
+        return str(int(val))
+    return f"{val:.2f}".rstrip("0").rstrip(".").replace(".", ",")
+
+
+def _strip_markdown(text: str) -> str:
+    cleaned = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
+    cleaned = re.sub(r"`([^`]*)`", r"\1", cleaned)
+    cleaned = re.sub(r"^#+\s*", "", cleaned, flags=re.MULTILINE)
+    return cleaned.strip()
 
 
 def _build_template_summary(
@@ -18,26 +32,36 @@ def _build_template_summary(
 
     if not kritis and not perlu:
         return (
-            f"Ringkasan Stok Moolagi Susu ({summary_date.isoformat()}): "
-            f"Seluruh {aman_count} bahan baku berada dalam kondisi AMAN di atas titik pemesanan (ROP). "
-            f"Belum ada bahan yang perlu segera dipesan hari ini."
+            f"1. Semua {aman_count} bahan baku Moolagi Susu berada di atas batas aman (ROP) "
+            f"per {summary_date.strftime('%d/%m/%Y')}.\n"
+            "2. Belum ada bahan yang perlu dipesan hari ini — pantau kembali saat closing berikutnya."
         )
 
-    parts = [f"Ringkasan Stok Moolagi Susu ({summary_date.isoformat()}):"]
+    lines: list[str] = []
+    step = 1
+
     if kritis:
         kritis_list = ", ".join(
-            f"{x['ingredient_name']} (sisa {x['closing_stock']} {x['unit']}, ROP {x['reorder_point']} {x['unit']})"
-            for x in kritis[:5]
+            f"{x['ingredient_name']} (sisa {_fmt_num(x['closing_stock'])} {x['unit']}, "
+            f"pesan +{_fmt_num(x['recommended_order_qty'])} {x['unit']})"
+            for x in kritis[:6]
         )
-        parts.append(f"KRITIS ({len(kritis)} bahan, segera pesan hari ini): {kritis_list}.")
+        lines.append(f"{step}. Prioritas order hari ini ({len(kritis)} kritis): {kritis_list}.")
+        step += 1
+
     if perlu:
         perlu_list = ", ".join(
-            f"{x['ingredient_name']} (sisa {x['closing_stock']} {x['unit']}, ROP {x['reorder_point']} {x['unit']})"
-            for x in perlu[:5]
+            f"{x['ingredient_name']} (sisa {_fmt_num(x['closing_stock'])} {x['unit']}, "
+            f"ROP {_fmt_num(x['reorder_point'])} {x['unit']})"
+            for x in perlu[:6]
         )
-        parts.append(f"PERLU DIPESAN ({len(perlu)} bahan): {perlu_list}.")
-    parts.append(f"Sebanyak {aman_count} bahan lainnya masih dalam status AMAN.")
-    return " ".join(parts)
+        lines.append(f"{step}. Siapkan untuk besok ({len(perlu)} perlu dipesan): {perlu_list}.")
+        step += 1
+
+    lines.append(
+        f"{step}. Stok aman: {aman_count} bahan baku lainnya masih mencukupi operasional Moolagi Susu."
+    )
+    return "\n".join(lines)
 
 
 def generate_daily_summary(
@@ -60,17 +84,21 @@ def generate_daily_summary(
 
     # Kirim HANYA data stok agregat (tanpa data pribadi/omzet) sesuai Project Plan Bagian D
     ringkas_data = [
-        f"- {x['ingredient_name']}: sisa {x['closing_stock']} {x['unit']}, "
-        f"ROP {x['reorder_point']} {x['unit']}, status {x['status']}, "
-        f"saran pesan {x['recommended_order_qty']} {x['unit']}"
+        f"- {x['ingredient_name']}: sisa {_fmt_num(x['closing_stock'])} {x['unit']}, "
+        f"ROP {_fmt_num(x['reorder_point'])} {x['unit']}, status {x['status']}, "
+        f"saran pesan +{_fmt_num(x['recommended_order_qty'])} {x['unit']}"
         for x in rop_items
     ]
     prompt = (
         "Kamu adalah asisten operasional untuk pemilik dan bagian pembelian UMKM minuman Moolagi Susu. "
-        f"Buat ringkasan kondisi stok harian tanggal {summary_date.isoformat()} dalam Bahasa Indonesia "
-        "yang singkat, jelas, sopan, dan langsung bisa ditindaklanjuti (maksimal 4 kalimat, tanpa markdown rumit). "
-        "Sebutkan bahan yang berstatus KRITIS atau PERLU_PESAN terlebih dahulu beserta saran aksinya, "
-        "lalu tutup dengan jumlah bahan yang masih AMAN.\n\n"
+        f"Buat ringkasan kondisi stok harian tanggal {summary_date.strftime('%d/%m/%Y')} dalam Bahasa Indonesia "
+        "yang singkat, natural, dan langsung bisa ditindaklanjuti.\n"
+        "ATURAN FORMAT WAJIB:\n"
+        "- Tulis tepat 3 poin bernomor (1., 2., 3.), masing-masing dipisahkan newline (\\n).\n"
+        "- DILARANG memakai simbol markdown (jangan pakai **, *, #, atau bullet -).\n"
+        "- Poin 1: bahan berstatus KRITIS yang harus segera dipesan hari ini beserta saran jumlah pesan.\n"
+        "- Poin 2: bahan berstatus PERLU_PESAN yang perlu dipantau besok.\n"
+        "- Poin 3: ringkasan singkat jumlah bahan yang masih AMAN.\n\n"
         "Data stok agregat:\n" + "\n".join(ringkas_data)
     )
 
@@ -86,15 +114,16 @@ def generate_daily_summary(
             )
             if resp.status_code == 200:
                 data = resp.json()
-                text = (
+                raw_text = (
                     data.get("candidates", [{}])[0]
                     .get("content", {})
                     .get("parts", [{}])[0]
                     .get("text", "")
                     .strip()
                 )
-                if text:
-                    return text, "gemini", None
+                cleaned = _strip_markdown(raw_text)
+                if cleaned:
+                    return cleaned, "gemini", None
             return (
                 _build_template_summary(summary_date, rop_items),
                 "template_fallback",
