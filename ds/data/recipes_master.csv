@@ -1,0 +1,213 @@
+menu_id,kategori,varian_rasa,ukuran,ingredient_id,qty_per_serving,unit,raw_qty,raw_unit,is_assumption
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-SKM,0.0306,kaleng,15,gr,false
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-SKM,0.0306,kaleng,15,gr,false
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-BASIC-TARO-S,Moo Basic,Taro,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-SKM,0.0306,kaleng,15,gr,false
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-BASIC-TARO-L,Moo Basic,Taro,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-CRUMBLE-TIRA,0.01,kg,10,gr,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-CHEESE,0.01,pack,10,gr/ml,false
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-CRUMBLE-TIRA,0.01,kg,10,gr,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-CHEESE,0.005,pack,5,gr/ml,false
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-CRUMBLE-RV,0.01,kg,10,gr,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-CHEESE,0.01,pack,10,gr/ml,false
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-CRUMBLE-RV,0.01,kg,10,gr,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-CHEESE,0.005,pack,5,gr/ml,false
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-CRUMBLE-CNC,0.01,kg,10,gr,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-CHEESE,0.01,pack,10,gr/ml,false
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-CRUMBLE-CNC,0.01,kg,10,gr,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-CHEESE,0.005,pack,5,gr/ml,false
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-CRUMBLE-MATCHA,0.01,kg,10,gr,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-CHEESE,0.01,pack,10,gr/ml,false
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,ING-SEALER,0.001,roll,1,pcs,true
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-CRUMBLE-MATCHA,0.01,kg,10,gr,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-CHEESE,0.005,pack,5,gr/ml,false
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-SEDOTAN-BIASA,0.02,pack,1,pcs,true
+MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,ING-SEALER,0.001,roll,1,pcs,true
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-CRUMBLE-TIRA,0.005,kg,5,gr,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-CRUMBLE-TIRA,0.01,kg,10,gr,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-CRUMBLE-RV,0.005,kg,5,gr,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-CRUMBLE-RV,0.01,kg,10,gr,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-CRUMBLE-CNC,0.005,kg,5,gr,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-CRUMBLE-CNC,0.01,kg,10,gr,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-SUSU,0.15,liter,150,gr/ml,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-ESBATU,0.016,bal,160,gr,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-CUP-14,0.02,pack,1,pcs,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-POWDER,0.02,kg,20,gr,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-CRUMBLE-MATCHA,0.005,kg,5,gr,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-SUSU,0.25,liter,250,gr/ml,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-ESBATU,0.0225,bal,225,gr,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-CUP-22,0.02,pack,1,pcs,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-PLASTIK,0.02,pack,1,pcs,true
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-POWDER,0.04,kg,40,gr,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-CRUMBLE-MATCHA,0.01,kg,10,gr,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-ESKRIM,0.0075,ember,60,gr,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-SKM,0.0204,kaleng,10,gr,false
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-LID-DOME,0.02,pack,1,pcs,true
+MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,ING-SEDOTAN-SENDOK,0.02,pack,1,pcs,true
+ADDON-CRUMBLE,Add-on,Crumble,-,ING-CRUMBLE-CNC,0.0025,kg,2.5,gr,true
+ADDON-CRUMBLE,Add-on,Crumble,-,ING-CRUMBLE-MATCHA,0.0025,kg,2.5,gr,true
+ADDON-CRUMBLE,Add-on,Crumble,-,ING-CRUMBLE-RV,0.0025,kg,2.5,gr,true
+ADDON-CRUMBLE,Add-on,Crumble,-,ING-CRUMBLE-TIRA,0.0025,kg,2.5,gr,true
+ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,ING-CHEESE,0.01,pack,10,gr/ml,true
+ADDON-ES-KRIM,Add-on,Es Krim,-,ING-ESKRIM,0.0075,ember,60,gr,true
