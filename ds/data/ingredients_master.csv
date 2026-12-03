@@ -1,0 +1,18 @@
+ingredient_id,ingredient_name,unit,lead_time_days,initial_stock,is_assumption,pack_qty,pack_unit,notes
+ING-ESKRIM,Es Krim Vanila (1 ember = 8L),ember,1,1.0,false,8000,gr/ml,1 ember = 8000 gr/ml
+ING-SUSU,Susu Pasteurisasi,liter,1,35.0,false,1000,gr/ml,50L/hari (45L/L)
+ING-POWDER,Powder Minuman (All Varian),kg,2,2.0,false,1000,gr,1-2kg/hari
+ING-CRUMBLE-CNC,Crumble Cookies & Cream,kg,1,1.0,false,1000,gr,1000 gr/pack
+ING-CRUMBLE-MATCHA,Crumble Matcha,kg,1,1.5,false,1000,gr,1000 gr/pack
+ING-CRUMBLE-RV,Crumble Red Velvet,kg,1,3.0,false,1000,gr,1000 gr/pack
+ING-CRUMBLE-TIRA,Crumble Tiramisu,kg,1,3.0,false,1000,gr,1000 gr/pack
+ING-ESBATU,Es Batu (1 bal = 10kg),bal,1,1.0,false,10000,gr,2 bal/hari (1 bal = 10kg)
+ING-SKM,Susu Kental Manis (SKM),kaleng,2,12.0,false,490,gr,10 kaleng/minggu (490gr/kaleng)
+ING-CHEESE,Cheese Foam,pack,3,8.0,false,1000,gr/ml,20 pack/bulan (1000gr/pack)
+ING-CUP-14,Cup 14oz - Small (1 pack = 50 pcs),pack,2,10.0,false,50,pcs,1 pack = 50 pcs
+ING-CUP-22,Cup 22oz - Large (1 pack = 50 pcs),pack,2,10.0,false,50,pcs,1 pack = 50 pcs
+ING-LID-DOME,Lid Dome (Tutup Moo Float),pack,2,12.0,true,50,pcs,Asumsi 1 pack = 50 pcs
+ING-SEDOTAN-BIASA,Sedotan Biasa,pack,2,3.0,true,50,pcs,Asumsi 1 pack = 50 pcs
+ING-SEDOTAN-SENDOK,Sedotan Sendok,pack,2,3.0,true,50,pcs,Asumsi 1 pack = 50 pcs
+ING-PLASTIK,Plastik T,pack,2,6.0,true,50,pcs,Asumsi 1 pack = 50 pcs
+ING-SEALER,Lid Sealer (0 = roll terakhir dipakai),roll,3,2.0,true,1000,pcs,Asumsi 1 roll = 1000 cup

@@ -1,0 +1,551 @@
+tanggal,hari_ke,menu_id,kategori,varian_rasa,ukuran,qty,is_stockout_day
+2026-11-01,1,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,21,false
+2026-11-01,1,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,27,false
+2026-11-01,1,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,10,false
+2026-11-01,1,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,18,false
+2026-11-01,1,MOO-BASIC-TARO-S,Moo Basic,Taro,S,2,false
+2026-11-01,1,MOO-BASIC-TARO-L,Moo Basic,Taro,L,3,false
+2026-11-01,1,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,5,false
+2026-11-01,1,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,8,false
+2026-11-01,1,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,4,false
+2026-11-01,1,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,3,false
+2026-11-01,1,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,15,false
+2026-11-01,1,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,16,false
+2026-11-01,1,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,11,false
+2026-11-01,1,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,3,false
+2026-11-01,1,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,3,false
+2026-11-01,1,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,4,false
+2026-11-01,1,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,1,false
+2026-11-01,1,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,1,false
+2026-11-01,1,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,10,false
+2026-11-01,1,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,11,false
+2026-11-01,1,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,6,false
+2026-11-01,1,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,13,false
+2026-11-01,1,ADDON-CRUMBLE,Add-on,Crumble,-,9,false
+2026-11-01,1,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,9,false
+2026-11-01,1,ADDON-ES-KRIM,Add-on,Es Krim,-,18,false
+2026-11-02,2,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,9,false
+2026-11-02,2,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,21,false
+2026-11-02,2,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,10,false
+2026-11-02,2,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,16,false
+2026-11-02,2,MOO-BASIC-TARO-S,Moo Basic,Taro,S,2,false
+2026-11-02,2,MOO-BASIC-TARO-L,Moo Basic,Taro,L,3,false
+2026-11-02,2,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,4,false
+2026-11-02,2,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,6,false
+2026-11-02,2,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,2,false
+2026-11-02,2,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,2,false
+2026-11-02,2,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,14,false
+2026-11-02,2,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,10,false
+2026-11-02,2,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,6,false
+2026-11-02,2,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,11,false
+2026-11-02,2,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,2,false
+2026-11-02,2,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,3,false
+2026-11-02,2,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,3,false
+2026-11-02,2,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,1,false
+2026-11-02,2,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,9,false
+2026-11-02,2,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,15,false
+2026-11-02,2,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,6,false
+2026-11-02,2,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,12,false
+2026-11-02,2,ADDON-CRUMBLE,Add-on,Crumble,-,7,false
+2026-11-02,2,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,4,false
+2026-11-02,2,ADDON-ES-KRIM,Add-on,Es Krim,-,15,false
+2026-11-03,3,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,7,false
+2026-11-03,3,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,17,false
+2026-11-03,3,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,4,false
+2026-11-03,3,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,11,false
+2026-11-03,3,MOO-BASIC-TARO-S,Moo Basic,Taro,S,0,false
+2026-11-03,3,MOO-BASIC-TARO-L,Moo Basic,Taro,L,1,false
+2026-11-03,3,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,4,false
+2026-11-03,3,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,3,false
+2026-11-03,3,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,3,false
+2026-11-03,3,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,3,false
+2026-11-03,3,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,14,false
+2026-11-03,3,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,8,false
+2026-11-03,3,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,11,false
+2026-11-03,3,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,6,false
+2026-11-03,3,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,3,false
+2026-11-03,3,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,2,false
+2026-11-03,3,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,3,false
+2026-11-03,3,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,0,false
+2026-11-03,3,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,7,false
+2026-11-03,3,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,5,false
+2026-11-03,3,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,2,false
+2026-11-03,3,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,5,false
+2026-11-03,3,ADDON-CRUMBLE,Add-on,Crumble,-,2,false
+2026-11-03,3,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,4,false
+2026-11-03,3,ADDON-ES-KRIM,Add-on,Es Krim,-,2,false
+2026-11-04,4,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,19,false
+2026-11-04,4,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,13,false
+2026-11-04,4,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,10,false
+2026-11-04,4,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,20,false
+2026-11-04,4,MOO-BASIC-TARO-S,Moo Basic,Taro,S,7,false
+2026-11-04,4,MOO-BASIC-TARO-L,Moo Basic,Taro,L,5,false
+2026-11-04,4,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,6,false
+2026-11-04,4,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,11,false
+2026-11-04,4,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,5,false
+2026-11-04,4,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,5,false
+2026-11-04,4,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,20,false
+2026-11-04,4,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,15,false
+2026-11-04,4,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,11,false
+2026-11-04,4,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,9,false
+2026-11-04,4,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-04,4,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,4,false
+2026-11-04,4,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-04,4,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,0,false
+2026-11-04,4,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,8,false
+2026-11-04,4,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,6,false
+2026-11-04,4,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,2,false
+2026-11-04,4,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,8,false
+2026-11-04,4,ADDON-CRUMBLE,Add-on,Crumble,-,6,false
+2026-11-04,4,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,5,false
+2026-11-04,4,ADDON-ES-KRIM,Add-on,Es Krim,-,7,false
+2026-11-05,5,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,3,false
+2026-11-05,5,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,5,false
+2026-11-05,5,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,4,false
+2026-11-05,5,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,11,false
+2026-11-05,5,MOO-BASIC-TARO-S,Moo Basic,Taro,S,1,false
+2026-11-05,5,MOO-BASIC-TARO-L,Moo Basic,Taro,L,4,false
+2026-11-05,5,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-05,5,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,1,false
+2026-11-05,5,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-05,5,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,3,false
+2026-11-05,5,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,0,false
+2026-11-05,5,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,8,false
+2026-11-05,5,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,0,false
+2026-11-05,5,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,4,false
+2026-11-05,5,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-05,5,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,4,false
+2026-11-05,5,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-05,5,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,3,false
+2026-11-05,5,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,2,false
+2026-11-05,5,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,13,false
+2026-11-05,5,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,1,false
+2026-11-05,5,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,7,false
+2026-11-05,5,ADDON-CRUMBLE,Add-on,Crumble,-,2,false
+2026-11-05,5,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,7,false
+2026-11-05,5,ADDON-ES-KRIM,Add-on,Es Krim,-,6,false
+2026-11-06,6,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,5,false
+2026-11-06,6,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,9,false
+2026-11-06,6,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,4,false
+2026-11-06,6,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,8,false
+2026-11-06,6,MOO-BASIC-TARO-S,Moo Basic,Taro,S,1,false
+2026-11-06,6,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-06,6,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-06,6,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,1,false
+2026-11-06,6,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-06,6,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,4,false
+2026-11-06,6,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,0,false
+2026-11-06,6,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,10,false
+2026-11-06,6,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,0,false
+2026-11-06,6,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,4,false
+2026-11-06,6,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-06,6,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,10,false
+2026-11-06,6,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,1,false
+2026-11-06,6,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,5,false
+2026-11-06,6,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,1,false
+2026-11-06,6,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,18,false
+2026-11-06,6,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,5,false
+2026-11-06,6,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,22,false
+2026-11-06,6,ADDON-CRUMBLE,Add-on,Crumble,-,5,false
+2026-11-06,6,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,1,false
+2026-11-06,6,ADDON-ES-KRIM,Add-on,Es Krim,-,16,false
+2026-11-07,7,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,4,false
+2026-11-07,7,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,8,false
+2026-11-07,7,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,5,false
+2026-11-07,7,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,11,false
+2026-11-07,7,MOO-BASIC-TARO-S,Moo Basic,Taro,S,0,false
+2026-11-07,7,MOO-BASIC-TARO-L,Moo Basic,Taro,L,4,false
+2026-11-07,7,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-07,7,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,3,false
+2026-11-07,7,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-07,7,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,0,false
+2026-11-07,7,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,0,false
+2026-11-07,7,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,15,false
+2026-11-07,7,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,0,false
+2026-11-07,7,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,16,false
+2026-11-07,7,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-07,7,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,2,false
+2026-11-07,7,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-07,7,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,0,false
+2026-11-07,7,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,0,false
+2026-11-07,7,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,9,false
+2026-11-07,7,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,1,false
+2026-11-07,7,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,8,false
+2026-11-07,7,ADDON-CRUMBLE,Add-on,Crumble,-,4,false
+2026-11-07,7,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,6,false
+2026-11-07,7,ADDON-ES-KRIM,Add-on,Es Krim,-,5,false
+2026-11-08,8,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,9,false
+2026-11-08,8,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,7,false
+2026-11-08,8,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,6,false
+2026-11-08,8,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,6,false
+2026-11-08,8,MOO-BASIC-TARO-S,Moo Basic,Taro,S,2,false
+2026-11-08,8,MOO-BASIC-TARO-L,Moo Basic,Taro,L,3,false
+2026-11-08,8,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-08,8,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,4,false
+2026-11-08,8,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-08,8,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,2,false
+2026-11-08,8,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,3,false
+2026-11-08,8,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,15,false
+2026-11-08,8,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,3,false
+2026-11-08,8,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,6,false
+2026-11-08,8,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,2,false
+2026-11-08,8,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,2,false
+2026-11-08,8,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-08,8,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,4,false
+2026-11-08,8,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,2,false
+2026-11-08,8,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,10,false
+2026-11-08,8,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,0,false
+2026-11-08,8,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,9,false
+2026-11-08,8,ADDON-CRUMBLE,Add-on,Crumble,-,1,false
+2026-11-08,8,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,3,false
+2026-11-08,8,ADDON-ES-KRIM,Add-on,Es Krim,-,9,false
+2026-11-09,9,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,6,false
+2026-11-09,9,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,13,false
+2026-11-09,9,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,3,false
+2026-11-09,9,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,11,false
+2026-11-09,9,MOO-BASIC-TARO-S,Moo Basic,Taro,S,1,false
+2026-11-09,9,MOO-BASIC-TARO-L,Moo Basic,Taro,L,3,false
+2026-11-09,9,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-09,9,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,2,false
+2026-11-09,9,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-09,9,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,4,false
+2026-11-09,9,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,2,false
+2026-11-09,9,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,8,false
+2026-11-09,9,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,0,false
+2026-11-09,9,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,4,false
+2026-11-09,9,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-09,9,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,12,false
+2026-11-09,9,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-09,9,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,5,false
+2026-11-09,9,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,1,false
+2026-11-09,9,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,16,false
+2026-11-09,9,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,0,false
+2026-11-09,9,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,12,false
+2026-11-09,9,ADDON-CRUMBLE,Add-on,Crumble,-,0,false
+2026-11-09,9,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,3,false
+2026-11-09,9,ADDON-ES-KRIM,Add-on,Es Krim,-,6,false
+2026-11-10,10,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,6,false
+2026-11-10,10,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,3,false
+2026-11-10,10,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,3,false
+2026-11-10,10,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,8,false
+2026-11-10,10,MOO-BASIC-TARO-S,Moo Basic,Taro,S,0,false
+2026-11-10,10,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-10,10,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,1,false
+2026-11-10,10,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,0,false
+2026-11-10,10,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-10,10,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,0,false
+2026-11-10,10,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,0,false
+2026-11-10,10,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,9,false
+2026-11-10,10,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,1,false
+2026-11-10,10,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,6,false
+2026-11-10,10,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,1,false
+2026-11-10,10,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,4,false
+2026-11-10,10,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-10,10,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,4,false
+2026-11-10,10,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,1,false
+2026-11-10,10,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,20,false
+2026-11-10,10,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,1,false
+2026-11-10,10,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,10,false
+2026-11-10,10,ADDON-CRUMBLE,Add-on,Crumble,-,3,false
+2026-11-10,10,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,4,false
+2026-11-10,10,ADDON-ES-KRIM,Add-on,Es Krim,-,9,false
+2026-11-11,11,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,6,false
+2026-11-11,11,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,8,false
+2026-11-11,11,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,5,false
+2026-11-11,11,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,4,false
+2026-11-11,11,MOO-BASIC-TARO-S,Moo Basic,Taro,S,1,false
+2026-11-11,11,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-11,11,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,2,false
+2026-11-11,11,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,2,false
+2026-11-11,11,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,3,false
+2026-11-11,11,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,1,false
+2026-11-11,11,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,0,false
+2026-11-11,11,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,6,false
+2026-11-11,11,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,3,false
+2026-11-11,11,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,2,false
+2026-11-11,11,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,1,false
+2026-11-11,11,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,1,false
+2026-11-11,11,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,1,false
+2026-11-11,11,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,0,false
+2026-11-11,11,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,3,false
+2026-11-11,11,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,7,false
+2026-11-11,11,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,1,false
+2026-11-11,11,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,10,false
+2026-11-11,11,ADDON-CRUMBLE,Add-on,Crumble,-,1,false
+2026-11-11,11,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,4,false
+2026-11-11,11,ADDON-ES-KRIM,Add-on,Es Krim,-,3,false
+2026-11-12,12,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,5,false
+2026-11-12,12,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,6,false
+2026-11-12,12,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,7,false
+2026-11-12,12,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,10,false
+2026-11-12,12,MOO-BASIC-TARO-S,Moo Basic,Taro,S,3,false
+2026-11-12,12,MOO-BASIC-TARO-L,Moo Basic,Taro,L,4,false
+2026-11-12,12,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,1,false
+2026-11-12,12,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,4,false
+2026-11-12,12,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,9,false
+2026-11-12,12,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,8,false
+2026-11-12,12,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,1,false
+2026-11-12,12,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,18,false
+2026-11-12,12,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,0,false
+2026-11-12,12,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,6,false
+2026-11-12,12,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-12,12,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,4,false
+2026-11-12,12,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-12,12,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,1,false
+2026-11-12,12,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,1,false
+2026-11-12,12,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,2,false
+2026-11-12,12,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,1,false
+2026-11-12,12,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,2,false
+2026-11-12,12,ADDON-CRUMBLE,Add-on,Crumble,-,2,false
+2026-11-12,12,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,5,false
+2026-11-12,12,ADDON-ES-KRIM,Add-on,Es Krim,-,3,false
+2026-11-13,13,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,2,false
+2026-11-13,13,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,5,false
+2026-11-13,13,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,3,false
+2026-11-13,13,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,2,false
+2026-11-13,13,MOO-BASIC-TARO-S,Moo Basic,Taro,S,1,false
+2026-11-13,13,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-13,13,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-13,13,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,1,false
+2026-11-13,13,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-13,13,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,2,false
+2026-11-13,13,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,1,false
+2026-11-13,13,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,7,false
+2026-11-13,13,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,1,false
+2026-11-13,13,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,4,false
+2026-11-13,13,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,1,false
+2026-11-13,13,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,1,false
+2026-11-13,13,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-13,13,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,0,false
+2026-11-13,13,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,3,false
+2026-11-13,13,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,10,false
+2026-11-13,13,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,0,false
+2026-11-13,13,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,3,false
+2026-11-13,13,ADDON-CRUMBLE,Add-on,Crumble,-,1,false
+2026-11-13,13,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,0,false
+2026-11-13,13,ADDON-ES-KRIM,Add-on,Es Krim,-,4,false
+2026-11-14,14,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,10,false
+2026-11-14,14,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,14,false
+2026-11-14,14,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,6,false
+2026-11-14,14,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,12,false
+2026-11-14,14,MOO-BASIC-TARO-S,Moo Basic,Taro,S,3,false
+2026-11-14,14,MOO-BASIC-TARO-L,Moo Basic,Taro,L,4,false
+2026-11-14,14,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,1,false
+2026-11-14,14,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,4,false
+2026-11-14,14,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-14,14,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,5,false
+2026-11-14,14,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,1,false
+2026-11-14,14,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,15,false
+2026-11-14,14,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,3,false
+2026-11-14,14,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,14,false
+2026-11-14,14,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,false
+2026-11-14,14,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,3,false
+2026-11-14,14,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-14,14,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,3,false
+2026-11-14,14,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,0,false
+2026-11-14,14,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,12,false
+2026-11-14,14,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,4,false
+2026-11-14,14,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,8,false
+2026-11-14,14,ADDON-CRUMBLE,Add-on,Crumble,-,3,false
+2026-11-14,14,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,10,false
+2026-11-14,14,ADDON-ES-KRIM,Add-on,Es Krim,-,10,false
+2026-11-15,15,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,8,false
+2026-11-15,15,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,16,false
+2026-11-15,15,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,17,false
+2026-11-15,15,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,9,false
+2026-11-15,15,MOO-BASIC-TARO-S,Moo Basic,Taro,S,4,false
+2026-11-15,15,MOO-BASIC-TARO-L,Moo Basic,Taro,L,0,false
+2026-11-15,15,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,1,false
+2026-11-15,15,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,6,false
+2026-11-15,15,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-15,15,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,2,false
+2026-11-15,15,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,4,false
+2026-11-15,15,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,15,false
+2026-11-15,15,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,7,false
+2026-11-15,15,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,11,false
+2026-11-15,15,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,1,false
+2026-11-15,15,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,3,false
+2026-11-15,15,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-15,15,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,1,false
+2026-11-15,15,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,9,false
+2026-11-15,15,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,19,false
+2026-11-15,15,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,4,false
+2026-11-15,15,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,9,false
+2026-11-15,15,ADDON-CRUMBLE,Add-on,Crumble,-,8,false
+2026-11-15,15,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,3,false
+2026-11-15,15,ADDON-ES-KRIM,Add-on,Es Krim,-,16,false
+2026-11-16,16,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,21,false
+2026-11-16,16,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,18,false
+2026-11-16,16,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,8,false
+2026-11-16,16,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,10,false
+2026-11-16,16,MOO-BASIC-TARO-S,Moo Basic,Taro,S,0,false
+2026-11-16,16,MOO-BASIC-TARO-L,Moo Basic,Taro,L,7,false
+2026-11-16,16,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,2,false
+2026-11-16,16,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,6,false
+2026-11-16,16,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,2,false
+2026-11-16,16,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,3,false
+2026-11-16,16,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,15,false
+2026-11-16,16,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,13,false
+2026-11-16,16,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,5,false
+2026-11-16,16,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,5,false
+2026-11-16,16,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,1,false
+2026-11-16,16,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,4,false
+2026-11-16,16,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-16,16,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,4,false
+2026-11-16,16,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,11,false
+2026-11-16,16,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,19,false
+2026-11-16,16,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,11,false
+2026-11-16,16,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,13,false
+2026-11-16,16,ADDON-CRUMBLE,Add-on,Crumble,-,5,false
+2026-11-16,16,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,3,false
+2026-11-16,16,ADDON-ES-KRIM,Add-on,Es Krim,-,10,false
+2026-11-17,17,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,10,false
+2026-11-17,17,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,15,false
+2026-11-17,17,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,4,false
+2026-11-17,17,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,8,false
+2026-11-17,17,MOO-BASIC-TARO-S,Moo Basic,Taro,S,4,false
+2026-11-17,17,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-17,17,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,0,false
+2026-11-17,17,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,3,false
+2026-11-17,17,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,1,false
+2026-11-17,17,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,0,false
+2026-11-17,17,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,9,false
+2026-11-17,17,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,12,false
+2026-11-17,17,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,6,false
+2026-11-17,17,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,7,false
+2026-11-17,17,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,2,false
+2026-11-17,17,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,1,false
+2026-11-17,17,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,false
+2026-11-17,17,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,1,false
+2026-11-17,17,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,11,false
+2026-11-17,17,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,15,false
+2026-11-17,17,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,6,false
+2026-11-17,17,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,3,false
+2026-11-17,17,ADDON-CRUMBLE,Add-on,Crumble,-,3,false
+2026-11-17,17,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,2,false
+2026-11-17,17,ADDON-ES-KRIM,Add-on,Es Krim,-,9,false
+2026-11-18,18,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,12,false
+2026-11-18,18,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,24,false
+2026-11-18,18,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,9,false
+2026-11-18,18,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,10,false
+2026-11-18,18,MOO-BASIC-TARO-S,Moo Basic,Taro,S,3,false
+2026-11-18,18,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-18,18,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,4,false
+2026-11-18,18,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,19,false
+2026-11-18,18,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,3,false
+2026-11-18,18,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,5,false
+2026-11-18,18,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,27,false
+2026-11-18,18,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,23,false
+2026-11-18,18,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,7,false
+2026-11-18,18,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,22,false
+2026-11-18,18,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,0,true
+2026-11-18,18,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,0,true
+2026-11-18,18,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,0,true
+2026-11-18,18,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,0,true
+2026-11-18,18,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,0,true
+2026-11-18,18,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,0,true
+2026-11-18,18,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,0,true
+2026-11-18,18,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,0,true
+2026-11-18,18,ADDON-CRUMBLE,Add-on,Crumble,-,2,false
+2026-11-18,18,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,8,false
+2026-11-18,18,ADDON-ES-KRIM,Add-on,Es Krim,-,0,true
+2026-11-19,19,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,10,false
+2026-11-19,19,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,21,false
+2026-11-19,19,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,9,false
+2026-11-19,19,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,19,false
+2026-11-19,19,MOO-BASIC-TARO-S,Moo Basic,Taro,S,0,false
+2026-11-19,19,MOO-BASIC-TARO-L,Moo Basic,Taro,L,10,false
+2026-11-19,19,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,2,false
+2026-11-19,19,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,4,false
+2026-11-19,19,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-19,19,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,1,false
+2026-11-19,19,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,5,false
+2026-11-19,19,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,10,false
+2026-11-19,19,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,10,false
+2026-11-19,19,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,3,false
+2026-11-19,19,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,6,false
+2026-11-19,19,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,7,false
+2026-11-19,19,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,3,false
+2026-11-19,19,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,2,false
+2026-11-19,19,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,12,false
+2026-11-19,19,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,14,false
+2026-11-19,19,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,9,false
+2026-11-19,19,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,9,false
+2026-11-19,19,ADDON-CRUMBLE,Add-on,Crumble,-,7,false
+2026-11-19,19,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,8,false
+2026-11-19,19,ADDON-ES-KRIM,Add-on,Es Krim,-,11,false
+2026-11-20,20,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,16,false
+2026-11-20,20,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,22,false
+2026-11-20,20,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,6,false
+2026-11-20,20,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,13,false
+2026-11-20,20,MOO-BASIC-TARO-S,Moo Basic,Taro,S,4,false
+2026-11-20,20,MOO-BASIC-TARO-L,Moo Basic,Taro,L,1,false
+2026-11-20,20,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,6,false
+2026-11-20,20,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,4,false
+2026-11-20,20,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,2,false
+2026-11-20,20,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,1,false
+2026-11-20,20,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,12,false
+2026-11-20,20,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,13,false
+2026-11-20,20,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,11,false
+2026-11-20,20,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,6,false
+2026-11-20,20,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,5,false
+2026-11-20,20,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,1,false
+2026-11-20,20,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,4,false
+2026-11-20,20,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,6,false
+2026-11-20,20,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,12,false
+2026-11-20,20,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,7,false
+2026-11-20,20,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,3,false
+2026-11-20,20,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,8,false
+2026-11-20,20,ADDON-CRUMBLE,Add-on,Crumble,-,3,false
+2026-11-20,20,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,3,false
+2026-11-20,20,ADDON-ES-KRIM,Add-on,Es Krim,-,14,false
+2026-11-21,21,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,23,false
+2026-11-21,21,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,20,false
+2026-11-21,21,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,8,false
+2026-11-21,21,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,16,false
+2026-11-21,21,MOO-BASIC-TARO-S,Moo Basic,Taro,S,4,false
+2026-11-21,21,MOO-BASIC-TARO-L,Moo Basic,Taro,L,6,false
+2026-11-21,21,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,6,false
+2026-11-21,21,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,6,false
+2026-11-21,21,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,2,false
+2026-11-21,21,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,1,false
+2026-11-21,21,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,7,false
+2026-11-21,21,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,15,false
+2026-11-21,21,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,4,false
+2026-11-21,21,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,4,false
+2026-11-21,21,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,3,false
+2026-11-21,21,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,5,false
+2026-11-21,21,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,1,false
+2026-11-21,21,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,2,false
+2026-11-21,21,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,7,false
+2026-11-21,21,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,12,false
+2026-11-21,21,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,6,false
+2026-11-21,21,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,10,false
+2026-11-21,21,ADDON-CRUMBLE,Add-on,Crumble,-,1,false
+2026-11-21,21,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,13,false
+2026-11-21,21,ADDON-ES-KRIM,Add-on,Es Krim,-,12,false
+2026-11-22,22,MOO-BASIC-ORIGINAL-S,Moo Basic,Original,S,7,false
+2026-11-22,22,MOO-BASIC-ORIGINAL-L,Moo Basic,Original,L,13,false
+2026-11-22,22,MOO-BASIC-COKELAT-S,Moo Basic,Cokelat,S,8,false
+2026-11-22,22,MOO-BASIC-COKELAT-L,Moo Basic,Cokelat,L,6,false
+2026-11-22,22,MOO-BASIC-TARO-S,Moo Basic,Taro,S,1,false
+2026-11-22,22,MOO-BASIC-TARO-L,Moo Basic,Taro,L,2,false
+2026-11-22,22,MOO-SPECIAL-TIRAMISU-S,Moo Special,Tiramisu,S,2,false
+2026-11-22,22,MOO-SPECIAL-TIRAMISU-L,Moo Special,Tiramisu,L,3,false
+2026-11-22,22,MOO-SPECIAL-RED-VELVET-S,Moo Special,Red Velvet,S,0,false
+2026-11-22,22,MOO-SPECIAL-RED-VELVET-L,Moo Special,Red Velvet,L,2,false
+2026-11-22,22,MOO-SPECIAL-COOKIES-CREAM-S,Moo Special,Cookies & Cream,S,11,false
+2026-11-22,22,MOO-SPECIAL-COOKIES-CREAM-L,Moo Special,Cookies & Cream,L,12,false
+2026-11-22,22,MOO-SPECIAL-MATCHA-S,Moo Special,Matcha,S,8,false
+2026-11-22,22,MOO-SPECIAL-MATCHA-L,Moo Special,Matcha,L,9,false
+2026-11-22,22,MOO-FLOAT-TIRAMISU-S,Moo Float,Tiramisu,S,6,false
+2026-11-22,22,MOO-FLOAT-TIRAMISU-L,Moo Float,Tiramisu,L,10,false
+2026-11-22,22,MOO-FLOAT-RED-VELVET-S,Moo Float,Red Velvet,S,3,false
+2026-11-22,22,MOO-FLOAT-RED-VELVET-L,Moo Float,Red Velvet,L,2,false
+2026-11-22,22,MOO-FLOAT-COOKIES-CREAM-S,Moo Float,Cookies & Cream,S,15,false
+2026-11-22,22,MOO-FLOAT-COOKIES-CREAM-L,Moo Float,Cookies & Cream,L,13,false
+2026-11-22,22,MOO-FLOAT-MATCHA-S,Moo Float,Matcha,S,6,false
+2026-11-22,22,MOO-FLOAT-MATCHA-L,Moo Float,Matcha,L,13,false
+2026-11-22,22,ADDON-CRUMBLE,Add-on,Crumble,-,3,false
+2026-11-22,22,ADDON-CHEESE-FOAM,Add-on,Cheese Foam,-,4,false
+2026-11-22,22,ADDON-ES-KRIM,Add-on,Es Krim,-,12,false
