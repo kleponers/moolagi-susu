@@ -30,7 +30,7 @@ export default function LoginPage() {
     try {
       const res = await login({ username: username.trim(), password });
       saveAuth(res);
-      router.replace("/stok");
+      router.replace(res.user.role === "karyawan" ? "/stok" : "/dashboard");
     } catch (err) {
       if (err instanceof ApiError) {
         const mapped: FieldErrors = {};

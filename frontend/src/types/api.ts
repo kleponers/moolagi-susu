@@ -76,6 +76,11 @@ export interface ClosingStockResponse {
   records: ClosingStockRecord[];
 }
 
+export interface StockHistoryResponse {
+  items: ClosingStockRecord[];
+  total: number;
+}
+
 export type RopStatus = "KRITIS" | "PERLU_PESAN" | "AMAN";
 
 export interface RopAlertItem {
@@ -122,4 +127,41 @@ export interface DailySummary {
 export interface DailySummaryHistoryResponse {
   items: DailySummary[];
   total: number;
+}
+
+export interface DashboardKpi {
+  total_ingredients: number;
+  critical_count: number;
+  needs_reorder_count: number;
+  safe_count: number;
+  safe_percentage: number;
+  stockout_events_recent: number;
+}
+
+export interface StockVsRopPoint {
+  ingredient_id: string;
+  ingredient_name: string;
+  unit: string;
+  closing_stock: number;
+  safety_stock: number;
+  reorder_point: number;
+  status: RopStatus;
+}
+
+export interface UsageTrendPoint {
+  date: string;
+  ingredient_id: string;
+  ingredient_name: string;
+  unit: string;
+  closing_stock: number;
+  estimated_usage: number;
+  is_stockout_day: boolean;
+}
+
+export interface DashboardResponse {
+  generated_at: string;
+  kpi: DashboardKpi;
+  stock_vs_rop: StockVsRopPoint[];
+  usage_trend: UsageTrendPoint[];
+  data_notes: string;
 }
