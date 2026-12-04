@@ -10,7 +10,7 @@ Dokumen ini berisi penjelasan struktur seluruh dataset pada proyek **Moolagi Sus
 |---|---|---|---|
 | `ds/data/actual/` | **Di-ignore** ([.gitignore](../../.gitignore)) | `sales_penjualan.csv`, `sales_penjualan_clean.csv`, `recipes_clean.csv`, `daily_ingredient_usage_clean.csv`, `daily_ingredient_usage_long_clean.csv`, `rop_baseline_actual.csv` | **JANGAN di-commit atau di-push ke GitHub publik.** Simpan secara lokal dan arsipkan ke Google Drive privat tim. |
 | `ds/data/` | Publik (Git) | `ingredients_master.csv`, `recipes_master.csv`, `sales_penjualan_dummy.csv`, `daily_ingredient_usage_dummy.csv`, `generator.ipynb`, `data_dictionary.md` | Aman untuk repositori publik karena hanya memuat struktur master/asumsi, data simulasi 1 tahun, dan kamus data. |
-| `ds/` | Publik (Git) | `wrangle_data.py`, `test_wrangle_data.py`, `rop_calculator.py`, `test_rop_calculator.py`, `eda_rop.ipynb` | Kode pipeline wrangling, perhitungan Safety Stock & ROP, serta unit test. |
+| `ds/` | Publik (Git) | `wrangle_data.py`, `test_wrangle_data.py`, `rop_calculator.py`, `test_rop_calculator.py`, `eda_rob_dummy.ipynb` | Kode pipeline wrangling, perhitungan Safety Stock & ROP, serta EDA atas data dummy publik. |
 
 > **Catatan Sumber Data:**
 > - Data penjualan yang diterima dari klien mencakup **bulan Oktober**. Untuk menjaga kerahasiaan, salinan kerja privat (`sales_penjualan.csv`, **CONFIDENTIAL** / di-ignore Git) telah dimanipulasi/dianonimkan; salinan yang ada di workspace berisi 550 baris × 25 SKU dengan label tanggal kerja `2026-11-01` s.d. `2026-11-22` (22 tanggal pengamatan). Label tanggal pada salinan tersebut bukan periode sumber dari klien dan tidak boleh dipakai untuk menyimpulkan bahwa data sumber berasal dari November.

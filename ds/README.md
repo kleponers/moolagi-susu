@@ -20,6 +20,8 @@
 
 Data penjualan yang diterima dari klien hanya mencakup Oktober dan disimpan/diolah secara privat. Untuk analisis tren tahunan dan kebutuhan data pelatihan, cakupan diperluas dengan data dummy/simulasi. Dataset tahunan publik di `ds/data/` adalah simulasi, bukan transaksi aktual klien selama satu tahun; pertahankan label asal data saat data sumber dan dummy dipakai bersama. Tanggal pada salinan kerja privat sudah dimanipulasi/dianonimkan, sehingga jangan menyimpulkan bulan sumber dari label tanggal yang tersimpan di berkas itu. Data aktual tetap berada di `ds/data/actual/` dan tidak boleh di-commit.
 
+Notebook EDA yang hanya membaca dataset dummy tersedia di [eda_rob_dummy.ipynb](eda_rob_dummy.ipynb). Buka dan jalankan semua cell dari folder proyek melalui Jupyter/VS Code. Kernel memerlukan `pandas` dan `matplotlib` (pasang di kernel aktif dengan `%pip install pandas matplotlib` jika belum tersedia). Notebook membandingkan pola mingguan dan akademik, pemakaian saat stockout, serta Safety Stock/ROP; hasilnya adalah analisis simulasi, bukan rekomendasi pembelian operasional.
+
 ## Agregat JSON Dasbor
 
 Generator [build_dashboard_json.py](build_dashboard_json.py) membaca dataset simulasi yang sudah ada di `ds/data/` dan memperbarui [dashboard_metrics_dummy.json](data/dashboard_metrics_dummy.json). Mode default hanya memperbarui file JSON publik yang sudah ada; JSON privat hanya dibuat/diperbarui jika `--include-actual` diminta secara eksplisit.
