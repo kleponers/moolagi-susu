@@ -7,6 +7,9 @@
 credentials*.json
 token.json
 
+# Data
+sales
+
 # Python
 __pycache__/
 *.py[cod]
@@ -36,9 +39,11 @@ pnpm-debug.log*
 *.mov
 *.mkv
 ds/data/actual/
+ds/data/nabil/
 ds/data/*asli*
 ds/data/*real*
 ds/data/*rahasia*
+ds/data/sales_penjualan.csv
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
