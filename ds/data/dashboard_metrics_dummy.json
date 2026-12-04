@@ -1,0 +1,5262 @@
+{
+  "generated_at": "2026-12-04T16:02:18.345182Z",
+  "kpi": {
+    "total_ingredients": 17,
+    "critical_count": 2,
+    "needs_reorder_count": 5,
+    "safe_count": 12,
+    "safe_percentage": 70.6,
+    "stockout_events_recent": 21
+  },
+  "stock_vs_rop": [
+    {
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 1.0,
+      "safety_stock": 1.95,
+      "reorder_point": 4.38,
+      "status": "KRITIS"
+    },
+    {
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 2.0,
+      "safety_stock": 3.53,
+      "reorder_point": 10.02,
+      "status": "KRITIS"
+    },
+    {
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 35.0,
+      "safety_stock": 20.15,
+      "reorder_point": 45.95,
+      "status": "PERLU_PESAN"
+    },
+    {
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 6.0,
+      "safety_stock": 2.75,
+      "reorder_point": 7.58,
+      "status": "PERLU_PESAN"
+    },
+    {
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 3.0,
+      "safety_stock": 2.23,
+      "reorder_point": 5.8,
+      "status": "PERLU_PESAN"
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.0,
+      "safety_stock": 0.33,
+      "reorder_point": 0.67,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.5,
+      "safety_stock": 0.21,
+      "reorder_point": 0.43,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.0,
+      "safety_stock": 0.33,
+      "reorder_point": 0.68,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.0,
+      "safety_stock": 0.69,
+      "reorder_point": 1.74,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "safety_stock": 0.11,
+      "reorder_point": 0.19,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "safety_stock": 0.15,
+      "reorder_point": 0.27,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "safety_stock": 1.01,
+      "reorder_point": 2.78,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "safety_stock": 1.65,
+      "reorder_point": 4.72,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.0,
+      "safety_stock": 0.94,
+      "reorder_point": 2.46,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.0,
+      "safety_stock": 0.14,
+      "reorder_point": 0.4,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.0,
+      "safety_stock": 0.94,
+      "reorder_point": 2.46,
+      "status": "AMAN"
+    },
+    {
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 12.0,
+      "safety_stock": 3.04,
+      "reorder_point": 8.51,
+      "status": "AMAN"
+    }
+  ],
+  "usage_trend": [
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.24,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.27,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.64,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.85,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.45,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-20",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 30.8,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 1.56,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 1.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 2.28,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 1.73,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-21",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 16.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.39,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.32,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.4,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.74,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.37,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-22",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 32.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.32,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.94,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.02,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.43,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-23",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 33.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.32,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.17,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.56,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.16,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.74,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-26",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 38.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.27,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.17,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.28,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.16,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.64,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 2.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-27",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 22.75,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.23,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.65,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.24,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.56,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.32,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.24,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-28",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 38.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.62,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.55,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.21,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.07,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.66,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.8,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-29",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 27.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.27,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.17,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.03,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.92,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.43,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-10-30",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 32.25,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.21,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.29,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.31,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.21,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.02,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.99,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.56,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.84,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.13,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.74,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-02",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 42.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.51,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.94,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.16,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 2.76,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.16,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 2.55,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-03",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 22.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.77,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 4.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.64,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 4.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 5.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.65,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-04",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 43.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.19,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.07,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 1.64,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 1.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 1.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 1.85,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-05",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 17.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.17,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 0.88,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 1.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.23,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 1.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 1.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 0.94,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 1.57,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-06",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 15.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.25,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.76,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 0.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 1.69,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.76,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 1.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 2.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 0.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.76,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 1.87,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-09",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 17.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.07,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 2.84,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 2.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-10",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 24.65,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.83,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.49,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.31,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 4.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.8,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 3.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.55,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-11",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 42.35,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.59,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.35,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.39,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.21,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.17,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.8,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 4.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.51,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 4.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 5.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 3.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 5.29,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-12",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 47.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.39,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.07,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.02,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.8,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.33,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-13",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 31.25,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.61,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.78,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.13,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 2.37,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-16",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 22.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.24,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.31,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.88,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.59,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.56,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.08,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 1.66,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.01,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-17",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 27.6,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.33,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.56,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.29,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.62,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-18",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 38.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.39,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.24,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 2.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 0.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 2.7,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 2.71,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-19",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 24.35,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.65,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.74,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.13,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 2.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 2.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 4.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.49,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.02,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 4.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 5.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.17,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 3.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.02,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 4.95,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-20",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 46.25,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.2,
+      "estimated_usage": 0.34,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.2,
+      "estimated_usage": 0.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.29,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.06,
+      "estimated_usage": 0.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.4,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.84,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 8.51,
+      "estimated_usage": 3.19,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.28,
+      "estimated_usage": 0.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.68,
+      "estimated_usage": 1.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.24,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 4.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.06,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 8.82,
+      "estimated_usage": 2.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 1.04,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.74,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-23",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 33.5,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.0,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.15,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.13,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.64,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 11.3,
+      "estimated_usage": 1.2,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 6.65,
+      "estimated_usage": 1.86,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.28,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.0,
+      "estimated_usage": 0.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 1.84,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 2.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.0,
+      "estimated_usage": 0.06,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 7.66,
+      "estimated_usage": 1.16,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 2.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-24",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 19.8,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.0,
+      "estimated_usage": 0.84,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.38,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.1,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.11,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 1.52,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "estimated_usage": 1.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 6.65,
+      "estimated_usage": 2.68,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.0,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 2.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 14.84,
+      "estimated_usage": 3.72,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.0,
+      "estimated_usage": 0.14,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 7.66,
+      "estimated_usage": 2.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.05,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-25",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 27.65,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.0,
+      "estimated_usage": 0.41,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.46,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.28,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.13,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.82,
+      "estimated_usage": 0.9,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "estimated_usage": 2.58,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 6.65,
+      "estimated_usage": 3.62,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.42,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.0,
+      "estimated_usage": 0.94,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 11.62,
+      "estimated_usage": 3.48,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 9.62,
+      "estimated_usage": 5.22,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.0,
+      "estimated_usage": 0.13,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 7.66,
+      "estimated_usage": 2.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.94,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 14.65,
+      "estimated_usage": 3.98,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-26",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 94.85,
+      "estimated_usage": 39.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.0,
+      "estimated_usage": 0.55,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.45,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.69,
+      "estimated_usage": 0.27,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.09,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.12,
+      "estimated_usage": 0.01,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "estimated_usage": 0.82,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "estimated_usage": 1.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 4.26,
+      "estimated_usage": 2.39,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.0,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 9.26,
+      "estimated_usage": 2.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 6.44,
+      "estimated_usage": 3.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.0,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 5.3,
+      "estimated_usage": 2.36,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.96,
+      "estimated_usage": 0.0,
+      "is_stockout_day": true
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 12.0,
+      "estimated_usage": 2.65,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-27",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 69.45,
+      "estimated_usage": 25.4,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "closing_stock": 8.0,
+      "estimated_usage": 0.54,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.59,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "closing_stock": 1.5,
+      "estimated_usage": 0.18,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "estimated_usage": 1.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "closing_stock": 10.0,
+      "estimated_usage": 2.0,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "closing_stock": 1.0,
+      "estimated_usage": 3.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "closing_stock": 1.0,
+      "estimated_usage": 0.49,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "closing_stock": 12.0,
+      "estimated_usage": 0.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "closing_stock": 6.0,
+      "estimated_usage": 3.26,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "closing_stock": 2.0,
+      "estimated_usage": 4.44,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "closing_stock": 2.0,
+      "estimated_usage": 0.12,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "closing_stock": 3.0,
+      "estimated_usage": 2.3,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "closing_stock": 3.0,
+      "estimated_usage": 0.96,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "closing_stock": 12.0,
+      "estimated_usage": 3.76,
+      "is_stockout_day": false
+    },
+    {
+      "date": "2026-11-30",
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "closing_stock": 35.0,
+      "estimated_usage": 34.45,
+      "is_stockout_day": false
+    }
+  ],
+  "data_notes": "Dataset simulasi 1 tahun (261 hari operasional Senin-Jumat, 2025-12-01 s.d. 2026-11-30). ROP dihitung dengan empirical_percentile (SL 95%) dan menyaring 43 hari stockout Es Krim. closing_stock bersumber dari initial_stock master, bukan log stok closing aktual; seri stok tren direkonstruksi untuk visualisasi.",
+  "sales_trend": [
+    {
+      "date": "2026-10-20",
+      "total_qty": 151,
+      "moo_basic": 46,
+      "moo_special": 38,
+      "moo_float": 52,
+      "add_on": 15,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "ujian_ipb"
+    },
+    {
+      "date": "2026-10-21",
+      "total_qty": 80,
+      "moo_basic": 26,
+      "moo_special": 50,
+      "moo_float": 0,
+      "add_on": 4,
+      "is_stockout_day": true,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-22",
+      "total_qty": 171,
+      "moo_basic": 41,
+      "moo_special": 46,
+      "moo_float": 61,
+      "add_on": 23,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-23",
+      "total_qty": 182,
+      "moo_basic": 50,
+      "moo_special": 67,
+      "moo_float": 34,
+      "add_on": 31,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-26",
+      "total_qty": 223,
+      "moo_basic": 63,
+      "moo_special": 47,
+      "moo_float": 76,
+      "add_on": 37,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-27",
+      "total_qty": 126,
+      "moo_basic": 45,
+      "moo_special": 37,
+      "moo_float": 27,
+      "add_on": 17,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-28",
+      "total_qty": 219,
+      "moo_basic": 85,
+      "moo_special": 31,
+      "moo_float": 62,
+      "add_on": 41,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-29",
+      "total_qty": 142,
+      "moo_basic": 50,
+      "moo_special": 86,
+      "moo_float": 0,
+      "add_on": 6,
+      "is_stockout_day": true,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-10-30",
+      "total_qty": 166,
+      "moo_basic": 64,
+      "moo_special": 32,
+      "moo_float": 53,
+      "add_on": 17,
+      "is_stockout_day": false,
+      "musim": "transisi",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-02",
+      "total_qty": 216,
+      "moo_basic": 99,
+      "moo_special": 28,
+      "moo_float": 65,
+      "add_on": 24,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-03",
+      "total_qty": 110,
+      "moo_basic": 46,
+      "moo_special": 62,
+      "moo_float": 0,
+      "add_on": 2,
+      "is_stockout_day": true,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-04",
+      "total_qty": 230,
+      "moo_basic": 71,
+      "moo_special": 64,
+      "moo_float": 71,
+      "add_on": 24,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-05",
+      "total_qty": 94,
+      "moo_basic": 35,
+      "moo_special": 19,
+      "moo_float": 26,
+      "add_on": 14,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-06",
+      "total_qty": 85,
+      "moo_basic": 27,
+      "moo_special": 20,
+      "moo_float": 24,
+      "add_on": 14,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-09",
+      "total_qty": 106,
+      "moo_basic": 24,
+      "moo_special": 24,
+      "moo_float": 38,
+      "add_on": 20,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-10",
+      "total_qty": 135,
+      "moo_basic": 40,
+      "moo_special": 51,
+      "moo_float": 30,
+      "add_on": 14,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-11",
+      "total_qty": 208,
+      "moo_basic": 85,
+      "moo_special": 114,
+      "moo_float": 0,
+      "add_on": 9,
+      "is_stockout_day": true,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-12",
+      "total_qty": 252,
+      "moo_basic": 103,
+      "moo_special": 73,
+      "moo_float": 48,
+      "add_on": 28,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-13",
+      "total_qty": 171,
+      "moo_basic": 57,
+      "moo_special": 53,
+      "moo_float": 41,
+      "add_on": 20,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-16",
+      "total_qty": 110,
+      "moo_basic": 24,
+      "moo_special": 82,
+      "moo_float": 0,
+      "add_on": 4,
+      "is_stockout_day": true,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-17",
+      "total_qty": 152,
+      "moo_basic": 55,
+      "moo_special": 28,
+      "moo_float": 45,
+      "add_on": 24,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-18",
+      "total_qty": 186,
+      "moo_basic": 69,
+      "moo_special": 38,
+      "moo_float": 69,
+      "add_on": 10,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-19",
+      "total_qty": 144,
+      "moo_basic": 51,
+      "moo_special": 51,
+      "moo_float": 19,
+      "add_on": 23,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-20",
+      "total_qty": 250,
+      "moo_basic": 93,
+      "moo_special": 81,
+      "moo_float": 51,
+      "add_on": 25,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-23",
+      "total_qty": 175,
+      "moo_basic": 73,
+      "moo_special": 37,
+      "moo_float": 52,
+      "add_on": 13,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-24",
+      "total_qty": 97,
+      "moo_basic": 35,
+      "moo_special": 23,
+      "moo_float": 34,
+      "add_on": 5,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-25",
+      "total_qty": 151,
+      "moo_basic": 40,
+      "moo_special": 101,
+      "moo_float": 0,
+      "add_on": 10,
+      "is_stockout_day": true,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-26",
+      "total_qty": 192,
+      "moo_basic": 64,
+      "moo_special": 63,
+      "moo_float": 47,
+      "add_on": 18,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-27",
+      "total_qty": 122,
+      "moo_basic": 39,
+      "moo_special": 79,
+      "moo_float": 0,
+      "add_on": 4,
+      "is_stockout_day": true,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    },
+    {
+      "date": "2026-11-30",
+      "total_qty": 198,
+      "moo_basic": 60,
+      "moo_special": 55,
+      "moo_float": 48,
+      "add_on": 35,
+      "is_stockout_day": false,
+      "musim": "hujan",
+      "periode_akademik": "kuliah_aktif"
+    }
+  ],
+  "critical_ingredients": [
+    {
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "lead_time_days": 1,
+      "is_critical": true,
+      "closing_stock": 1.0,
+      "avg_daily_demand": 2.43,
+      "safety_stock": 1.95,
+      "reorder_point": 4.38,
+      "recommended_order_qty": 5.81,
+      "needs_reorder": true,
+      "status": "KRITIS",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (2.4327/hari [rata-rata historis] x 1 hari lead time) + SS = max(0, P95(4.3800) - rata2_hist(2.4327)) x sqrt(1) = 1.9473 -> ROP = 4.3800 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": false,
+      "data_label": "data_terkonfirmasi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "lead_time_days": 2,
+      "is_critical": true,
+      "closing_stock": 2.0,
+      "avg_daily_demand": 3.25,
+      "safety_stock": 3.53,
+      "reorder_point": 10.02,
+      "recommended_order_qty": 11.27,
+      "needs_reorder": true,
+      "status": "KRITIS",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (3.2470/hari [rata-rata historis] x 2 hari lead time) + SS = max(0, P95(5.7400) - rata2_hist(3.2470)) x sqrt(2) = 3.5256 -> ROP = 10.0197 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": false,
+      "data_label": "data_terkonfirmasi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "lead_time_days": 1,
+      "is_critical": true,
+      "closing_stock": 35.0,
+      "avg_daily_demand": 25.8,
+      "safety_stock": 20.15,
+      "reorder_point": 45.95,
+      "recommended_order_qty": 36.75,
+      "needs_reorder": true,
+      "status": "PERLU_PESAN",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (25.8027/hari [rata-rata historis] x 1 hari lead time) + SS = max(0, P95(45.9500) - rata2_hist(25.8027)) x sqrt(1) = 20.1473 -> ROP = 45.9500 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": false,
+      "data_label": "data_terkonfirmasi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "lead_time_days": 2,
+      "is_critical": false,
+      "closing_stock": 6.0,
+      "avg_daily_demand": 2.42,
+      "safety_stock": 2.75,
+      "reorder_point": 7.58,
+      "recommended_order_qty": 4.0,
+      "needs_reorder": true,
+      "status": "PERLU_PESAN",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (2.4176/hari [rata-rata historis] x 2 hari lead time) + SS = max(0, P95(4.3600) - rata2_hist(2.4176)) x sqrt(2) = 2.7469 -> ROP = 7.5822 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": true,
+      "data_label": "asumsi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "lead_time_days": 2,
+      "is_critical": false,
+      "closing_stock": 3.0,
+      "avg_daily_demand": 1.79,
+      "safety_stock": 2.23,
+      "reorder_point": 5.8,
+      "recommended_order_qty": 4.59,
+      "needs_reorder": true,
+      "status": "PERLU_PESAN",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (1.7854/hari [rata-rata historis] x 2 hari lead time) + SS = max(0, P95(3.3600) - rata2_hist(1.7854)) x sqrt(2) = 2.2269 -> ROP = 5.7976 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": true,
+      "data_label": "asumsi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "lead_time_days": 1,
+      "is_critical": true,
+      "closing_stock": 1.0,
+      "avg_daily_demand": 0.33,
+      "safety_stock": 0.33,
+      "reorder_point": 0.67,
+      "recommended_order_qty": 0.0,
+      "needs_reorder": false,
+      "status": "AMAN",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (0.3301/hari [rata-rata historis] x 1 hari lead time) + SS = max(0, P95(0.6650) - rata2_hist(0.3301)) x sqrt(1) = 0.3349 -> ROP = 0.6650 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": false,
+      "data_label": "data_terkonfirmasi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "lead_time_days": 1,
+      "is_critical": true,
+      "closing_stock": 1.5,
+      "avg_daily_demand": 0.22,
+      "safety_stock": 0.21,
+      "reorder_point": 0.43,
+      "recommended_order_qty": 0.0,
+      "needs_reorder": false,
+      "status": "AMAN",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (0.2241/hari [rata-rata historis] x 1 hari lead time) + SS = max(0, P95(0.4325) - rata2_hist(0.2241)) x sqrt(1) = 0.2084 -> ROP = 0.4325 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": false,
+      "data_label": "data_terkonfirmasi",
+      "stockout_days_count": 0
+    },
+    {
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "lead_time_days": 1,
+      "is_critical": true,
+      "closing_stock": 1.0,
+      "avg_daily_demand": 0.35,
+      "safety_stock": 0.33,
+      "reorder_point": 0.68,
+      "recommended_order_qty": 0.0,
+      "needs_reorder": false,
+      "status": "AMAN",
+      "method_used": "empirical_percentile",
+      "formula_explanation": "ROP = (0.3513/hari [rata-rata historis] x 1 hari lead time) + SS = max(0, P95(0.6772) - rata2_hist(0.3513)) x sqrt(1) = 0.3260 -> ROP = 0.6772 [metode: empirical_percentile, SL 95%].",
+      "is_assumption": false,
+      "data_label": "data_terkonfirmasi",
+      "stockout_days_count": 43
+    }
+  ],
+  "rop_alerts_summary": {
+    "total_ingredients": 17,
+    "critical_count": 2,
+    "reorder_count": 3,
+    "safe_count": 12,
+    "ml_service_used": false
+  },
+  "eda_highlights": {
+    "date_from": "2025-12-01",
+    "date_to": "2026-11-30",
+    "operational_days": 261,
+    "stockout_days_total": 43,
+    "avg_daily_sales_qty": 136.57,
+    "avg_senin_rabu_qty": 166.84,
+    "avg_kamis_jumat_qty": 154.89,
+    "exam_vs_active_lift_pct": 7.2
+  }
+}
