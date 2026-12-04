@@ -15,3 +15,31 @@
 - Simpan dataset dummy v1 di `ds/data/` — **jangan pernah commit data asli/rahasia UMKM**.
 - Hasil akhir perhitungan SS & ROP diserahkan sebagai **modul Python** (bukan notebook saja) agar mudah diintegrasikan ke `backend/`.
 - Kerjakan di branch terpisah (misal `feat/ds-dummy-generator`, `feat/ds-eda-rop`).
+
+## Agregat JSON Dasbor
+
+Generator [build_dashboard_json.py](build_dashboard_json.py) membaca dataset simulasi yang sudah ada di `ds/data/` dan memperbarui [dashboard_metrics_dummy.json](data/dashboard_metrics_dummy.json). Mode default hanya memperbarui file JSON publik yang sudah ada; JSON privat hanya dibuat/diperbarui jika `--include-actual` diminta secara eksplisit.
+
+```bash
+cd ds
+python build_dashboard_json.py --trend-days 30
+python -m unittest -v test_build_dashboard_json.py
+```
+
+`--trend-days` mengatur panjang tren terbaru; default-nya 30 hari operasional. JSON berisi:
+
+- `kpi`: jumlah bahan, status stok, persentase stok aman, dan hitungan baris pemakaian pada hari stockout dalam jendela tren.
+- `sales_trend`: total penjualan harian serta rincian Moo Basic, Moo Special, Moo Float, dan add-on.
+- `usage_trend`: pemakaian dan estimasi stok penutup per tanggal dan bahan; hari stockout diberi flag.
+- `stock_vs_rop`: stok penutup dibandingkan Safety Stock dan ROP.
+- `critical_ingredients`: bahan yang ditandai kritis **atau** yang perlu dipesan, termasuk nilai ROP dan rekomendasi jumlah pesan.
+- `eda_highlights`: rentang seluruh data, rerata penjualan, dan ringkasan stockout.
+- `data_notes`: asal data, asumsi perhitungan, serta batasan interpretasi.
+
+### Integrasi Backend/Frontend
+
+Gunakan JSON ini sebagai fixture/prototipe dasbor: backend dapat membaca payload dan menyajikannya melalui endpoint, atau frontend dapat memakai payload yang sama setelah disediakan oleh backend. Pertahankan nama field dan tipe tanggal ISO `YYYY-MM-DD`; angka stok dan pemakaian menggunakan satuan pada `unit`.
+
+Payload memiliki field inti yang sama dengan `DashboardResponse`, ditambah `sales_trend`, `critical_ingredients`, `rop_alerts_summary`, dan `eda_highlights`. Schema Pydantic backend dan tipe frontend saat ini hanya mendefinisikan field inti; tambahkan definisi field tambahan tersebut sebelum mengirim keseluruhan JSON melalui endpoint `/api/v1/analytics/dashboard`, karena respons endpoint saat ini dihitung dari log stok dan belum membaca file fixture ini.
+
+JSON publik menggunakan data dummy. `closing_stock` pada hasil generator bersumber dari `initial_stock` di master bahan dan rekonstruksi tren, bukan catatan stok closing aktual. Jangan gunakan angka stok atau rekomendasi pesan dari fixture sebagai kondisi operasional; ganti sumber stok dengan log aktual saat integrasi produksi. Resep/lead time berlabel asumsi juga harus tetap ditampilkan atau ditangani sebagai asumsi.
