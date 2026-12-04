@@ -13,9 +13,9 @@ Dokumen ini berisi penjelasan struktur seluruh dataset pada proyek **Moolagi Sus
 | `ds/` | Publik (Git) | `wrangle_data.py`, `test_wrangle_data.py`, `rop_calculator.py`, `test_rop_calculator.py`, `eda_rop.ipynb` | Kode pipeline wrangling, perhitungan Safety Stock & ROP, serta unit test. |
 
 > **Catatan Sumber Data:**
-> - Data penjualan sumber (`sales_penjualan.csv`, **CONFIDENTIAL** / di-ignore Git) mencakup **22 hari operasional** (`2026-11-01` s.d. `2026-11-22`, 550 baris × 25 SKU) dan telah dimanipulasi/dianonimkan untuk menjaga kerahasiaan data asli mitra UMKM.
+> - Data penjualan yang diterima dari klien mencakup **bulan Oktober**. Untuk menjaga kerahasiaan, salinan kerja privat (`sales_penjualan.csv`, **CONFIDENTIAL** / di-ignore Git) telah dimanipulasi/dianonimkan; salinan yang ada di workspace berisi 550 baris × 25 SKU dengan label tanggal kerja `2026-11-01` s.d. `2026-11-22` (22 tanggal pengamatan). Label tanggal pada salinan tersebut bukan periode sumber dari klien dan tidak boleh dipakai untuk menyimpulkan bahwa data sumber berasal dari November.
 > - Takaran resep pada `recipes_master.csv` & `ingredients_master.csv` mengacu pada konfirmasi Kak Dida (27 Nov) dan sheet Kak Fahmi (30 Nov) yang juga disesuaikan untuk menjaga keaslian resep komersial mitra.
-> - Data dummy 1 tahun (`sales_penjualan_dummy.csv` & `daily_ingredient_usage_dummy.csv`) dibangkitkan melalui [generator.ipynb](generator.ipynb) untuk periode **2025-12-01 s.d. 2026-11-30** (**261 hari operasional Senin–Jumat**; Sabtu–Minggu tutup) dengan memodelkan iklim Kota Bogor serta Kalender Akademik IPB University.
+> - Karena data sumber klien hanya mencakup Oktober, data dummy/simulasi digunakan untuk memperluas cakupan analisis dan kebutuhan data pelatihan hingga satu tahun. Dataset publik `sales_penjualan_dummy.csv` & `daily_ingredient_usage_dummy.csv` adalah **data simulasi**, bukan satu tahun transaksi aktual klien; file yang ada mencakup **2025-12-01 s.d. 2026-11-30** (**261 hari operasional Senin–Jumat**; Sabtu–Minggu tutup) dan memodelkan iklim Kota Bogor serta Kalender Akademik IPB University. Pertahankan label asal data ketika data aktual dan dummy digunakan bersama.
 
 ---
 
@@ -25,12 +25,12 @@ Seluruh tabel master dan hasil *wrangling* menyertakan kolom boolean `is_assumpt
 
 | Kategori Data | `is_assumption` | `data_label` / `data_status` | Cakupan Item |
 |---|---|---|---|
-| **Penjualan Harian Sumber** | — | `data_asli_dimanipulasi` | 550 baris (`2026-11-01` s.d. `2026-11-22`, 25 SKU), mencakup 1 hari stockout Es Krim pada `2026-11-18`. |
+| **Penjualan Sumber Klien** | — | `data_asli_dimanipulasi` | Sumber bisnis mencakup Oktober. Salinan kerja privat berisi 550 baris × 25 SKU dengan label tanggal yang telah dimanipulasi (`2026-11-01` s.d. `2026-11-22`), termasuk 1 hari stockout Es Krim pada `2026-11-18`; label tanggal salinan bukan bulan sumber. |
 | **Master Bahan — Terkonfirmasi (12 bahan)** | `False` | `data_terkonfirmasi` | `ING-ESKRIM`, `ING-SUSU`, `ING-POWDER`, `ING-CRUMBLE-CNC`, `ING-CRUMBLE-MATCHA`, `ING-CRUMBLE-RV`, `ING-CRUMBLE-TIRA`, `ING-ESBATU`, `ING-SKM`, `ING-CHEESE`, `ING-CUP-14`, `ING-CUP-22`. |
 | **Master Bahan — Asumsi (5 bahan kemasan)** | `True` | `asumsi` | `ING-LID-DOME`, `ING-SEDOTAN-BIASA`, `ING-SEDOTAN-SENDOK`, `ING-PLASTIK`, `ING-SEALER` (kapasitas 50 pcs/pack & 1.000 pcs/roll, lead time 2–3 hari, stok awal). |
 | **Takaran Resep — Terkonfirmasi (140 baris)** | `False` | `data_terkonfirmasi` | Takaran bahan utama (Susu, Es Batu, Powder, Crumble, SKM, Cheese Foam, Es Krim, Cup 14oz/22oz) pada 22 SKU minuman reguler (`Moo Basic`, `Moo Special`, `Moo Float`). |
 | **Takaran Resep — Asumsi (72 baris)** | `True` | `asumsi` | Seluruh baris kemasan pelengkap (`ING-PLASTIK`, `ING-SEALER`, `ING-LID-DOME`, `ING-SEDOTAN-BIASA`, `ING-SEDOTAN-SENDOK`) pada menu minuman + seluruh baris resep kategori `Add-on` (`ADDON-CRUMBLE`, `ADDON-CHEESE-FOAM`, `ADDON-ES-KRIM`). |
-| **Dataset Simulasi 1 Tahun** | — | Data Dummy | `sales_penjualan_dummy.csv` & `daily_ingredient_usage_dummy.csv` (261 hari Senin–Jumat, `2025-12-01` s.d. `2026-11-30`). |
+| **Dataset Simulasi 1 Tahun** | — | Data Dummy | `sales_penjualan_dummy.csv` & `daily_ingredient_usage_dummy.csv` (261 hari Senin–Jumat, `2025-12-01` s.d. `2026-11-30`), digunakan untuk memperluas cakupan analisis/pelatihan di luar data sumber klien yang hanya satu bulan. Bukan transaksi aktual satu tahun. |
 
 ---
 
@@ -39,19 +39,19 @@ Seluruh tabel master dan hasil *wrangling* menyertakan kolom boolean `is_assumpt
 Dihasilkan oleh pipeline [wrangle_data.py](../wrangle_data.py) dan **hanya disimpan di lokal / Drive privat**:
 
 ### A. `sales_penjualan_clean.csv` (550 baris)
-Tabel penjualan harian bersih per SKU setelah validasi format tanggal, normalisasi boolean, validasi `menu_id` terhadap `recipes_master.csv`, dan pelabelan hari stockout.
+Tabel penjualan harian bersih per SKU setelah validasi format tanggal, normalisasi boolean, validasi `menu_id` terhadap `recipes_master.csv`, dan pelabelan hari stockout. Data sumber klien yang mendasari berkas ini berasal dari Oktober; tanggal pada salinan kerja sudah dimanipulasi/dianonimkan dan bukan penanda bulan sumber.
 
 | Kolom | Tipe | Deskripsi |
 |---|---|---|
-| `tanggal` | `date` (`YYYY-MM-DD`) | Tanggal penjualan (`2026-11-01` s.d. `2026-11-22`). |
+| `tanggal` | `date` (`YYYY-MM-DD`) | Label tanggal pada salinan kerja privat (`2026-11-01` s.d. `2026-11-22`); tidak merepresentasikan periode sumber klien yang berasal dari Oktober. |
 | `hari_ke` | `int` | Urutan hari pengamatan (`1` s.d. `22`). |
 | `menu_id` | `string` | Kode unik SKU (25 SKU: 6 `Moo Basic`, 8 `Moo Special`, 8 `Moo Float`, 3 `Add-on`). |
 | `kategori` | `string` | Kategori menu (`Moo Basic`, `Moo Special`, `Moo Float`, `Add-on`). |
 | `varian_rasa` | `string` | Varian rasa minuman atau jenis add-on. |
 | `ukuran` | `string` | Ukuran cup (`S` = 14 oz, `L` = 22 oz, `-` untuk `Add-on`). |
 | `qty` | `int` | Jumlah cup/porsi terjual (`>= 0`). |
-| `is_stockout_day` | `bool` | `True` pada baris SKU terdampak stockout Es Krim (`Moo Float` dan `ADDON-ES-KRIM` pada `2026-11-18`). |
-| `day_has_stockout` | `bool` | `True` untuk seluruh SKU pada tanggal yang mengalami stockout Es Krim (`2026-11-18`). |
+| `is_stockout_day` | `bool` | `True` pada baris SKU terdampak stockout Es Krim (`Moo Float` dan `ADDON-ES-KRIM` pada label tanggal kerja `2026-11-18`). |
+| `day_has_stockout` | `bool` | `True` untuk seluruh SKU pada label tanggal kerja yang mengalami stockout Es Krim (`2026-11-18`). |
 | `data_status` | `string` | Penanda asal data (`data_asli_dimanipulasi`). |
 
 ### B. `recipes_clean.csv` (212 baris)
@@ -78,7 +78,7 @@ Tabel *long format* pemakaian bahan baku harian untuk input langsung ke modul `r
 
 | Kolom | Tipe | Deskripsi |
 |---|---|---|
-| `tanggal` | `date` | Tanggal operasional (`2026-11-01` s.d. `2026-11-22`). |
+| `tanggal` | `date` | Label tanggal pada data privat hasil manipulasi (`2026-11-01` s.d. `2026-11-22`); sumber bisnis klien berasal dari Oktober dan label ini bukan periode sumber. |
 | `ingredient_id`, `ingredient_name` | `string` | Kode dan nama bahan baku. |
 | `total_usage` | `float` | Total pemakaian harian dalam satuan `unit`. |
 | `unit` | `string` | Satuan stok bahan. |
