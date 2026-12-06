@@ -1,0 +1,316 @@
+{
+  "source_files": {
+    "sales": "ds/data/sales_penjualan_dummy.csv",
+    "daily_usage": "ds/data/daily_ingredient_usage_dummy.csv"
+  },
+  "total_rows_full": 4437,
+  "total_ingredients": 17,
+  "total_days_full": 261,
+  "warmup_days": 20,
+  "splits": {
+    "warmup": {
+      "rows": 340,
+      "days": 20,
+      "date_min": "2025-12-01",
+      "date_max": "2025-12-26"
+    },
+    "train": {
+      "rows": 3281,
+      "days": 193,
+      "date_min": "2025-12-29",
+      "date_max": "2026-09-23",
+      "exam_days": 20,
+      "event_days": 9,
+      "stockout_days": 29
+    },
+    "test": {
+      "rows": 816,
+      "days": 48,
+      "date_min": "2026-09-24",
+      "date_max": "2026-11-30",
+      "exam_days": 10,
+      "event_days": 6,
+      "stockout_days": 11
+    }
+  },
+  "walk_forward_folds": [
+    {
+      "fold": 1,
+      "train_start": "2025-12-29",
+      "train_end": "2026-04-14",
+      "train_days": 77,
+      "val_start": "2026-04-15",
+      "val_end": "2026-05-25",
+      "val_days": 29
+    },
+    {
+      "fold": 2,
+      "train_start": "2025-12-29",
+      "train_end": "2026-05-25",
+      "train_days": 106,
+      "val_start": "2026-05-26",
+      "val_end": "2026-07-03",
+      "val_days": 29
+    },
+    {
+      "fold": 3,
+      "train_start": "2025-12-29",
+      "train_end": "2026-07-03",
+      "train_days": 135,
+      "val_start": "2026-07-06",
+      "val_end": "2026-08-13",
+      "val_days": 29
+    },
+    {
+      "fold": 4,
+      "train_start": "2025-12-29",
+      "train_end": "2026-08-13",
+      "train_days": 164,
+      "val_start": "2026-08-14",
+      "val_end": "2026-09-23",
+      "val_days": 29
+    }
+  ],
+  "target_column": "usage",
+  "feature_columns": [
+    "day_of_week",
+    "is_mon_to_wed",
+    "is_friday",
+    "day_of_month",
+    "month",
+    "week_of_year",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "is_exam_week",
+    "is_campus_break",
+    "is_holiday",
+    "is_event_day",
+    "musim_hujan",
+    "musim_panas",
+    "musim_transisi",
+    "usage_lag_1",
+    "usage_lag_2",
+    "usage_lag_5",
+    "usage_lag_7",
+    "usage_lag_10",
+    "rolling_mean_5d",
+    "rolling_mean_7d",
+    "rolling_std_7d",
+    "rolling_mean_20d",
+    "usage_clean_lag_1",
+    "usage_clean_lag_5",
+    "usage_clean_lag_7",
+    "rolling_clean_mean_7d",
+    "rolling_clean_std_7d",
+    "stockout_lag_1",
+    "stockout_count_5d",
+    "days_since_stockout"
+  ],
+  "metadata_columns": [
+    "date",
+    "ingredient_id",
+    "ingredient_name",
+    "unit",
+    "lead_time_days",
+    "is_critical",
+    "musim",
+    "periode_akademik",
+    "day_name",
+    "is_stockout_day",
+    "is_ingredient_stockout",
+    "is_trainable_target",
+    "split",
+    "walk_forward_fold"
+  ],
+  "baseline_ma7_test_metrics": [
+    {
+      "ingredient_id": "ING-CHEESE",
+      "ingredient_name": "Cheese Foam",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.1511,
+      "rmse": 0.189,
+      "mape_pct": 42.82,
+      "smape_pct": 36.13
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-CNC",
+      "ingredient_name": "Crumble Cookies & Cream",
+      "unit": "kg",
+      "is_critical": true,
+      "n_test_days": 48,
+      "mae": 0.1405,
+      "rmse": 0.1797,
+      "mape_pct": 44.82,
+      "smape_pct": 36.17
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-MATCHA",
+      "ingredient_name": "Crumble Matcha",
+      "unit": "kg",
+      "is_critical": true,
+      "n_test_days": 48,
+      "mae": 0.0899,
+      "rmse": 0.1073,
+      "mape_pct": 42.25,
+      "smape_pct": 35.79
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-RV",
+      "ingredient_name": "Crumble Red Velvet",
+      "unit": "kg",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.0537,
+      "rmse": 0.0676,
+      "mape_pct": 67.66,
+      "smape_pct": 57.1
+    },
+    {
+      "ingredient_id": "ING-CRUMBLE-TIRA",
+      "ingredient_name": "Crumble Tiramisu",
+      "unit": "kg",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.059,
+      "rmse": 0.0823,
+      "mape_pct": 71.37,
+      "smape_pct": 43.89
+    },
+    {
+      "ingredient_id": "ING-CUP-14",
+      "ingredient_name": "Cup 14oz - Small (1 pack = 50 pcs)",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.3192,
+      "rmse": 0.3869,
+      "mape_pct": 35.13,
+      "smape_pct": 29.99
+    },
+    {
+      "ingredient_id": "ING-CUP-22",
+      "ingredient_name": "Cup 22oz - Large (1 pack = 50 pcs)",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.5418,
+      "rmse": 0.6516,
+      "mape_pct": 35.09,
+      "smape_pct": 30.65
+    },
+    {
+      "ingredient_id": "ING-ESBATU",
+      "ingredient_name": "Es Batu (1 bal = 10kg)",
+      "unit": "bal",
+      "is_critical": true,
+      "n_test_days": 48,
+      "mae": 0.798,
+      "rmse": 0.968,
+      "mape_pct": 31.85,
+      "smape_pct": 28.02
+    },
+    {
+      "ingredient_id": "ING-ESKRIM",
+      "ingredient_name": "Es Krim Vanila (1 ember = 8L)",
+      "unit": "ember",
+      "is_critical": true,
+      "n_test_days": 37,
+      "mae": 0.13,
+      "rmse": 0.1605,
+      "mape_pct": 35.24,
+      "smape_pct": 29.53
+    },
+    {
+      "ingredient_id": "ING-LID-DOME",
+      "ingredient_name": "Lid Dome (Tutup Moo Float)",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 37,
+      "mae": 0.3001,
+      "rmse": 0.3725,
+      "mape_pct": 38.23,
+      "smape_pct": 31.8
+    },
+    {
+      "ingredient_id": "ING-PLASTIK",
+      "ingredient_name": "Plastik T",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.7812,
+      "rmse": 0.9549,
+      "mape_pct": 31.33,
+      "smape_pct": 27.52
+    },
+    {
+      "ingredient_id": "ING-POWDER",
+      "ingredient_name": "Powder Minuman (All Varian)",
+      "unit": "kg",
+      "is_critical": true,
+      "n_test_days": 48,
+      "mae": 1.0617,
+      "rmse": 1.31,
+      "mape_pct": 31.86,
+      "smape_pct": 28.3
+    },
+    {
+      "ingredient_id": "ING-SEALER",
+      "ingredient_name": "Lid Sealer (0 = roll terakhir dipakai)",
+      "unit": "roll",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.0271,
+      "rmse": 0.0381,
+      "mape_pct": 28.66,
+      "smape_pct": 25.49
+    },
+    {
+      "ingredient_id": "ING-SEDOTAN-BIASA",
+      "ingredient_name": "Sedotan Biasa",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.5424,
+      "rmse": 0.7622,
+      "mape_pct": 28.66,
+      "smape_pct": 25.49
+    },
+    {
+      "ingredient_id": "ING-SEDOTAN-SENDOK",
+      "ingredient_name": "Sedotan Sendok",
+      "unit": "pack",
+      "is_critical": false,
+      "n_test_days": 37,
+      "mae": 0.3001,
+      "rmse": 0.3725,
+      "mape_pct": 38.23,
+      "smape_pct": 31.8
+    },
+    {
+      "ingredient_id": "ING-SKM",
+      "ingredient_name": "Susu Kental Manis (SKM)",
+      "unit": "kaleng",
+      "is_critical": false,
+      "n_test_days": 48,
+      "mae": 0.8834,
+      "rmse": 1.0892,
+      "mape_pct": 31.22,
+      "smape_pct": 27.35
+    },
+    {
+      "ingredient_id": "ING-SUSU",
+      "ingredient_name": "Susu Pasteurisasi",
+      "unit": "liter",
+      "is_critical": true,
+      "n_test_days": 48,
+      "mae": 8.5232,
+      "rmse": 10.3153,
+      "mape_pct": 32.1,
+      "smape_pct": 28.25
+    }
+  ]
+}
