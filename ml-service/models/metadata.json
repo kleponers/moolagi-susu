@@ -1,0 +1,51 @@
+{
+  "active_model": "xgboost",
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_5",
+    "rolling_mean_5",
+    "rolling_std_5",
+    "day_of_week",
+    "is_event_day",
+    "is_exam_week",
+    "is_campus_break",
+    "is_holiday"
+  ],
+  "min_history": 6,
+  "params": {
+    "n_estimators": 150,
+    "max_depth": 2,
+    "learning_rate": 0.05
+  },
+  "trained_on": "ds",
+  "created_at": "2026-12-09T13:13:01+00:00",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "statsmodels": "0.15.0",
+    "numpy": "2.5.3"
+  },
+  "ingredients": {
+    "ING-CUP-14": {
+      "residual_std": 0.3682,
+      "model_file": "ING-CUP-14.joblib"
+    },
+    "ING-CUP-22": {
+      "residual_std": 0.5413,
+      "model_file": "ING-CUP-22.joblib"
+    },
+    "ING-ESKRIM": {
+      "residual_std": 0.1609,
+      "model_file": "ING-ESKRIM.joblib"
+    },
+    "ING-POWDER": {
+      "residual_std": 1.1461,
+      "model_file": "ING-POWDER.joblib"
+    },
+    "ING-SUSU": {
+      "residual_std": 8.9862,
+      "model_file": "ING-SUSU.joblib"
+    }
+  }
+}

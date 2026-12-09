@@ -1,21 +1,64 @@
 import datetime as dt
+import json
+import logging
+import math
 import statistics
-from typing import List
+import warnings
+from pathlib import Path
+from typing import List, Optional
 
+import joblib
+import numpy as np
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator
 
-SERVICE = "moolagi-ml-service"
-VERSI = "0.1.0"
-MODEL_NAMA = "moving_average_7d"
-WINDOW = 7
+from features import MIN_HISTORY, AcademicCalendar, clean_usage, feature_row
 
+SERVICE = "moolagi-ml-service"
+VERSI = "0.3.0"
+BASELINE = "moving_average_7d"
+WINDOW = 7
+MODELS_DIR = Path(__file__).resolve().parent / "models"
+SARIMA_MIN_HISTORY = 15
+
+logger = logging.getLogger(SERVICE)
 app = FastAPI(title="Moolagi ML Service", version=VERSI)
 
 
-# ---------- Skema sesuai Kontrak API v1.0 (bagian 4.2) ----------
+def load_models(models_dir: Path = MODELS_DIR) -> dict:
+    state = {"active_model": BASELINE, "ingredients": {}, "estimators": {}, "trained_on": None,
+             "calendar": AcademicCalendar()}
+    meta_path = models_dir / "metadata.json"
+    if not meta_path.exists():
+        return state
+    try:
+        meta = json.loads(meta_path.read_text())
+        estimators = {}
+        for ing, info in meta.get("ingredients", {}).items():
+            if info.get("model_file"):
+                est = joblib.load(models_dir / info["model_file"])
+                if hasattr(est, "n_jobs"):
+                    est.n_jobs = 1
+                estimators[ing] = est
+        state.update(
+            active_model=meta.get("active_model", BASELINE),
+            ingredients=meta.get("ingredients", {}),
+            estimators=estimators,
+            trained_on=meta.get("trained_on"),
+            calendar=AcademicCalendar.load(models_dir / "calendar.json"),
+        )
+    except Exception as exc:
+        logger.warning("Gagal memuat model, memakai baseline: %s", exc)
+        state = {"active_model": BASELINE, "ingredients": {}, "estimators": {}, "trained_on": None,
+                 "calendar": AcademicCalendar()}
+    return state
+
+
+MODELS = load_models()
+
+
 class HistoryItem(BaseModel):
     date: dt.date
     usage: float = Field(..., ge=0)
@@ -51,54 +94,98 @@ class PredictResponse(BaseModel):
     predictions: List[PredictionItem]
 
 
-# ---------- Logika baseline ----------
-def hitung_baseline(history: List[HistoryItem]):
-    """Rata-rata dan simpangan baku (sampel) dari maksimal 7 hari terakhir.
-
-    Hari stockout diabaikan karena penjualan hari itu menekan angka pemakaian
-    (permintaan sebenarnya lebih tinggi). Bila semua hari stockout, semua dipakai.
-    """
-    data = sorted(history, key=lambda h: h.date)
-    normal = [h.usage for h in data if not h.is_stockout_day]
-    sumber = normal if normal else [h.usage for h in data]
-    jendela = sumber[-WINDOW:]
-    rata = sum(jendela) / len(jendela)
-    std = statistics.stdev(jendela) if len(jendela) > 1 else 0.0
-    return data[-1].date, round(rata, 2), round(std, 2)
+def next_business_days(last: dt.date, n: int) -> List[dt.date]:
+    days, d = [], last
+    while len(days) < n:
+        d += dt.timedelta(days=1)
+        if d.weekday() < 5:
+            days.append(d)
+    return days
 
 
-# ---------- Endpoint ----------
+def baseline(history: List[HistoryItem]):
+    normal = [h.usage for h in history if not h.is_stockout_day]
+    window = (normal or [h.usage for h in history])[-WINDOW:]
+    avg = sum(window) / len(window)
+    std = statistics.stdev(window) if len(window) > 1 else 0.0
+    return avg, std
+
+
+def model_forecast(ingredient_id: str, history: List[HistoryItem], dates: List[dt.date]) -> Optional[List[float]]:
+    family = MODELS["active_model"]
+    if family == BASELINE or ingredient_id not in MODELS["ingredients"]:
+        return None
+    cleaned = clean_usage([h.usage for h in history], [h.is_stockout_day for h in history])
+    try:
+        if family in ("random_forest", "xgboost"):
+            estimator = MODELS["estimators"].get(ingredient_id)
+            if estimator is None or len(cleaned) < MIN_HISTORY:
+                return None
+            series, preds = list(cleaned), []
+            for d in dates:
+                x = feature_row(series, d.weekday(), MODELS["calendar"].flags(d))
+                y = max(0.0, float(estimator.predict(np.array([x]))[0]))
+                preds.append(y)
+                series.append(y)
+            return preds
+        if family == "sarima":
+            fitted = MODELS["estimators"].get(ingredient_id)
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")
+                if fitted is not None and len(cleaned) >= MIN_HISTORY:
+                    result = fitted.apply(np.array(cleaned))
+                elif len(cleaned) >= SARIMA_MIN_HISTORY:
+                    from statsmodels.tsa.statespace.sarimax import SARIMAX
+
+                    result = SARIMAX(np.array(cleaned), order=(1, 0, 0), seasonal_order=(1, 0, 0, 5), trend="c",
+                                     enforce_stationarity=False, enforce_invertibility=False).fit(disp=False)
+                else:
+                    return None
+            preds = [max(0.0, float(v)) for v in result.forecast(len(dates))]
+            return preds if all(math.isfinite(p) for p in preds) else None
+    except Exception as exc:
+        logger.warning("Model gagal untuk %s, memakai baseline: %s", ingredient_id, exc)
+    return None
+
+
 @app.get("/health")
 def health():
     return {
         "status": "ok",
         "service": SERVICE,
-        "active_model": MODEL_NAMA,
+        "active_model": MODELS["active_model"],
         "version": VERSI,
+        "model_ingredients": sorted(MODELS["ingredients"]),
+        "trained_on": MODELS["trained_on"],
+        "calendar_days": len(MODELS["calendar"].days),
     }
 
 
 @app.post("/predict", response_model=PredictResponse)
 def predict(req: PredictRequest):
-    tanggal_terakhir, rata, std = hitung_baseline(req.history)
-    prediksi = [
-        PredictionItem(
-            date=tanggal_terakhir + dt.timedelta(days=i),
-            predicted_usage=rata,
-        )
-        for i in range(1, req.horizon_days + 1)
-    ]
+    history = sorted(req.history, key=lambda h: h.date)
+    dates = next_business_days(history[-1].date, req.horizon_days)
+
+    preds = model_forecast(req.ingredient_id, history, dates)
+    if preds is not None:
+        model_used = MODELS["active_model"]
+        avg = sum(preds) / len(preds)
+        std = float(MODELS["ingredients"][req.ingredient_id]["residual_std"])
+    else:
+        model_used = BASELINE
+        avg, std = baseline(history)
+        preds = [avg] * len(dates)
+
     return PredictResponse(
         ingredient_id=req.ingredient_id,
-        model_used=MODEL_NAMA,
+        model_used=model_used,
         horizon_days=req.horizon_days,
-        avg_daily_demand=rata,
-        std_daily_demand=std,
-        predictions=prediksi,
+        avg_daily_demand=round(avg, 2),
+        std_daily_demand=round(std, 2),
+        predictions=[PredictionItem(date=d, predicted_usage=round(p, 2)) for d, p in zip(dates, preds)],
     )
 
 
-# ---------- Format error standar (Kontrak API bagian 1) ----------
 @app.exception_handler(RequestValidationError)
 async def validasi_handler(request: Request, exc: RequestValidationError):
     rincian = []
