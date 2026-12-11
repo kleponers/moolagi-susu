@@ -1,0 +1,23 @@
+name: Keep Supabase Alive
+
+on:
+  schedule:
+    # Jalan otomatis setiap 3 hari pukul 02:00 UTC (09:00 WIB) agar Supabase Free Tier tidak auto-pause
+    - cron: "0 2 */3 * *"
+  workflow_dispatch:
+
+jobs:
+  ping-db:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake backend and trigger read-only Supabase query
+        run: |
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+            -X POST "https://moolagi-susu-production.up.railway.app/api/v1/auth/login" \
+            -H "Content-Type: application/json" \
+            -d '{"username":"karyawan","password":"moolagi123"}')
+          echo "Login ping HTTP status: $STATUS"
+          if [ "$STATUS" -ne 200 ]; then
+            echo "Warning: backend/DB returned HTTP $STATUS"
+            exit 1
+          fi
