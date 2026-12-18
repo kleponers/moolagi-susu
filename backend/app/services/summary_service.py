@@ -104,7 +104,7 @@ def generate_daily_summary(
 
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
-        f"gemini-2.5-flash:generateContent?key={api_key}"
+        f"gemini-3.5-flash-lite:generateContent?key={api_key}"
     )
     try:
         with httpx.Client(timeout=8.0) as client:
