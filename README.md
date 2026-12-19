@@ -21,6 +21,16 @@ Aplikasi web prototipe (MVP) yang ramah tablet outlet untuk mencatat stok bahan 
 [ML Service: FastAPI]   [Gemini API + fallback template]
 ```
 
+## Tautan Deploy
+
+| Layanan | Platform | URL | Tautan Tambahan |
+|---|---|---|---|
+| Frontend (aplikasi web) | Vercel | [moolagi-susu.vercel.app](https://moolagi-susu.vercel.app) | - |
+| Backend API | Render | [moolagi-backend.onrender.com](https://moolagi-backend.onrender.com) | [Swagger UI (`/docs`)](https://moolagi-backend.onrender.com/docs)<br> [Health Check (`/health`)](https://moolagi-backend.onrender.com/health) |
+| ML Service | Render | [moolagi-ml-service.onrender.com](https://moolagi-ml-service.onrender.com) | [Swagger UI (`/docs`)](https://moolagi-ml-service.onrender.com/docs)<br> [Health Check (`/health`)](https://moolagi-ml-service.onrender.com/health) |
+
+> **Catatan:** Layanan backend dan ML memakai *free tier* sehingga bisa *sleep* saat lama tidak diakses; permintaan pertama dapat memakan waktu sekitar 1 menit. Untuk mencoba versi *deploy*, gunakan akun yang tercantum pada bagian [**Akun Demo (Lokal / Seed)**](#akun-demo-lokal--seed) di bawah.
+
 ## Struktur Repositori
 
 | Folder | Isi | Penanggung Jawab (Tahap Awal 21–22 Nov) |
