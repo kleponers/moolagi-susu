@@ -12,8 +12,8 @@ jobs:
     steps:
       - name: Wake backend and trigger read-only Supabase query
         run: |
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
-            -X POST "https://moolagi-susu-production.up.railway.app/api/v1/auth/login" \
+          STATUS=$(curl -s --max-time 90 -o /dev/null -w "%{http_code}" \
+            -X POST "https://moolagi-backend.onrender.com/api/v1/auth/login" \
             -H "Content-Type: application/json" \
             -d '{"username":"karyawan","password":"moolagi123"}')
           echo "Login ping HTTP status: $STATUS"
