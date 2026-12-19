@@ -4,6 +4,19 @@
 - **Nugraheni:** Master data (`ingredients_master.csv`, `recipes_master.csv`) & generator data dummy dasar
 - **Nabil:** Data dummy 1 tahun (iklim Bogor & kalender IPB), EDA, finalisasi modul Python `rop.py`, validasi manual + skenario ekstrem, dan feature engineering + temporal split untuk AE (Faizah)
 
+## Pertanyaan Bisnis & Ringkasan Jawaban (Terpenuhi)
+
+Seluruh pertanyaan bisnis berikut dirumuskan dari masalah prioritas Moolagi Susu dan **sudah dijawab melalui analisis data di repositori ini** (catatan: angka 1 tahun berasal dari data simulasi/dummy yang dikalibrasi dari pola outlet, sehingga menjadi bukti metode dan alur, bukan klaim transaksi aktual satu tahun):
+
+1. **Bagaimana pola penjualan dan pemakaian bahan baku harian Moolagi Susu dipengaruhi oleh iklim Kota Bogor dan kalender akademik IPB University?**
+   - **Jawaban & Bukti:** Analisis pada `261` hari operasional Senin–Jumat (`2025-12-01` s.d. `2026-11-30`) di [eda_rop.ipynb](eda_rop.ipynb) dan [eda_rob_dummy.ipynb](eda_rob_dummy.ipynb) menunjukkan permintaan tertinggi terjadi pada hari event/Wisuda IPB (`196,3` qty/hari) dan minggu UTS/UAS (`171,0` qty/hari), diikuti kuliah aktif (`159,5` qty/hari), lalu turun tajam saat libur kuliah (`83,1` qty/hari) dan libur Lebaran (`52,9` qty/hari). Musim panas rata-rata `145,6` qty/hari (puncak September `186,4` qty/hari) dibanding musim hujan (`119,9` qty/hari). Pemakaian Susu Pasteurisasi rata-rata `25,80` L/hari (`5,25`–`49,45` L/hari).
+2. **Bahan baku apa saja yang terdampak bias penurunan estimasi permintaan akibat stockout es krim, dan bagaimana penanganannya?**
+   - **Jawaban & Bukti:** Dari 17 bahan baku aktif, 3 bahan dependen Es Krim (`ING-ESKRIM`, `ING-LID-DOME`, `ING-SEDOTAN-SENDOK`) tercatat `0` pada `43` hari stockout (`16,5%` hari operasional), sementara permintaan `Moo Float` bergeser ~65% ke `Moo Special`. Penyaringan `is_stockout_day` pada [rop.py](rop.py) (`filter_normal_usage`, memakai `218` hari normal) dan fitur lag bebas stockout kausal pada [feature_engineering.py](feature_engineering.py) mencegah bias penurunan estimasi permintaan.
+3. **Berapa nilai Safety Stock (SS) dan Reorder Point (ROP) yang tepat untuk bahan kritis dengan mempertimbangkan lead time dan batas aman dari Kak Dida?**
+   - **Jawaban & Bukti:** Evaluasi *lead-time coverage* 1 tahun (Service Level 95%) di [eda_rop.ipynb](eda_rop.ipynb) menunjukkan `empirical_percentile` unggul konsisten (rata-rata coverage `0,943` vs `normal_z` `0,920`). Implementasi final [rop.py](rop.py) menggabungkan metode statistik, *lead time*, batas aman Kak Dida (27 Nov) + pemisahan kemasan Kak Fahmi (30 Nov), dan fallback rata-rata bergerak 7 hari. Hasil tervalidasi 100% cocok manual di [validasi_rop.md](docs/validasi_rop.md) (`4.437` sel `max error = 0,000000`, `7/7` bahan kritis cocok, `10/10` skenario ekstrem lulus), misalnya ROP 1 tahun (empirical + batas aman): `ING-SUSU = 45,95` liter, `ING-ESKRIM = 1,3513` ember, `ING-POWDER = 10,0197` kg, `ING-CUP-14 = 6,7670` pack, dan `ING-CUP-22 = 8,0682` pack.
+4. **Model prediksi kebutuhan bahan harian mana yang paling akurat pada validasi berbasis waktu (*walk-forward*) dibanding baseline rata-rata bergerak 7 hari?**
+   - **Jawaban & Bukti:** Menggunakan dataset & fitur kalender akademik dari tim DS ([feature_engineering.py](feature_engineering.py), [catatan_fitur_faizah.md](docs/catatan_fitur_faizah.md)) serta evaluasi *walk-forward* `120` hari uji (`16 Juni – 30 Nov 2026`) di [ml-service/README.md](../ml-service/README.md), **XGBoost** (tuned) menghasilkan MAE relatif terendah (`0,9013` vs baseline `moving_average_7d` = `1,0000`, unggul di 4 dari 5 bahan kritis: `ING-SUSU`, `ING-POWDER`, `ING-ESKRIM`, `ING-CUP-22`) dibanding *Random Forest* (`0,9142`) dan *SARIMA* (`0,9325`).
+
 ## Struktur Folder `ds/`
 
 | File / Folder | Fungsi |
