@@ -39,3 +39,63 @@ body {
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
+
+/* Mobile Navigation Drawer (<dialog> modal + @starting-style slide-in) */
+.moolagi-drawer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100dvw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  overflow: hidden;
+}
+
+.moolagi-drawer[open] {
+  display: flex;
+  align-items: stretch;
+}
+
+.moolagi-drawer::backdrop {
+  background: rgb(10 38 86 / 0.45);
+}
+
+.moolagi-drawer-sheet {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  width: min(20rem, 82dvw, calc(100dvw - 24px));
+  height: 100dvh;
+  background: #ffffff;
+  color: #0a2656;
+  overflow-y: auto;
+  border-right: 1px solid #e2e8f0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .moolagi-drawer::backdrop {
+    opacity: 1;
+    transition: opacity 180ms ease-out;
+  }
+
+  .moolagi-drawer[open]::backdrop {
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  .moolagi-drawer-sheet {
+    translate: 0 0;
+    transition: translate 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .moolagi-drawer[open] .moolagi-drawer-sheet {
+    @starting-style {
+      translate: -100% 0;
+    }
+  }
+}

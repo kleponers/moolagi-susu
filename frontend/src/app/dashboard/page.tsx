@@ -537,7 +537,7 @@ export default function DashboardPage() {
 
       <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
         {/* Heading */}
-        <section className="flex flex-wrap items-end justify-between gap-4 pt-10 pb-8">
+        <section className="flex flex-wrap items-end justify-between gap-4 pt-6 pb-6 sm:pt-10 sm:pb-8">
           <div>
             <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
               {kpi && kpi.critical_count > 0 ? (
@@ -561,20 +561,20 @@ export default function DashboardPage() {
             </p>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex w-full flex-wrap items-center gap-2.5 sm:w-auto">
             <button
               type="button"
               onClick={() =>
                 loadDashboardData(token, selectedIngredientId, false)
               }
               disabled={refreshing}
-              className="h-11 rounded-[6px] border border-[#CBD5E1] bg-white px-4 text-sm font-semibold text-[#0A2656] transition hover:bg-[#FAFBFD] disabled:opacity-50"
+              className="h-11 flex-1 rounded-[6px] border border-[#CBD5E1] bg-white px-4 text-sm font-semibold text-[#0A2656] transition hover:bg-[#FAFBFD] disabled:opacity-50 sm:flex-none"
             >
               {refreshing ? "Memuat..." : "Muat Ulang"}
             </button>
             <Link
               href="/alerts"
-              className="inline-flex h-11 items-center rounded-[6px] bg-[#0155D0] px-5 text-sm font-bold text-white transition hover:bg-[#0A2656]"
+              className="inline-flex h-11 flex-1 items-center justify-center rounded-[6px] bg-[#0155D0] px-5 text-sm font-bold text-white transition hover:bg-[#0A2656] sm:flex-none"
             >
               Daftar Pesan Ulang
             </Link>
@@ -599,80 +599,88 @@ export default function DashboardPage() {
           </div>
         )}
 
-        {/* Horizontal KPI Strip */}
-        {kpi && (
-          <section
-            aria-label="Ringkasan KPI Stok"
-            className="grid grid-cols-2 divide-y divide-[#E2E8F0] border-y border-[#E2E8F0] sm:grid-cols-5 sm:divide-x sm:divide-y-0"
-          >
-            <div className="px-4 py-5 first:pl-0">
-              <div className="text-xs font-medium text-[#64748B]">
-                Total Bahan Aktif
-              </div>
-              <div className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#0A2656] tabular-nums">
-                {kpi.total_ingredients}
-              </div>
-            </div>
-
-            <div className="px-4 py-5">
-              <div className="text-xs font-medium text-[#64748B]">
-                Kondisi Aman
-              </div>
-              <div className="mt-1.5 flex items-baseline gap-2 tabular-nums">
-                <span className="font-display text-3xl font-extrabold tracking-tight text-[#0A2656]">
-                  {kpi.safe_count}
-                </span>
-                <span className="font-mono text-xs font-semibold text-[#0155D0]">
-                  {kpi.safe_percentage}%
-                </span>
-              </div>
-            </div>
-
-            <div className="px-4 py-5">
-              <div className="text-xs font-medium text-[#64748B]">
-                Perlu Pesan
-              </div>
-              <div className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#0155D0] tabular-nums">
-                {kpi.needs_reorder_count}
-              </div>
-            </div>
-
-            <div className="px-4 py-5">
-              <div className="text-xs font-medium text-[#64748B]">
-                Status Kritis
-              </div>
-              <div
-                className={`mt-1.5 font-display text-3xl font-extrabold tracking-tight tabular-nums ${
-                  kpi.critical_count > 0 ? "text-[#DC2626]" : "text-[#0A2656]"
-                }`}
-              >
-                {kpi.critical_count}
-              </div>
-            </div>
-
-            <div className="col-span-2 px-4 py-5 sm:col-span-1">
-              <div className="text-xs font-medium text-[#64748B]">
-                Kejadian Stockout
-              </div>
-              <div
-                className={`mt-1.5 font-display text-3xl font-extrabold tracking-tight tabular-nums ${
-                  kpi.stockout_events_recent > 0
-                    ? "text-[#DC2626]"
-                    : "text-[#0A2656]"
-                }`}
-              >
-                {kpi.stockout_events_recent}
-              </div>
-            </div>
-          </section>
-        )}
-
-        {/* Primary Section Tabs (Per-Section Navigation) */}
+        {/* 2-Column Layout: Left KPI Rail + Right Tabs & Content */}
         <div
-          role="tablist"
-          aria-label="Bagian Dasbor Analisis"
-          className="mt-8 flex items-center gap-6 overflow-x-auto border-b border-[#E2E8F0] text-sm font-bold sm:gap-8"
+          className={`grid grid-cols-1 items-start gap-8 ${
+            kpi ? "lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10" : ""
+          }`}
         >
+          {/* KPI Strip / Vertical Rail */}
+          {kpi && (
+            <aside
+              aria-label="Ringkasan KPI Stok"
+              className="grid grid-cols-2 divide-y divide-[#E2E8F0] border-y border-[#E2E8F0] sm:grid-cols-5 sm:divide-x sm:divide-y-0 lg:sticky lg:top-20 lg:grid-cols-1 lg:divide-x-0 lg:divide-y lg:border-y lg:border-r lg:border-[#E2E8F0] lg:pr-6"
+            >
+              <div className="px-4 py-5 first:pl-0 lg:px-0 lg:py-4">
+                <div className="text-xs font-medium text-[#64748B]">
+                  Total Bahan Aktif
+                </div>
+                <div className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#0A2656] tabular-nums">
+                  {kpi.total_ingredients}
+                </div>
+              </div>
+
+              <div className="px-4 py-5 lg:px-0 lg:py-4">
+                <div className="text-xs font-medium text-[#64748B]">
+                  Kondisi Aman
+                </div>
+                <div className="mt-1.5 flex items-baseline gap-2 tabular-nums">
+                  <span className="font-display text-3xl font-extrabold tracking-tight text-[#0A2656]">
+                    {kpi.safe_count}
+                  </span>
+                  <span className="font-mono text-xs font-semibold text-[#0155D0]">
+                    {kpi.safe_percentage}%
+                  </span>
+                </div>
+              </div>
+
+              <div className="px-4 py-5 lg:px-0 lg:py-4">
+                <div className="text-xs font-medium text-[#64748B]">
+                  Perlu Pesan
+                </div>
+                <div className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#0155D0] tabular-nums">
+                  {kpi.needs_reorder_count}
+                </div>
+              </div>
+
+              <div className="px-4 py-5 lg:px-0 lg:py-4">
+                <div className="text-xs font-medium text-[#64748B]">
+                  Status Kritis
+                </div>
+                <div
+                  className={`mt-1.5 font-display text-3xl font-extrabold tracking-tight tabular-nums ${
+                    kpi.critical_count > 0 ? "text-[#DC2626]" : "text-[#0A2656]"
+                  }`}
+                >
+                  {kpi.critical_count}
+                </div>
+              </div>
+
+              <div className="col-span-2 px-4 py-5 sm:col-span-1 lg:col-span-1 lg:px-0 lg:py-4">
+                <div className="text-xs font-medium text-[#64748B]">
+                  Kejadian Stockout
+                </div>
+                <div
+                  className={`mt-1.5 font-display text-3xl font-extrabold tracking-tight tabular-nums ${
+                    kpi.stockout_events_recent > 0
+                      ? "text-[#DC2626]"
+                      : "text-[#0A2656]"
+                  }`}
+                >
+                  {kpi.stockout_events_recent}
+                </div>
+              </div>
+            </aside>
+          )}
+
+          {/* Right Column: Primary Section Tabs + Active Content + Data Notes */}
+          <div className="min-w-0">
+            {/* Primary Section Tabs (Per-Section Navigation) */}
+            <div
+              role="tablist"
+              aria-label="Bagian Dasbor Analisis"
+              className="mt-0 flex items-center gap-6 overflow-x-auto border-b border-[#E2E8F0] text-sm font-bold sm:gap-8"
+            >
           {(
             [
               ["rop", "1. Stok vs ROP"],
@@ -705,7 +713,7 @@ export default function DashboardPage() {
             SECTION 1: PERBANDINGAN STOK AKTUAL VS ROP
            ============================================================ */}
         {activeSection === "rop" && (
-          <section className="mt-8">
+          <section className="mt-6">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0A2656]">
@@ -848,7 +856,7 @@ export default function DashboardPage() {
             SECTION 2: GRAFIK TREN STOK & ESTIMASI PEMAKAIAN HARIAN
            ============================================================ */}
         {activeSection === "trend" && (
-          <section className="mt-8">
+          <section className="mt-6">
             <div>
               <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0A2656]">
                 Tren Stok Closing &amp; Estimasi Pemakaian
@@ -862,9 +870,9 @@ export default function DashboardPage() {
             </div>
 
             {/* Filter Bahan + Tanggal */}
-            <div className="mt-5 flex flex-wrap items-end justify-between gap-4 border-y border-[#E2E8F0] bg-[#FAFBFD] p-4">
-              <div className="flex flex-wrap items-end gap-3">
-                <div>
+            <div className="mt-5 flex flex-col gap-4 border-y border-[#E2E8F0] bg-[#FAFBFD] p-4 sm:flex-row sm:flex-wrap sm:items-end sm:justify-between">
+              <div className="grid w-full grid-cols-1 gap-3 sm:flex sm:w-auto sm:flex-wrap sm:items-end">
+                <div className="w-full sm:w-auto">
                   <label
                     htmlFor="dash-ingredient-trend"
                     className="block text-xs font-semibold text-[#64748B]"
@@ -875,7 +883,7 @@ export default function DashboardPage() {
                     id="dash-ingredient-trend"
                     value={selectedIngredientId}
                     onChange={(e) => handleIngredientChange(e.target.value)}
-                    className="mt-1 h-10 min-w-[220px] rounded-[4px] border border-[#CBD5E1] bg-white px-3 text-sm font-medium text-[#0A2656] outline-none focus:border-[#0155D0]"
+                    className="mt-1 h-10 w-full rounded-[4px] border border-[#CBD5E1] bg-white px-3 text-sm font-medium text-[#0A2656] outline-none focus:border-[#0155D0] sm:w-auto sm:min-w-[220px]"
                   >
                     <option value="">Semua bahan baku</option>
                     {ingredients.map((ing) => (
@@ -886,42 +894,44 @@ export default function DashboardPage() {
                   </select>
                 </div>
 
-                <div>
-                  <label
-                    htmlFor="dash-date-from"
-                    className="block text-xs font-semibold text-[#64748B]"
-                  >
-                    Dari Tanggal
-                  </label>
-                  <input
-                    id="dash-date-from"
-                    type="date"
-                    value={dateFrom}
-                    onChange={(e) => {
-                      setDateFrom(e.target.value);
-                      setDatePreset("all");
-                    }}
-                    className="mt-1 h-10 rounded-[4px] border border-[#CBD5E1] bg-white px-2.5 font-mono text-xs text-[#0A2656] outline-none focus:border-[#0155D0]"
-                  />
-                </div>
+                <div className="grid grid-cols-2 gap-3 sm:flex sm:items-end">
+                  <div>
+                    <label
+                      htmlFor="dash-date-from"
+                      className="block text-xs font-semibold text-[#64748B]"
+                    >
+                      Dari Tanggal
+                    </label>
+                    <input
+                      id="dash-date-from"
+                      type="date"
+                      value={dateFrom}
+                      onChange={(e) => {
+                        setDateFrom(e.target.value);
+                        setDatePreset("all");
+                      }}
+                      className="mt-1 h-10 w-full rounded-[4px] border border-[#CBD5E1] bg-white px-2.5 font-mono text-xs text-[#0A2656] outline-none focus:border-[#0155D0]"
+                    />
+                  </div>
 
-                <div>
-                  <label
-                    htmlFor="dash-date-to"
-                    className="block text-xs font-semibold text-[#64748B]"
-                  >
-                    Sampai Tanggal
-                  </label>
-                  <input
-                    id="dash-date-to"
-                    type="date"
-                    value={dateTo}
-                    onChange={(e) => {
-                      setDateTo(e.target.value);
-                      setDatePreset("all");
-                    }}
-                    className="mt-1 h-10 rounded-[4px] border border-[#CBD5E1] bg-white px-2.5 font-mono text-xs text-[#0A2656] outline-none focus:border-[#0155D0]"
-                  />
+                  <div>
+                    <label
+                      htmlFor="dash-date-to"
+                      className="block text-xs font-semibold text-[#64748B]"
+                    >
+                      Sampai Tanggal
+                    </label>
+                    <input
+                      id="dash-date-to"
+                      type="date"
+                      value={dateTo}
+                      onChange={(e) => {
+                        setDateTo(e.target.value);
+                        setDatePreset("all");
+                      }}
+                      className="mt-1 h-10 w-full rounded-[4px] border border-[#CBD5E1] bg-white px-2.5 font-mono text-xs text-[#0A2656] outline-none focus:border-[#0155D0]"
+                    />
+                  </div>
                 </div>
               </div>
 
@@ -1124,7 +1134,7 @@ export default function DashboardPage() {
             SECTION 3: RINGKASAN PEMAKAIAN PER BAHAN
            ============================================================ */}
         {activeSection === "usage" && (
-          <section className="mt-8">
+          <section className="mt-6">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0A2656]">
@@ -1166,73 +1176,145 @@ export default function DashboardPage() {
                 Belum ada data pemakaian bahan pada filter ini.
               </div>
             ) : (
-              <div className="mt-6 overflow-x-auto">
-                <div className="min-w-[680px]">
-                  <div className="grid grid-cols-[minmax(200px,1.4fr)_110px_110px_110px_90px] items-center gap-x-4 border-b border-[#0A2656] pb-3 text-xs font-medium text-[#64748B]">
-                    <span>Bahan Baku</span>
-                    <span className="text-right">Pakai / Hari</span>
-                    <span className="text-right">Stok Terakhir</span>
-                    <span className="text-right">Est. Tahan</span>
-                    <span className="text-right">Stockout</span>
-                  </div>
-
-                  <div className="divide-y divide-[#E2E8F0] border-b border-[#E2E8F0]">
-                    {usageByIngredient.map((row) => {
-                      const daysLeft =
-                        row.avg_daily_usage > 0
-                          ? Math.floor(row.latest_stock / row.avg_daily_usage)
-                          : 0;
-                      return (
-                        <button
-                          key={row.ingredient_id}
-                          type="button"
-                          onClick={() =>
-                            handleInspectIngredientTrend(row.ingredient_id)
-                          }
-                          className="grid w-full grid-cols-[minmax(200px,1.4fr)_110px_110px_110px_90px] items-center gap-x-4 py-3.5 text-left text-sm transition hover:bg-[#FAFBFD]"
-                        >
+              <>
+                {/* Mobile Flat Ledger (< md) */}
+                <div className="mt-6 divide-y divide-[#E2E8F0] border-y border-[#E2E8F0] md:hidden">
+                  {usageByIngredient.map((row) => {
+                    const daysLeft =
+                      row.avg_daily_usage > 0
+                        ? Math.floor(row.latest_stock / row.avg_daily_usage)
+                        : 0;
+                    return (
+                      <button
+                        key={row.ingredient_id}
+                        type="button"
+                        onClick={() =>
+                          handleInspectIngredientTrend(row.ingredient_id)
+                        }
+                        className="block w-full py-4 text-left transition hover:bg-[#FAFBFD]"
+                      >
+                        <div className="flex items-start justify-between gap-2">
                           <div className="min-w-0">
-                            <p className="truncate font-bold text-[#0A2656]">
+                            <p className="truncate text-sm font-bold text-[#0A2656]">
                               {row.ingredient_name}
                             </p>
                             <p className="mt-0.5 font-mono text-[11px] text-[#64748B] tabular-nums">
                               {row.log_days} catatan · satuan {row.unit}
                             </p>
                           </div>
+                          {row.stockout_days > 0 && (
+                            <span className="shrink-0 rounded-[3px] bg-[#DC2626] px-1.5 py-0.5 font-mono text-[10px] font-bold text-white uppercase">
+                              {row.stockout_days}x stockout
+                            </span>
+                          )}
+                        </div>
 
-                          <span className="text-right font-mono text-sm text-[#0A2656] tabular-nums">
-                            {formatNumber(row.avg_daily_usage)} {row.unit}
-                          </span>
+                        <div className="mt-3 grid grid-cols-3 gap-2 font-mono text-xs tabular-nums">
+                          <div>
+                            <div className="text-[10px] text-[#64748B]">
+                              Pakai / Hari
+                            </div>
+                            <div className="font-semibold text-[#0A2656]">
+                              {formatNumber(row.avg_daily_usage)} {row.unit}
+                            </div>
+                          </div>
+                          <div>
+                            <div className="text-[10px] text-[#64748B]">
+                              Stok Terakhir
+                            </div>
+                            <div className="font-bold text-[#0155D0]">
+                              {formatNumber(row.latest_stock)} {row.unit}
+                            </div>
+                          </div>
+                          <div>
+                            <div className="text-[10px] text-[#64748B]">
+                              Est. Tahan
+                            </div>
+                            <div
+                              className={`font-semibold ${
+                                daysLeft <= 1
+                                  ? "text-[#DC2626]"
+                                  : "text-[#0A2656]"
+                              }`}
+                            >
+                              ~{daysLeft} hari
+                            </div>
+                          </div>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
 
-                          <span className="text-right font-mono text-sm font-bold text-[#0155D0] tabular-nums">
-                            {formatNumber(row.latest_stock)} {row.unit}
-                          </span>
+                {/* Desktop Table (>= md) */}
+                <div className="mt-6 hidden overflow-x-auto md:block">
+                  <div className="min-w-[680px]">
+                    <div className="grid grid-cols-[minmax(200px,1.4fr)_110px_110px_110px_90px] items-center gap-x-4 border-b border-[#0A2656] pb-3 text-xs font-medium text-[#64748B]">
+                      <span>Bahan Baku</span>
+                      <span className="text-right">Pakai / Hari</span>
+                      <span className="text-right">Stok Terakhir</span>
+                      <span className="text-right">Est. Tahan</span>
+                      <span className="text-right">Stockout</span>
+                    </div>
 
-                          <span
-                            className={`text-right font-mono text-sm font-semibold tabular-nums ${
-                              daysLeft <= 1
-                                ? "text-[#DC2626]"
-                                : "text-[#0A2656]"
-                            }`}
+                    <div className="divide-y divide-[#E2E8F0] border-b border-[#E2E8F0]">
+                      {usageByIngredient.map((row) => {
+                        const daysLeft =
+                          row.avg_daily_usage > 0
+                            ? Math.floor(row.latest_stock / row.avg_daily_usage)
+                            : 0;
+                        return (
+                          <button
+                            key={row.ingredient_id}
+                            type="button"
+                            onClick={() =>
+                              handleInspectIngredientTrend(row.ingredient_id)
+                            }
+                            className="grid w-full grid-cols-[minmax(200px,1.4fr)_110px_110px_110px_90px] items-center gap-x-4 py-3.5 text-left text-sm transition hover:bg-[#FAFBFD]"
                           >
-                            ~{daysLeft} hari
-                          </span>
+                            <div className="min-w-0">
+                              <p className="truncate font-bold text-[#0A2656]">
+                                {row.ingredient_name}
+                              </p>
+                              <p className="mt-0.5 font-mono text-[11px] text-[#64748B] tabular-nums">
+                                {row.log_days} catatan · satuan {row.unit}
+                              </p>
+                            </div>
 
-                          <span className="text-right font-mono text-xs tabular-nums">
-                            {row.stockout_days > 0 ? (
-                              <span className="rounded-[3px] bg-[#DC2626] px-1.5 py-0.5 text-[10px] font-bold text-white uppercase">
-                                {row.stockout_days}x
-                              </span>
-                            ) : (
-                              <span className="text-[#64748B]">0</span>
-                            )}
-                          </span>
-                        </button>
-                      );
-                    })}
+                            <span className="text-right font-mono text-sm text-[#0A2656] tabular-nums">
+                              {formatNumber(row.avg_daily_usage)} {row.unit}
+                            </span>
+
+                            <span className="text-right font-mono text-sm font-bold text-[#0155D0] tabular-nums">
+                              {formatNumber(row.latest_stock)} {row.unit}
+                            </span>
+
+                            <span
+                              className={`text-right font-mono text-sm font-semibold tabular-nums ${
+                                daysLeft <= 1
+                                  ? "text-[#DC2626]"
+                                  : "text-[#0A2656]"
+                              }`}
+                            >
+                              ~{daysLeft} hari
+                            </span>
+
+                            <span className="text-right font-mono text-xs tabular-nums">
+                              {row.stockout_days > 0 ? (
+                                <span className="rounded-[3px] bg-[#DC2626] px-1.5 py-0.5 text-[10px] font-bold text-white uppercase">
+                                  {row.stockout_days}x
+                                </span>
+                              ) : (
+                                <span className="text-[#64748B]">0</span>
+                              )}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
                 </div>
-              </div>
+              </>
             )}
           </section>
         )}
@@ -1241,7 +1323,7 @@ export default function DashboardPage() {
             SECTION 4: CATATAN BELANJA BESOK & PRIORITAS PESAN
            ============================================================ */}
         {activeSection === "summary" && (
-          <section className="mt-8 space-y-8">
+          <section className="mt-6 space-y-8">
             <div className="border border-[#E2E8F0] bg-[#FAFBFD] p-5 sm:p-6">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h2 className="font-display text-xl font-extrabold tracking-tight text-[#0A2656]">
@@ -1324,12 +1406,14 @@ export default function DashboardPage() {
           </section>
         )}
 
-        {/* Data Notes */}
-        {dashboard?.data_notes && (
-          <p className="mt-10 border-t border-[#E2E8F0] pt-5 font-mono text-[11px] leading-relaxed text-[#64748B]">
-            Catatan data: {dashboard.data_notes}
-          </p>
-        )}
+            {/* Data Notes */}
+            {dashboard?.data_notes && (
+              <p className="mt-10 border-t border-[#E2E8F0] pt-5 font-mono text-[11px] leading-relaxed text-[#64748B]">
+                Catatan data: {dashboard.data_notes}
+              </p>
+            )}
+          </div>
+        </div>
       </div>
     </main>
   );
