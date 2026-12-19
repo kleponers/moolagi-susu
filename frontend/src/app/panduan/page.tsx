@@ -90,7 +90,7 @@ export default function PanduanPage() {
 
       <div className="mx-auto max-w-5xl px-5 pb-16 sm:px-8">
         {/* Heading */}
-        <section className="flex flex-wrap items-end justify-between gap-4 pt-10 pb-8">
+        <section className="flex flex-wrap items-end justify-between gap-4 pt-6 pb-6 sm:pt-10 sm:pb-8">
           <div>
             <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
               Panduan Penggunaan Singkat
@@ -101,17 +101,17 @@ export default function PanduanPage() {
             </p>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex w-full flex-wrap items-center gap-2.5 sm:w-auto">
             <Link
               href="/stok"
-              className="inline-flex h-11 items-center rounded-[6px] bg-[#0155D0] px-5 text-sm font-bold text-white transition hover:bg-[#0A2656]"
+              className="inline-flex h-11 flex-1 items-center justify-center rounded-[6px] bg-[#0155D0] px-5 text-sm font-bold text-white transition hover:bg-[#0A2656] sm:flex-none"
             >
               Mulai Input Stok
             </Link>
             {user && user.role !== "karyawan" && (
               <Link
                 href="/dashboard"
-                className="inline-flex h-11 items-center rounded-[6px] border border-[#CBD5E1] px-4 text-sm font-semibold text-[#0A2656] transition hover:bg-[#FAFBFD]"
+                className="inline-flex h-11 flex-1 items-center justify-center rounded-[6px] border border-[#CBD5E1] px-4 text-sm font-semibold text-[#0A2656] transition hover:bg-[#FAFBFD] sm:flex-none"
               >
                 Ke Dashboard
               </Link>
@@ -388,7 +388,27 @@ export default function PanduanPage() {
               mudah dihitung di outlet tanpa timbangan gram.
             </p>
 
-            <div className="mt-6 overflow-x-auto">
+            {/* Mobile Flat Ledger (< md) */}
+            <div className="mt-6 divide-y divide-[#E2E8F0] border-y border-[#E2E8F0] md:hidden">
+              {WHOLE_UNITS.map((row) => (
+                <div key={row.bahan} className="py-4">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <span className="text-sm font-bold text-[#0A2656]">
+                      {row.bahan}
+                    </span>
+                    <span className="shrink-0 font-mono text-xs font-bold text-[#0155D0]">
+                      {row.satuan} ({row.step})
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">
+                    {row.catatan}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop Table (>= md) */}
+            <div className="mt-6 hidden overflow-x-auto md:block">
               <div className="min-w-[600px]">
                 <div className="grid grid-cols-[minmax(180px,1.2fr)_80px_96px_minmax(220px,1.5fr)] gap-4 border-b border-[#0A2656] pb-3 text-xs font-medium text-[#64748B]">
                   <span>Kelompok Bahan</span>

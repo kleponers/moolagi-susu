@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 
 import Topbar from "@/components/topbar";
-import { getAuth } from "@/lib/auth-storage";
+import { clearAuth, getAuth } from "@/lib/auth-storage";
 import { getRopAlerts } from "@/lib/api/rop";
 
 import type { RopAlertItem, RopAlertsResponse, User } from "@/types/api";
@@ -116,6 +116,11 @@ export default function AlertsPage() {
         ? kritisItems
         : items;
 
+  function handleLogout() {
+    clearAuth();
+    router.replace("/login");
+  }
+
   async function handleCopy() {
     if (!data || needsItems.length === 0) return;
     try {
@@ -143,11 +148,11 @@ export default function AlertsPage() {
 
   return (
     <main className="min-h-screen bg-white text-[#0A2656]">
-      <Topbar user={user} active="/alerts" />
+      <Topbar user={user} active="/alerts" onLogout={handleLogout} />
 
       <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
         {/* Heading */}
-        <section className="flex flex-wrap items-end justify-between gap-4 pt-10 pb-8">
+        <section className="flex flex-wrap items-end justify-between gap-4 pt-6 pb-6 sm:pt-10 sm:pb-8">
           <div>
             <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
               {criticalCount > 0 && (
@@ -179,7 +184,7 @@ export default function AlertsPage() {
             type="button"
             onClick={handleCopy}
             disabled={needsItems.length === 0}
-            className="h-11 rounded-[6px] bg-[#0155D0] px-6 text-sm font-bold text-white transition hover:bg-[#0A2656] disabled:cursor-not-allowed disabled:opacity-50"
+            className="h-11 w-full rounded-[6px] bg-[#0155D0] px-6 text-sm font-bold text-white transition hover:bg-[#0A2656] disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"
           >
             {copied ? "Tersalin" : "Salin daftar belanja WA"}
           </button>
@@ -195,7 +200,7 @@ export default function AlertsPage() {
         )}
 
         {/* Underline Tabs */}
-        <div className="flex items-center gap-6 border-b border-[#E2E8F0] text-sm font-bold sm:gap-8">
+        <div className="flex items-center gap-6 overflow-x-auto border-b border-[#E2E8F0] text-sm font-bold sm:gap-8">
           {(
             [
               ["needs", `Perlu tindakan (${needsItems.length})`],
@@ -209,7 +214,7 @@ export default function AlertsPage() {
                 key={key}
                 type="button"
                 onClick={() => setActiveTab(key)}
-                className={`border-b-2 py-3.5 transition ${
+                className={`min-h-11 shrink-0 border-b-2 py-3.5 transition ${
                   isActive
                     ? "border-[#0155D0] text-[#0155D0]"
                     : "border-transparent text-[#64748B] hover:text-[#0A2656]"
@@ -221,8 +226,68 @@ export default function AlertsPage() {
           })}
         </div>
 
-        {/* Flat Ledger */}
-        <div className="overflow-x-auto">
+        {/* Mobile Flat Ledger (< md) */}
+        <div className="mt-6 md:hidden">
+          {visibleItems.length === 0 ? (
+            <div className="border-y border-[#E2E8F0] py-12 text-center text-xs text-[#64748B]">
+              {activeTab === "all"
+                ? "Belum ada data bahan."
+                : "Tidak ada bahan pada kategori ini."}
+            </div>
+          ) : (
+            <div className="divide-y divide-[#E2E8F0] border-y border-[#E2E8F0]">
+              {visibleItems.map((item) => (
+                <div key={item.ingredient_id} className="py-4">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      <p className="text-sm font-bold text-[#0A2656]">
+                        {item.ingredient_name}
+                      </p>
+                      <p className="mt-0.5 font-mono text-[11px] text-[#94A3B8] tabular-nums">
+                        {subLine(item)}
+                      </p>
+                    </div>
+                    <div className="shrink-0">
+                      <StatusTag status={item.status} />
+                    </div>
+                  </div>
+
+                  <div className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 font-mono text-xs tabular-nums">
+                    <div>
+                      <span className="text-[#64748B]">Sisa: </span>
+                      <span className="font-semibold text-[#0A2656]">
+                        {formatNumber(item.closing_stock)} {item.unit}
+                      </span>
+                    </div>
+                    <div>
+                      <span className="text-[#64748B]">Saran: </span>
+                      <span className="font-bold text-[#0155D0]">
+                        {item.needs_reorder
+                          ? `+${formatNumber(item.recommended_order_qty)} ${item.unit}`
+                          : "—"}
+                      </span>
+                    </div>
+                    <div>
+                      <span className="text-[#64748B]">Safety: </span>
+                      <span className="text-[#64748B]">
+                        {formatNumber(item.safety_stock)}
+                      </span>
+                    </div>
+                    <div>
+                      <span className="text-[#64748B]">ROP: </span>
+                      <span className="text-[#0A2656]">
+                        {formatNumber(item.reorder_point)}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        {/* Desktop Flat Ledger (>= md) */}
+        <div className="hidden overflow-x-auto md:block">
           <div className="min-w-[760px]">
             <div
               className={`${ROW_GRID} mt-8 border-b border-[#0A2656] pb-3 text-xs font-medium text-[#64748B]`}

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 import Topbar from "@/components/topbar";
-import { getAuth } from "@/lib/auth-storage";
+import { clearAuth, getAuth } from "@/lib/auth-storage";
 import { getDailySummary, getSummaryHistory } from "@/lib/api/summary";
 
 import type { DailySummary, User } from "@/types/api";
@@ -73,6 +73,11 @@ export default function SummaryPage() {
     loadSummary();
   }, [router]);
 
+  function handleLogout() {
+    clearAuth();
+    router.replace("/login");
+  }
+
   function handleSelect(item: DailySummary) {
     setSummary(item);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -88,11 +93,11 @@ export default function SummaryPage() {
 
   return (
     <main className="min-h-screen bg-white text-[#0A2656]">
-      <Topbar user={user} active="/summary" />
+      <Topbar user={user} active="/summary" onLogout={handleLogout} />
 
       <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
         {/* Heading */}
-        <section className="pt-10 pb-8">
+        <section className="pt-6 pb-6 sm:pt-10 sm:pb-8">
           <h1 className="font-display text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
             {!summary ? (
               <span>Ringkasan Harian</span>
