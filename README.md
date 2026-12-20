@@ -39,7 +39,7 @@ Aplikasi web prototipe (MVP) ini dibangun untuk tiga pengguna utama di Moolagi S
 | Backend API | Render | [moolagi-backend.onrender.com](https://moolagi-backend.onrender.com) | [Swagger UI (`/docs`)](https://moolagi-backend.onrender.com/docs)<br>[Health Check (`/health`)](https://moolagi-backend.onrender.com/health) |
 | ML Service | Render | [moolagi-ml-service.onrender.com](https://moolagi-ml-service.onrender.com) | [Swagger UI (`/docs`)](https://moolagi-ml-service.onrender.com/docs)<br>[Health Check (`/health`)](https://moolagi-ml-service.onrender.com/health) |
 
-> **Catatan:** Layanan backend dan ML memakai *free tier* sehingga dapat *sleep* bila 15 menit tidak diakses; permintaan pertama dapat memakan waktu sekitar 30–60 detik. Untuk mencoba versi *deploy*, gunakan akun pada bagian [**Akun Demo Lokal / Seed**](#akun-demo-lokal--seed) di bawah.
+> **Catatan:** Layanan backend dan ML memakai *free tier* sehingga dapat *sleep* bila 15 menit tidak diakses; permintaan pertama dapat memakan waktu sekitar 30-60 detik. Untuk mencoba versi *deploy*, lihat informasi peran akun pada bagian [**Akun Demo & Hak Akses**](#akun-demo--hak-akses) di bawah.
 
 ## Struktur Repositori
 
@@ -130,15 +130,15 @@ npm run dev
 
 ---
 
-## Akun Demo Lokal / Seed
+## Akun Demo & Hak Akses
 
-Semua password disimpan dalam bentuk hash (bukan teks biasa):
+Semua kata sandi disimpan dalam bentuk hash di database (bukan teks biasa). Demi keamanan repositori publik, kata sandi akun demo diberikan melalui kanal terbatas / catatan pengumpulan Asah 2026:
 
-| Peran | Username | Password Demo | Hak Akses Utama |
+| Peran | Username | Kata Sandi Demo | Hak Akses Utama |
 |---|---|---|---|
-| Karyawan Outlet | `karyawan` | `moolagi123` | Input stok closing, lihat riwayat & master bahan |
-| Pembelian (CFO) | `cfo` | `moolagi123` | Akses karyawan + daftar bahan perlu dipesan & dasbor |
-| Pemilik (Owner) | `owner` | `moolagi123` | Akses CFO + ringkasan harian AI & parameter asumsi |
+| Karyawan Outlet | `karyawan` | *(via kanal terbatas)* | Input stok closing, lihat riwayat & master bahan |
+| Pembelian (CFO) | `cfo` | *(via kanal terbatas)* | Akses karyawan + daftar bahan perlu dipesan & dasbor |
+| Pemilik (Owner) | `owner` | *(via kanal terbatas)* | Akses CFO + ringkasan harian AI & parameter asumsi |
 
 ## Aturan Git & Keamanan Tim
 
