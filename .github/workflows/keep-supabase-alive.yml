@@ -12,12 +12,19 @@ jobs:
     steps:
       - name: Wake backend and trigger read-only Supabase query
         run: |
-          STATUS=$(curl -s --max-time 90 -o /dev/null -w "%{http_code}" \
-            -X POST "https://moolagi-backend.onrender.com/api/v1/auth/login" \
-            -H "Content-Type: application/json" \
-            -d '{"username":"karyawan","password":"moolagi123"}')
-          echo "Login ping HTTP status: $STATUS"
-          if [ "$STATUS" -ne 200 ]; then
-            echo "Warning: backend/DB returned HTTP $STATUS"
-            exit 1
-          fi
+          for attempt in 1 2 3; do
+            STATUS=$(curl -s --max-time 90 -o /dev/null -w "%{http_code}" \
+              -X POST "https://moolagi-backend.onrender.com/api/v1/auth/login" \
+              -H "Content-Type: application/json" \
+              -d '{"username":"karyawan","password":"moolagi123"}')
+            echo "Attempt $attempt - Login ping HTTP status: $STATUS"
+            if [ "$STATUS" -eq 200 ]; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Backend cold-starting (HTTP $STATUS), retrying in 15s..."
+              sleep 15
+            fi
+          done
+          echo "Warning: backend/DB still returned HTTP $STATUS after 3 attempts"
+          exit 1
